@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T18:13:16+03:00",
+ "at": "2026-12-31T20:13:49+03:00",
  "stories": [
   {
    "cap_ar": "أسير أُفرج عنهم",
@@ -642,6 +642,32 @@
    "title_ar": "توقف بعض خدمات المعلومات المدنية حتى 3 يناير",
    "title_en": "Some Civil ID authority services pause until 3 January",
    "id": "paci"
+  },
+  {
+   "id": "20261230-kuwait-road-closures",
+   "cat": "gulf",
+   "date": "2026-12-30",
+   "rank": 3,
+   "title_en": "Kuwait closes roads at three locations for maintenance until 5 January",
+   "title_ar": "الكويت تغلق طرقًا في ثلاثة مواقع للصيانة حتى 5 يناير",
+   "sum_en": "The Ministry of Public Works, working with the General Directorate of Traffic, has scheduled temporary closures for asphalt repairs. Drivers are asked to follow traffic instructions and use other routes.",
+   "sum_ar": "حددت وزارة الأشغال العامة، بالتنسيق مع الإدارة العامة للمرور، إغلاقات مؤقتة لأعمال صيانة الأسفلت، ودعت السائقين إلى الالتزام بالإرشادات المرورية واستخدام الطرق البديلة.",
+   "points_en": [
+    "Road 207 is closed from Road 5 towards Road 40 from 31 December until 5 January; the opposite side is open as an alternative.",
+    "The junction of Al-Aqsa Mosque Street and King Khalid bin Abdulaziz Road is closed until 5 am on Monday 4 January.",
+    "In Adailiya, Al-Munis Street is closed from the roundabout towards Damascus Street from 6 pm on 31 December until 6 am on Sunday 3 January."
+   ],
+   "points_ar": [
+    "يُغلق طريق 207 من تقاطع طريق 5 باتجاه طريق 40 من 31 ديسمبر حتى 5 يناير، مع فتح الاتجاه المقابل مسارًا بديلًا.",
+    "يستمر إغلاق تقاطع شارع المسجد الأقصى مع طريق الملك خالد بن عبدالعزيز حتى الخامسة من صباح الاثنين 4 يناير.",
+    "في العديلية، يُغلق شارع من الدوار باتجاه شارع دمشق من السادسة مساء 31 ديسمبر حتى السادسة من صباح الأحد 3 يناير."
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/kuwait-announces-road-closures-and-traffic-diversions-at-three-locations-for-maintenance/"
+    }
+   ]
   },
   {
    "cat": "gulf",
