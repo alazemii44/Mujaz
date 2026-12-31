@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:13:49+03:00",
+ "at": "2026-12-31T22:18:20+03:00",
  "stories": [
   {
    "cap_ar": "أسير أُفرج عنهم",
@@ -228,6 +228,36 @@
    ]
   },
   {
+   "id": "20261231-kuwait-grades-10-11-exams",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "Kuwait prepares for Grade 12 exams as Grades 10 and 11 finish",
+   "title_ar": "الكويت تستعد لاختبارات الثاني عشر بعد انتهاء العاشر والحادي عشر",
+   "sum_en": "Kuwait's Ministry of Education says it is completing preparations for the Grade 12 exams. Students in Grades 10 and 11 finished their first-semester exams on Thursday, 31 December.",
+   "sum_ar": "أعلنت وزارة التربية في الكويت أنها تستكمل استعداداتها لاختبارات الصف الثاني عشر، بعد أن أنهى طلبة الصفين العاشر والحادي عشر اختبارات الفصل الدراسي الأول يوم الخميس 31 ديسمبر.",
+   "points_en": [
+    "The exams belong to the 2026-2027 school year",
+    "Ministry official Hamad Al-Hamad toured exam halls to check conditions",
+    "He called for continued monitoring so that exams run smoothly"
+   ],
+   "points_ar": [
+    "الاختبارات تخص العام الدراسي 2026-2027",
+    "تفقّد المسؤول في الوزارة حمد الحمد سير العمل في لجان الاختبارات",
+    "دعا إلى مواصلة المتابعة الميدانية لضمان سير الاختبارات بسلاسة"
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times / KUNA",
+     "url": "https://kuwaittimes.com/article/56511/kuwait/other-news/education-ministry-stresses-close-monitoring-of-exams/"
+    },
+    {
+     "name": "Kuwait Times / KUNA",
+     "url": "https://kuwaittimes.com/article/56482/kuwait/first-semester-exams-conclude-for-grades-10-and-11/"
+    }
+   ]
+  },
+  {
    "cat": "climate",
    "date": "2026-12-31",
    "points_ar": [
@@ -256,32 +286,6 @@
    "title_ar": "عاصفة تغمر بلدات في كاليفورنيا وتضع لوس أنجلوس في حالة تأهب قصوى",
    "title_en": "California storm floods towns and puts Los Angeles on high alert",
    "id": "20261231-california-storm"
-  },
-  {
-   "id": "20261231-kuwait-grades-10-11-exams",
-   "cat": "gulf",
-   "date": "2026-12-31",
-   "rank": 6,
-   "title_en": "Kuwait students in Grades 10 and 11 finish first-semester exams",
-   "title_ar": "طلبة الصفين العاشر والحادي عشر في الكويت ينهون اختبارات الفصل الأول",
-   "sum_en": "Grade 10 and 11 students in Kuwait were due to sit their last first-semester exams on Thursday, 31 December, according to KUNA.",
-   "sum_ar": "يختتم طلبة الصفين العاشر والحادي عشر في الكويت اختبارات الفصل الدراسي الأول يوم الخميس 31 ديسمبر، بحسب وكالة الأنباء الكويتية (كونا).",
-   "points_en": [
-    "The exams belong to the 2026-2027 school year",
-    "The second semester comes next",
-    "The report gives no date for the results"
-   ],
-   "points_ar": [
-    "الاختبارات تخص العام الدراسي 2026-2027",
-    "المرحلة التالية هي الفصل الدراسي الثاني",
-    "لم يذكر الخبر موعدًا لإعلان النتائج"
-   ],
-   "sources": [
-    {
-     "name": "Kuwait Times / KUNA",
-     "url": "https://kuwaittimes.com/article/56482/kuwait/first-semester-exams-conclude-for-grades-10-and-11/"
-    }
-   ]
   },
   {
    "cap_ar": "الرسوم اعتبارا من 1 يناير",
