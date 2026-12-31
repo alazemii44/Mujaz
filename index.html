@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mujaz موجز</title>
 <meta name="description" content="Mujaz: the news in Arabic and English, in short, with sources. Live gold price in Kuwaiti dinars.">
+<meta name="robots" content="noindex,nofollow,noarchive">
 <meta property="og:title" content="Mujaz موجز"><meta property="og:description" content="أخبار العالم بإيجاز، وسعر الذهب مباشرة">
 <meta name="theme-color" content="#0b2a31">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mujaz"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -472,7 +473,7 @@ view.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;$('res'
 const again=()=>{if(document.activeElement===$('q')&&$('res'))$('res').innerHTML=results();else draw(view.scrollTop)};
 const put=a=>{state='ok';S=a.map(d=>shape(d.id,d)).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||a.rank-b.rank)};
 let got=0;
-const VER='1231-172735';
+const VER='1231-173208';
 const fresh1=async()=>{try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^[\w-]{1,40}$/.test(v)&&v!==VER&&new URLSearchParams(location.search).get('v')!==v&&document.activeElement?.tagName!=='INPUT')location.replace(location.pathname+'?v='+v+location.hash)}catch{}};
 const news=async()=>{
   try{
