@@ -380,7 +380,7 @@
    "usd_oz": 42.04,
    "chg": 4
   },
-  "usd_kwd": 0.313,
+  "usd_kwd": 0.31035,
   "items": [
    {
     "name_en": "Brent oil",
@@ -438,8 +438,8 @@
     "url": "https://newsable.asianetnews.com/business/gold-silver-rate-today-prices-recover-on-last-trading-day-of-2026-check-latest-gold-silver-rates-on-december-31-articleshow-mcgbw17"
    },
    {
-    "name": "Revolut",
-    "url": "https://www.revolut.com/currency-converter/convert-usd-to-kwd-exchange-rate/"
+    "name": "Central Bank of Kuwait",
+    "url": "https://www.cbk.gov.kw/en/monetary-policy/market-operations/exchange-rates"
    }
   ]
  }
