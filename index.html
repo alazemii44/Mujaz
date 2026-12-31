@@ -55,6 +55,22 @@ button,.btn{font:600 16px/1.3 "IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,s
 #top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top,0px)) 20px 8px;background:var(--sea);color:#fff}
 #brand{font-size:24px;font-weight:700;line-height:1.3}
 #note{font-size:13px;opacity:.8;line-height:1.4}
+#menu{width:48px;padding:0;margin-inline-start:-12px;flex:none}
+#side{position:fixed;inset:0;inset-inline-end:auto;width:min(88vw,380px);height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(24px + env(safe-area-inset-bottom,0px));background:var(--bg);color:var(--ink);overflow-y:auto;overscroll-behavior:contain;animation:sl .24s ease-out}
+#side::backdrop{background:#02060cb0}
+@keyframes sl{from{transform:translateX(-100%)}}
+[dir=rtl] #side{animation-name:sr}@keyframes sr{from{transform:translateX(100%)}}
+#side .hd{display:flex;justify-content:space-between;align-items:center}#side .hd h2{font-size:26px}
+#side .hd button{width:48px;padding:0;margin-inline-end:-12px}
+#side input{width:100%;min-height:52px;font:inherit;font-size:16px;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 16px;margin:10px 0 20px}
+#side h3{font-size:16px;margin-bottom:10px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cats button{position:relative;isolation:isolate;overflow:hidden;height:104px;border-radius:16px;color:#fff;padding:10px 12px;align-items:flex-end;justify-content:space-between;text-align:start;font-size:15px;line-height:1.25}
+.cats button::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--d) 22%,transparent 85%)}
+.cats button[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:2px}
+.cats b{font-weight:700;flex:none}
+.lnk{margin-top:18px;border-top:1px solid var(--line)}
+.lnk button{width:100%;justify-content:flex-start;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);border-radius:0;font-size:17px}
 #share{width:48px;padding:0;margin-inline-end:-12px}
 #lang{padding:8px 0;font-size:15px;flex:none}
 #top :focus-visible,.hero :focus-visible{outline-color:#fff}
@@ -168,9 +184,10 @@ button,.btn{font:600 16px/1.3 "IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,s
 }
 </style>
 <section id="feed" hidden>
-<header id="top"><div><p id="brand"></p><p id="note"></p></div><span style="display:flex;align-items:center;gap:14px;flex:none"><button id="lang"></button><button id="share" hidden></button></span></header>
+<header id="top"><button id="menu" data-menu></button><div style="flex:1"><p id="brand"></p><p id="note"></p></div><span style="display:flex;align-items:center;gap:14px;flex:none"><button id="lang"></button><button id="share" hidden></button></span></header>
 <div id="view" tabindex="-1"></div>
 <nav id="tabs"></nav>
+<dialog id="side"></dialog>
 </section>
 </main>
 
@@ -285,9 +302,9 @@ const art=s=>`<svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYM
 const where=d=>{for(const x of [d.title_en,d.sum_en]){let b=null,at=1e9;for(const g of GEO){const m=g.re.exec(x||'');if(m&&m.index<at){at=m.index;b=g}}if(b)return b}return null};
 const SEC={world:['World','العالم'],gulf:['Kuwait and Gulf','الكويت والخليج'],region:['Middle East','الشرق الأوسط'],business:['Business','اقتصاد'],tech:['Technology','تقنية'],science:['Science','علوم'],sport:['Sport','رياضة'],health:['Health','صحة'],climate:['Weather and climate','الطقس والمناخ'],culture:['Culture and film','ثقافة وفن'],games:['Games','ألعاب'],life:['Life and travel','حياة وسفر']};
 const T={
-en:{name:'Mujaz',other:'العربية',upd:'Updated',wp:'Welcome page',wo:'Show it again',home:'Home',search:'Search',saved:'Saved',settings:'Settings',all:'All',points:'Key points',full:'Read the full articles',open:'Open',back:'Back',save:'Save story',more:'More stories',ph:'Search headlines, topics or sources',none:'No stories match. Try another word.',nosaved:'No saved stories yet. Use the bookmark on any story to keep it here.',lang:'Language',look:'Appearance',light:'Light',dark:'Dark',size:'Text size',sizes:['Small','Medium','Large'],sources:'Sources',srcp:'Every story names its sources and links to the original articles.',ai:'AI wrote this summary from the reports above. Check the originals before relying on it.',load:'Loading the news…',err:'The news could not be loaded. Check your connection, then open the app again.',today:'Today',yest:'Yesterday',markets:'Markets',metals:{g:'Gold',s:'Silver',p:'Platinum'},md:{shop:'Shops (estimate)',world:'World'},k1:'1 kilo, 24 karat',k2:'1 kilo, pure',pg:'per gram',nxt:'Prices update in',h24:'24 h',esw:'estimate',sec:'seconds',rg:{h:'1 hour',d:'1 day',m:'1 month',y:'1 year'},wt:'Loading the chart…',noch:'The chart is not available right now.',tapc:'Price of 1 gram',oz:'World price, 1 ounce',share:'Share the app',liveNow:'Live price, checked every 10 seconds',late:'The market is closed or the live feed is delayed. This is the last price.',mt:'Gold and markets',kilo:'1 kilo of 24-karat gold',kwd:'KD',usd:'USD',cur:'Currency',asof:'Price at',nolive:'This price is not live. It changes when the app updates, three times a day.',w:'Weight',k:'karat',gram:'gram',grams:'grams',kg:'1 kilo',bykarat:'Price by weight',others:'Oil and shares',silver:'Silver, 1 kilo',price:'Price',chg:'Change',calc:'Dollar rate: Central Bank of Kuwait (${FX} KD). Not advice to buy or sell.',nomk:'Market prices are not available right now.',where:'Where it happened'},
-ar:{name:'موجز',other:'English',upd:'آخر تحديث',wp:'صفحة الترحيب',wo:'عرضها مرة أخرى',home:'الرئيسية',search:'بحث',saved:'المحفوظات',settings:'الإعدادات',all:'الكل',points:'أبرز النقاط',full:'اقرأ المقالات كاملة',open:'فتح',back:'رجوع',save:'احفظ الخبر',more:'أخبار أخرى',ph:'ابحث عن عنوان أو موضوع أو مصدر',none:'لا توجد نتائج. جرّب كلمة أخرى.',nosaved:'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليظهر هنا.',lang:'اللغة',look:'المظهر',light:'فاتح',dark:'داكن',size:'حجم الخط',sizes:['صغير','متوسط','كبير'],sources:'المصادر',srcp:'يعرض كل خبر أسماء مصادره وروابط المقالات الأصلية.',ai:'كتب الذكاء الاصطناعي هذا الملخص استنادا إلى التقارير أعلاه. راجع المصادر الأصلية قبل الاعتماد عليه.',load:'جار تحميل الأخبار…',err:'تعذر تحميل الأخبار. تحقق من الاتصال، ثم افتح التطبيق مرة أخرى.',today:'اليوم',yest:'أمس',markets:'الأسواق',metals:{g:'ذهب',s:'فضة',p:'بلاتين'},md:{shop:'المحلات (تقديري)',world:'العالمي'},k1:'1 كيلو، عيار 24',k2:'1 كيلو، نقي',pg:'للغرام',nxt:'سيتم تحديث السعر خلال',h24:'24 ساعة',esw:'تقديري',sec:'ثانية',rg:{h:'ساعة',d:'يوم',m:'شهر',y:'سنة'},wt:'جار تحميل الرسم…',noch:'الرسم البياني غير متاح الآن.',tapc:'سعر الغرام الواحد',oz:'السعر العالمي، أونصة واحدة',share:'شارك التطبيق',liveNow:'سعر مباشر، يُفحص كل 10 ثوان',late:'السوق مغلق أو السعر المباشر متأخر. هذا آخر سعر.',mt:'الذهب والأسواق',kilo:'كيلو الذهب عيار 24',kwd:'د.ك',usd:'دولار',cur:'العملة',asof:'السعر عند',nolive:'هذا السعر ليس مباشرا، ويتغير مع تحديث التطبيق ثلاث مرات يوميا.',w:'الوزن',k:'عيار',gram:'غرام',grams:'غرامات',kg:'1 كيلو',bykarat:'السعر حسب الوزن',others:'النفط والأسهم',silver:'الفضة، كيلو واحد',price:'السعر',chg:'التغير',calc:'سعر الدولار: بنك الكويت المركزي (${FX} د.ك). ليست نصيحة بالشراء أو البيع.',nomk:'أسعار الأسواق غير متاحة الآن.',where:'مكان الحدث'}};
-const ICON={home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>',saved:'<path d="M6 3h12v18l-6-5-6 5z"/>',settings:'<path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/>',back:'<path d="M15 5l-7 7 7 7"/>',share:'<path d="M12 15V4M8 7l4-4 4 4M6 11H5v9h14v-9h-1"/>',markets:'<path d="M3 20h18M4 15l5-5 4 3 7-8M15 5h5v5"/>'};
+en:{name:'Mujaz',other:'العربية',upd:'Updated',menu:'Menu',close:'Close',cats:'Subjects',alls:'All news',sph:'Search the news',wp:'Welcome page',wo:'Show it again',home:'Home',search:'Search',saved:'Saved',settings:'Settings',all:'All',points:'Key points',full:'Read the full articles',open:'Open',back:'Back',save:'Save story',more:'More stories',ph:'Search headlines, topics or sources',none:'No stories match. Try another word.',nosaved:'No saved stories yet. Use the bookmark on any story to keep it here.',lang:'Language',look:'Appearance',light:'Light',dark:'Dark',size:'Text size',sizes:['Small','Medium','Large'],sources:'Sources',srcp:'Every story names its sources and links to the original articles.',ai:'AI wrote this summary from the reports above. Check the originals before relying on it.',load:'Loading the news…',err:'The news could not be loaded. Check your connection, then open the app again.',today:'Today',yest:'Yesterday',markets:'Markets',metals:{g:'Gold',s:'Silver',p:'Platinum'},md:{shop:'Shops (estimate)',world:'World'},k1:'1 kilo, 24 karat',k2:'1 kilo, pure',pg:'per gram',nxt:'Prices update in',h24:'24 h',esw:'estimate',sec:'seconds',rg:{h:'1 hour',d:'1 day',m:'1 month',y:'1 year'},wt:'Loading the chart…',noch:'The chart is not available right now.',tapc:'Price of 1 gram',oz:'World price, 1 ounce',share:'Share the app',liveNow:'Live price, checked every 10 seconds',late:'The market is closed or the live feed is delayed. This is the last price.',mt:'Gold and markets',kilo:'1 kilo of 24-karat gold',kwd:'KD',usd:'USD',cur:'Currency',asof:'Price at',nolive:'This price is not live. It changes when the app updates, three times a day.',w:'Weight',k:'karat',gram:'gram',grams:'grams',kg:'1 kilo',bykarat:'Price by weight',others:'Oil and shares',silver:'Silver, 1 kilo',price:'Price',chg:'Change',calc:'Dollar rate: Central Bank of Kuwait (${FX} KD). Not advice to buy or sell.',nomk:'Market prices are not available right now.',where:'Where it happened'},
+ar:{name:'موجز',other:'English',upd:'آخر تحديث',menu:'القائمة',close:'إغلاق',cats:'الأقسام',alls:'كل الأخبار',sph:'ابحث في الأخبار',wp:'صفحة الترحيب',wo:'عرضها مرة أخرى',home:'الرئيسية',search:'بحث',saved:'المحفوظات',settings:'الإعدادات',all:'الكل',points:'أبرز النقاط',full:'اقرأ المقالات كاملة',open:'فتح',back:'رجوع',save:'احفظ الخبر',more:'أخبار أخرى',ph:'ابحث عن عنوان أو موضوع أو مصدر',none:'لا توجد نتائج. جرّب كلمة أخرى.',nosaved:'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليظهر هنا.',lang:'اللغة',look:'المظهر',light:'فاتح',dark:'داكن',size:'حجم الخط',sizes:['صغير','متوسط','كبير'],sources:'المصادر',srcp:'يعرض كل خبر أسماء مصادره وروابط المقالات الأصلية.',ai:'كتب الذكاء الاصطناعي هذا الملخص استنادا إلى التقارير أعلاه. راجع المصادر الأصلية قبل الاعتماد عليه.',load:'جار تحميل الأخبار…',err:'تعذر تحميل الأخبار. تحقق من الاتصال، ثم افتح التطبيق مرة أخرى.',today:'اليوم',yest:'أمس',markets:'الأسواق',metals:{g:'ذهب',s:'فضة',p:'بلاتين'},md:{shop:'المحلات (تقديري)',world:'العالمي'},k1:'1 كيلو، عيار 24',k2:'1 كيلو، نقي',pg:'للغرام',nxt:'سيتم تحديث السعر خلال',h24:'24 ساعة',esw:'تقديري',sec:'ثانية',rg:{h:'ساعة',d:'يوم',m:'شهر',y:'سنة'},wt:'جار تحميل الرسم…',noch:'الرسم البياني غير متاح الآن.',tapc:'سعر الغرام الواحد',oz:'السعر العالمي، أونصة واحدة',share:'شارك التطبيق',liveNow:'سعر مباشر، يُفحص كل 10 ثوان',late:'السوق مغلق أو السعر المباشر متأخر. هذا آخر سعر.',mt:'الذهب والأسواق',kilo:'كيلو الذهب عيار 24',kwd:'د.ك',usd:'دولار',cur:'العملة',asof:'السعر عند',nolive:'هذا السعر ليس مباشرا، ويتغير مع تحديث التطبيق ثلاث مرات يوميا.',w:'الوزن',k:'عيار',gram:'غرام',grams:'غرامات',kg:'1 كيلو',bykarat:'السعر حسب الوزن',others:'النفط والأسهم',silver:'الفضة، كيلو واحد',price:'السعر',chg:'التغير',calc:'سعر الدولار: بنك الكويت المركزي (${FX} د.ك). ليست نصيحة بالشراء أو البيع.',nomk:'أسعار الأسواق غير متاحة الآن.',where:'مكان الحدث'}};
+const ICON={home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>',saved:'<path d="M6 3h12v18l-6-5-6 5z"/>',settings:'<path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/>',back:'<path d="M15 5l-7 7 7 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h10"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',share:'<path d="M12 15V4M8 7l4-4 4 4M6 11H5v9h14v-9h-1"/>',markets:'<path d="M3 20h18M4 15l5-5 4 3 7-8M15 5h5v5"/>'};
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('mujaz-'+k))??d}catch{return d}};
 const keep=(k,v)=>{try{localStorage.setItem('mujaz-'+k,JSON.stringify(v))}catch{}};
@@ -381,7 +398,7 @@ const draw=(top=0)=>{
   $('welcome').hidden=!hello;$('feed').hidden=hello;if(hello){hi();return}
   document.documentElement.lang=L;$('feed').dir=L==='ar'?'rtl':'ltr';
   document.body.classList.toggle('night',night);
-  $('brand').textContent=t.name;$('lang').textContent=t.other;$('share').hidden=!navigator.share;$('share').innerHTML=ic('share');$('share').ariaLabel=t.share;
+  $('brand').textContent=t.name;$('lang').textContent=t.other;$('share').hidden=!navigator.share;$('share').innerHTML=ic('share');$('share').ariaLabel=t.share;$('menu').innerHTML=ic('menu');$('menu').ariaLabel=t.menu;
   $('note').textContent=stamp?`${t.upd} ${new Date(stamp).toLocaleString(loc(),{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})}`:new Date().toLocaleDateString(loc(),{day:'numeric',month:'long',year:'numeric'});
   $('tabs').innerHTML=['home','markets','search','saved','settings'].map(k=>`<button data-tab="${k}"${k===tab?' aria-current="page"':''}>${ic(k)}${t[k]}</button>`).join('');
   view.style.fontSize=[15,16,19][size]+'px';
@@ -391,10 +408,20 @@ const draw=(top=0)=>{
   if($('q'))$('q').value=q;
   view.scrollTop=top;
 };
+const side=()=>{
+  const t=T[L],n=k=>S.filter(s=>!k||s.cat===k).length,i=L==='ar'?1:0;
+  $('side').innerHTML=`<div class="hd"><h2>${t.name}</h2><button data-shut aria-label="${t.close}">${ic('x')}</button></div><form id="sf"><input id="sq" type="search" autocomplete="off" enterkeyhint="search" aria-label="${t.ph}" placeholder="${t.sph}"></form><h3>${t.cats}</h3><div class="cats">${Object.keys(SEC).filter(n).map(k=>{const x=SCENES.find(c=>c.n===BASE[k]);return `<button data-cat="${k}" aria-pressed="${tab==='home'&&story===null&&sec===k}" style="--d:${x.d}">${art({sc:x}).replace('class="art"','class="art" style="z-index:-2"').replace(/style="z-index:-2"([^>]*)style="/,'$1style="z-index:-2;')}<span>${SEC[k][i]}</span><b>${n(k)}</b></button>`}).join('')}</div><div class="lnk"><button data-cat="">${ic('home')}${t.alls} (${n('')})</button><button data-tab="markets">${ic('markets')}${t.mt}</button><button data-tab="saved">${ic('saved')}${t.saved}${saved.length?` (${saved.length})`:''}</button><button data-tab="settings">${ic('settings')}${t.settings}</button></div>`;
+  $('side').showModal()};
+$('side').addEventListener('click',e=>{if(e.target===$('side')&&e.detail)$('side').close()});
+$('side').addEventListener('submit',e=>{e.preventDefault();q=$('sq').value;$('side').close();tab='search';story=null;draw()});
 const change=(k,v)=>{if(k==='lang')L=v;if(k==='night')night=v;if(k==='size')size=v;keep(k,v);draw(view.scrollTop)};
 $('app').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
-  if(d.l){hello=false;if(location.hash)history.replaceState(null,'',location.pathname+location.search);change('lang',d.l);view.focus()}
+  if('menu' in d){side();return}
+  if($('side').open)$('side').close();
+  if('shut' in d)return;
+  if('cat' in d){sec=d.cat;tab='home';story=null;draw();document.querySelector(`[data-sec="${sec}"]`)?.scrollIntoView({block:'nearest',inline:'center'})}
+  else if(d.l){hello=false;if(location.hash)history.replaceState(null,'',location.pathname+location.search);change('lang',d.l);view.focus()}
   else if('hi' in d){hello=true;draw()}
   else if(b.id==='lang')change('lang',L==='en'?'ar':'en');
   else if(b.id==='share')return;
@@ -413,7 +440,7 @@ view.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;$('res'
 const again=()=>{if(document.activeElement===$('q')&&$('res'))$('res').innerHTML=results();else draw(view.scrollTop)};
 const put=a=>{state='ok';S=a.map(d=>shape(d.id,d)).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||a.rank-b.rank)};
 let got=0;
-const VER='1231-164944';
+const VER='1231-165037';
 const fresh1=async()=>{try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^[\w-]{1,40}$/.test(v)&&v!==VER&&new URLSearchParams(location.search).get('v')!==v&&document.activeElement?.tagName!=='INPUT')location.replace(location.pathname+'?v='+v)}catch{}};
 const news=async()=>{
   try{
