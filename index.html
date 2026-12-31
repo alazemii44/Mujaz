@@ -95,15 +95,32 @@ button,.btn{font:600 16px/1.3 "IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,s
 .th{position:relative;isolation:isolate;width:96px;height:96px;border-radius:14px;overflow:hidden}
 .row h2{font-size:1.1em;line-height:1.4;font-weight:600}
 #tabs{grid-template-columns:repeat(5,1fr)}
-.gold{position:relative;margin:16px 0 0;border-radius:22px;overflow:hidden;background:linear-gradient(#ffe169,#f7a600);color:#2b1a00;padding:20px 20px 0;isolation:isolate}
-.gold h2{font-size:20px;font-weight:600}
-.gold .big{font:700 clamp(38px,11.5vw,60px)/1.15 "Readex Pro",sans-serif;margin:2px 0 4px}
-.gold .big small{font-size:.42em;font-weight:600}
-.gold svg{display:block;width:calc(100% + 40px);margin:8px -20px 0}
-.when{font-weight:600}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c81e1e;margin-inline-end:8px;animation:bl 1.6s infinite}@keyframes bl{50%{opacity:.25}}
-.gold .up{color:#075e2c}.gold .down{color:#a31212}
-.cur{display:flex;gap:8px;margin:16px 0 0}.cur button{background:var(--soft);min-height:44px;padding:8px 18px;border-radius:22px;font-size:15px}
-.cur [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mk0{background:#07191f;color:#eef5f5;min-height:100%;--line:#1f3a42;--mute:#9fb6ba;--acc:#ffd34d}
+.mk0 .page{padding-top:18px}.mk0 :focus-visible{outline-color:#fff}
+.segm{display:grid;grid-template-columns:repeat(3,1fr);background:#0f2a32;border-radius:14px;padding:4px}
+.segm button{min-height:48px;border-radius:11px;font-size:17px;padding:8px 4px}
+.segm [aria-pressed=true]{background:#ffd34d;color:#231900}
+.now{padding:22px 0 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:start}
+.now h2{font-size:17px;font-weight:500;color:var(--mute)}
+.now .big{grid-column:1/-1;font:700 clamp(42px,13vw,68px)/1.15 "Readex Pro",sans-serif;color:#ffd34d;font-variant-numeric:tabular-nums}
+.now .big small{font-size:.38em;font-weight:600}
+.now .when{grid-column:1/-1;font-size:15px;color:var(--mute)}
+.now .when b{color:#eef5f5;font-weight:600}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff5a4f;margin-inline-end:8px;animation:bl 1.6s infinite}@keyframes bl{50%{opacity:.25}}
+.mk0 .up{color:#4fe39a}.mk0 .down{color:#ff9086}
+.kar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#0f2a32;border-radius:14px;padding:14px 4px;text-align:center}
+.kar div+div{border-inline-start:1px solid #2a4851}
+.kar span{display:block;font-size:14px;color:var(--mute)}.kar b{font-size:clamp(16px,4.9vw,20px);font-weight:700;font-variant-numeric:tabular-nums}
+.cht{background:#0f2a32;border-radius:14px;padding:14px 12px 10px;margin-top:14px}
+.cht .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;color:var(--mute);min-height:28px}
+.cht .hd b{color:#ffd34d;font-variant-numeric:tabular-nums}
+.cht svg{display:block;width:100%;height:230px;touch-action:pan-y;margin:8px 0}
+.cht text{fill:#9fb6ba;font-size:13px}
+.rng{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.rng button{min-height:44px;padding:6px 2px;font-size:15px;font-weight:500;border-radius:10px}
+.rng [aria-pressed=true]{background:#1f4550;color:#fff;font-weight:700}
+.wait{height:230px;margin:8px 0;display:grid;place-items:center;text-align:center;color:var(--mute)}
+.cur{display:flex;gap:4px}.cur button{min-height:44px;padding:8px 14px;border-radius:10px;font-size:15px;color:var(--mute)}
+.cur [aria-pressed=true]{background:#1f4550;color:#fff}
 .mk{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .mk th,.mk td{padding:13px 0;border-bottom:1px solid var(--line);text-align:end;font-weight:600}
 .mk th:first-child,.mk td:first-child{text-align:start}.mk thead th{font-size:14px;color:var(--mute);font-weight:500}
@@ -202,8 +219,8 @@ const art=s=>`<svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYM
 const where=d=>{for(const x of [d.title_en,d.sum_en]){let b=null,at=1e9;for(const g of GEO){const m=g.re.exec(x||'');if(m&&m.index<at){at=m.index;b=g}}if(b)return b}return null};
 const SEC={world:['World','العالم'],gulf:['Kuwait and Gulf','الكويت والخليج'],region:['Middle East','الشرق الأوسط'],business:['Business','اقتصاد'],tech:['Technology','تقنية'],science:['Science','علوم'],sport:['Sport','رياضة'],health:['Health','صحة'],climate:['Weather and climate','الطقس والمناخ'],culture:['Culture and film','ثقافة وفن'],games:['Games','ألعاب'],life:['Life and travel','حياة وسفر']};
 const T={
-en:{name:'Mujaz',other:'العربية',upd:'Updated',home:'Home',search:'Search',saved:'Saved',settings:'Settings',all:'All',points:'Key points',full:'Read the full articles',open:'Open',back:'Back',save:'Save story',more:'More stories',ph:'Search headlines, topics or sources',none:'No stories match. Try another word.',nosaved:'No saved stories yet. Use the bookmark on any story to keep it here.',lang:'Language',look:'Appearance',light:'Light',dark:'Dark',size:'Text size',sizes:['Small','Medium','Large'],sources:'Sources',srcp:'Every story names its sources and links to the original articles.',ai:'AI wrote this summary from the reports above. Check the originals before relying on it.',load:'Loading the news…',err:'The news could not be loaded. Check your connection, then open the app again.',today:'Today',yest:'Yesterday',markets:'Markets',share:'Share the app',liveNow:'Live price, checked every 10 seconds',late:'The market is closed or the live feed is delayed. This is the last price.',mt:'Gold and markets',kilo:'1 kilo of 24-karat gold',kwd:'KD',usd:'USD',cur:'Currency',asof:'Price at',nolive:'This price is not live. It changes when the app updates, three times a day.',w:'Weight',k:'karat',gram:'gram',grams:'grams',kg:'1 kilo',bykarat:'Gold by weight',others:'Silver, oil and shares',silver:'Silver, 1 kilo',price:'Price',chg:'Change',calc:'Worked out from the world spot price and the dollar rate. Shops in Kuwait charge more, for making and profit. This is information, not advice to buy or sell.',nomk:'Market prices are not available right now.',where:'Where it happened'},
-ar:{name:'موجز',other:'English',upd:'آخر تحديث',home:'الرئيسية',search:'بحث',saved:'المحفوظات',settings:'الإعدادات',all:'الكل',points:'أبرز النقاط',full:'اقرأ المقالات كاملة',open:'فتح',back:'رجوع',save:'احفظ الخبر',more:'أخبار أخرى',ph:'ابحث عن عنوان أو موضوع أو مصدر',none:'لا توجد نتائج. جرّب كلمة أخرى.',nosaved:'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليظهر هنا.',lang:'اللغة',look:'المظهر',light:'فاتح',dark:'داكن',size:'حجم الخط',sizes:['صغير','متوسط','كبير'],sources:'المصادر',srcp:'يعرض كل خبر أسماء مصادره وروابط المقالات الأصلية.',ai:'كتب الذكاء الاصطناعي هذا الملخص استنادا إلى التقارير أعلاه. راجع المصادر الأصلية قبل الاعتماد عليه.',load:'جار تحميل الأخبار…',err:'تعذر تحميل الأخبار. تحقق من الاتصال، ثم افتح التطبيق مرة أخرى.',today:'اليوم',yest:'أمس',markets:'الأسواق',share:'شارك التطبيق',liveNow:'سعر مباشر، يُفحص كل 10 ثوان',late:'السوق مغلق أو السعر المباشر متأخر. هذا آخر سعر.',mt:'الذهب والأسواق',kilo:'كيلو الذهب عيار 24',kwd:'د.ك',usd:'دولار',cur:'العملة',asof:'السعر عند',nolive:'هذا السعر ليس مباشرا، ويتغير مع تحديث التطبيق ثلاث مرات يوميا.',w:'الوزن',k:'عيار',gram:'غرام',grams:'غرامات',kg:'1 كيلو',bykarat:'الذهب حسب الوزن',others:'الفضة والنفط والأسهم',silver:'الفضة، كيلو واحد',price:'السعر',chg:'التغير',calc:'محسوب من السعر العالمي الفوري وسعر الدولار. تضيف محلات الكويت المصنعية والربح فيكون سعرها أعلى. هذه معلومات وليست نصيحة بالشراء أو البيع.',nomk:'أسعار الأسواق غير متاحة الآن.',where:'مكان الحدث'}};
+en:{name:'Mujaz',other:'العربية',upd:'Updated',home:'Home',search:'Search',saved:'Saved',settings:'Settings',all:'All',points:'Key points',full:'Read the full articles',open:'Open',back:'Back',save:'Save story',more:'More stories',ph:'Search headlines, topics or sources',none:'No stories match. Try another word.',nosaved:'No saved stories yet. Use the bookmark on any story to keep it here.',lang:'Language',look:'Appearance',light:'Light',dark:'Dark',size:'Text size',sizes:['Small','Medium','Large'],sources:'Sources',srcp:'Every story names its sources and links to the original articles.',ai:'AI wrote this summary from the reports above. Check the originals before relying on it.',load:'Loading the news…',err:'The news could not be loaded. Check your connection, then open the app again.',today:'Today',yest:'Yesterday',markets:'Markets',metals:{g:'Gold',s:'Silver',p:'Platinum'},k1:'1 kilo, 24 karat',k2:'1 kilo, pure',pg:'per gram',nxt:'Next price in',sec:'seconds',rg:{h:'1 hour',d:'1 day',m:'1 month',y:'1 year'},wt:'Loading the chart…',noch:'The chart is not available right now.',tapc:'Price of 1 gram',fut:'Charts for silver, platinum and longer periods use futures prices, which can differ slightly from the price above.',oz:'World price, 1 ounce',share:'Share the app',liveNow:'Live price, checked every 10 seconds',late:'The market is closed or the live feed is delayed. This is the last price.',mt:'Gold and markets',kilo:'1 kilo of 24-karat gold',kwd:'KD',usd:'USD',cur:'Currency',asof:'Price at',nolive:'This price is not live. It changes when the app updates, three times a day.',w:'Weight',k:'karat',gram:'gram',grams:'grams',kg:'1 kilo',bykarat:'Price by weight',others:'Oil and shares',silver:'Silver, 1 kilo',price:'Price',chg:'Change',calc:'Worked out from the world spot price and the dollar rate. Shops in Kuwait charge more, for making and profit. This is information, not advice to buy or sell.',nomk:'Market prices are not available right now.',where:'Where it happened'},
+ar:{name:'موجز',other:'English',upd:'آخر تحديث',home:'الرئيسية',search:'بحث',saved:'المحفوظات',settings:'الإعدادات',all:'الكل',points:'أبرز النقاط',full:'اقرأ المقالات كاملة',open:'فتح',back:'رجوع',save:'احفظ الخبر',more:'أخبار أخرى',ph:'ابحث عن عنوان أو موضوع أو مصدر',none:'لا توجد نتائج. جرّب كلمة أخرى.',nosaved:'لا توجد أخبار محفوظة بعد. اضغط على علامة الحفظ في أي خبر ليظهر هنا.',lang:'اللغة',look:'المظهر',light:'فاتح',dark:'داكن',size:'حجم الخط',sizes:['صغير','متوسط','كبير'],sources:'المصادر',srcp:'يعرض كل خبر أسماء مصادره وروابط المقالات الأصلية.',ai:'كتب الذكاء الاصطناعي هذا الملخص استنادا إلى التقارير أعلاه. راجع المصادر الأصلية قبل الاعتماد عليه.',load:'جار تحميل الأخبار…',err:'تعذر تحميل الأخبار. تحقق من الاتصال، ثم افتح التطبيق مرة أخرى.',today:'اليوم',yest:'أمس',markets:'الأسواق',metals:{g:'ذهب',s:'فضة',p:'بلاتين'},k1:'1 كيلو، عيار 24',k2:'1 كيلو، نقي',pg:'للغرام',nxt:'السعر التالي خلال',sec:'ثانية',rg:{h:'ساعة',d:'يوم',m:'شهر',y:'سنة'},wt:'جار تحميل الرسم…',noch:'الرسم البياني غير متاح الآن.',tapc:'سعر الغرام الواحد',fut:'تعتمد رسوم الفضة والبلاتين والفترات الأطول على أسعار العقود الآجلة، وقد تختلف قليلا عن السعر أعلاه.',oz:'السعر العالمي، أونصة واحدة',share:'شارك التطبيق',liveNow:'سعر مباشر، يُفحص كل 10 ثوان',late:'السوق مغلق أو السعر المباشر متأخر. هذا آخر سعر.',mt:'الذهب والأسواق',kilo:'كيلو الذهب عيار 24',kwd:'د.ك',usd:'دولار',cur:'العملة',asof:'السعر عند',nolive:'هذا السعر ليس مباشرا، ويتغير مع تحديث التطبيق ثلاث مرات يوميا.',w:'الوزن',k:'عيار',gram:'غرام',grams:'غرامات',kg:'1 كيلو',bykarat:'السعر حسب الوزن',others:'النفط والأسهم',silver:'الفضة، كيلو واحد',price:'السعر',chg:'التغير',calc:'محسوب من السعر العالمي الفوري وسعر الدولار. تضيف محلات الكويت المصنعية والربح فيكون سعرها أعلى. هذه معلومات وليست نصيحة بالشراء أو البيع.',nomk:'أسعار الأسواق غير متاحة الآن.',where:'مكان الحدث'}};
 const ICON={home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>',saved:'<path d="M6 3h12v18l-6-5-6 5z"/>',settings:'<path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/>',back:'<path d="M15 5l-7 7 7 7"/>',share:'<path d="M12 15V4M8 7l4-4 4 4M6 11H5v9h14v-9h-1"/>',markets:'<path d="M3 20h18M4 15l5-5 4 3 7-8M15 5h5v5"/>'};
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('mujaz-'+k))??d}catch{return d}};
@@ -236,18 +253,44 @@ const seg=(k,name,opts,cur)=>`<section class="set"><h2>${name}</h2><div class="s
 let M=null,cur=load('cur','kwd');
 const num=(n,d)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const chg=c=>typeof c==='number'?`<span class="${c<0?'down':'up'}"><bdi>${c>0?'+':''}${num(c,2)}%</bdi></span>`:'';
-const BARS='<svg viewBox="0 0 400 150" aria-hidden="true"><path d="M0 128h400v22H0z" fill="#8a5200"/><g><path d="M42 74h118l22 54H20z" fill="#ffd000"/><path d="M58 58h88l14 16H42z" fill="#fff3a6"/><path d="M160 74l22 54h-34l-14-54z" fill="#c98500"/></g><g transform="translate(196)"><path d="M42 74h118l22 54H20z" fill="#ffd000"/><path d="M58 58h88l14 16H42z" fill="#fff3a6"/><path d="M160 74l22 54h-34l-14-54z" fill="#c98500"/></g><g transform="translate(98 -56)"><path d="M42 74h118l22 54H20z" fill="#ffdf3d"/><path d="M58 58h88l14 16H42z" fill="#fffbd0"/><path d="M160 74l22 54h-34l-14-54z" fill="#dd9500"/><text x="92" y="110" text-anchor="middle" font-size="24" font-weight="700" fill="#7a4a00" font-family="Arial,sans-serif">1 KG</text></g></svg>';
+const OZ=31.1034768,LIVE={g:{v:0},s:{v:0},p:{v:0},fx:0,fxAt:0,next:0},SYM={g:'XAU',s:'XAG',p:'XPT'},CH={g:'xau',s:'silver',p:'platinum'};
+const PUR={g:[['24',1],['22',22/24],['21',21/24],['18',.75]],s:[['999',.999],['925',.925]],p:[['999',.999],['950',.95]]};
+let mt='g',rg='d';const HIST={};
+const kept=k=>k==='g'?M?.gold:k==='s'?M?.silver:null;
+const price=()=>LIVE[mt].v||kept(mt)?.usd_oz||0;
+const rate=()=>cur==='kwd'?(LIVE.fx||M?.usd_kwd||0):1;
+const dig=v=>cur==='kwd'?3:v<10?3:2;
+const series=()=>{const h=HIST[mt+rg];if(!h?.pts)return null;let p=h.pts;if(LIVE[mt].v&&mt==='g'&&rg!=='y'&&rg!=='m')p=[...p,...(LIVE[mt].log||[]).filter(x=>x[0]>p[p.length-1][0])];if(rg==='h'){const e=p[p.length-1][0];p=p.filter(x=>x[0]>=e-3600)}return p};
+const chart=t=>{
+  const h=HIST[mt+rg],p=series();
+  if(!p||p.length<2)return `<div class="wait" role="status">${h?.err?t.noch:t.wt}</div>`;
+  const W=Math.min(860,(view.clientWidth||390)-40)-24,H=230,l=54,b=26,k=rate()/OZ,v=p.map(x=>x[1]*k),lo=Math.min(...v),hi=Math.max(...v),pad=(hi-lo)*.12||hi*.001,y0=lo-pad,y1=hi+pad,t0=p[0][0],t1=p[p.length-1][0];
+  const X=s=>l+(s-t0)/(t1-t0)*(W-l-8),Y=n=>8+(y1-n)/(y1-y0)*(H-b-16),span=y1-y0,d=span<.05?3:span<5?2:span<50?1:0;
+  const fm=s=>new Date(s*1e3).toLocaleString(loc(),rg==='h'||rg==='d'?{hour:'numeric',minute:'2-digit'}:rg==='m'?{day:'numeric',month:'short'}:{month:'short',year:'2-digit'});
+  const line=p.map((x,i)=>`${i?'L':'M'}${X(x[0]).toFixed(1)} ${Y(v[i]).toFixed(1)}`).join('');
+  chart.at=x=>{let i=0,m=1e9;p.forEach((q,n)=>{const e=Math.abs(X(q[0])-x);if(e<m){m=e;i=n}});return{x:X(p[i][0]),y:Y(v[i]),n:`${num(v[i],dig(v[i]))} ${T[L][cur]}`,s:new Date(p[i][0]*1e3).toLocaleString(loc(),rg==='y'?{day:'numeric',month:'short',year:'numeric'}:{day:'numeric',month:'short',hour:rg==='m'?undefined:'numeric',minute:rg==='m'?undefined:'2-digit'})}};chart.w=W;
+  return `<svg id="cv" viewBox="0 0 ${W} ${H}" direction="ltr" role="img" aria-label="${t.tapc}">${[0,1,2,3].map(i=>{const n=y0+pad/2+(y1-y0-pad)*i/3;return `<path d="M${l} ${Y(n)}H${W-8}" stroke="#24434c"/><text x="${l-8}" y="${Y(n)+4}" text-anchor="end">${num(n,d)}</text>`}).join('')}${[0,1/3,2/3,1].map((f,i)=>`<text x="${l+f*(W-l-8)}" y="${H-4}" text-anchor="${i===0?'start':i===3?'end':'middle'}">${fm(t0+(t1-t0)*f)}</text>`).join('')}<path d="${line}L${X(t1)} ${H-b}L${l} ${H-b}Z" fill="#ffd34d" opacity=".16"/><path d="${line}" fill="none" stroke="#ffd34d" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${X(t1)}" cy="${Y(v[v.length-1])}" r="5" fill="#ffd34d"/><g id="hv"></g></svg>`};
+const loadHist=async()=>{
+  const k=mt+rg,h=HIST[k]||(HIST[k]={}),now=Date.now();if(h.busy||(h.pts&&now-h.t<3e5)||(h.err&&now-h.t<45e3))return;h.busy=1;
+  const gold=mt==='g'&&(rg==='h'||rg==='d'),u=gold?'https://xaus.com/api/v1/intraday?hours=24':`https://xaus.com/api/v1/chart?symbol=${CH[mt]}&${rg==='m'?'range=1mo&interval=1d':rg==='y'?'range=1y&interval=1wk':'range=1d&interval=5m'}`;
+  try{const x=await get(u),p=(x.points||[]).map(q=>[q.t,gold?q.p:q.c]).filter(q=>q[0]>0&&q[1]>0).sort((a,b)=>a[0]-b[0]);if(p.length<2)throw 0;h.pts=p;h.err=0}catch{h.err=1}
+  h.t=Date.now();h.busy=0;if(tab==='markets'&&k===mt+rg)again();
+};
 const pages={
   markets(t){
-    if(!(M?.gold?.usd_oz>0&&M.usd_kwd>0))return `<h1>${t.mt}</h1><p class="empty">${t.nomk}</p>`;
-    const on=LIVE.g>0,fresh=on&&Date.now()-LIVE.ok<4e4&&Date.now()-LIVE.at<6e5,f=cur==='kwd'?(LIVE.fx||M.usd_kwd):1,g=(on?LIVE.g:M.gold.usd_oz)/31.1034768*f,d=cur==='kwd'?3:2,u=t[cur],KS=[24,22,21,18];
-    const w=[[1,`1 ${t.gram}`],[10,`10 ${t.grams}`],[100,`100 ${L==='ar'?t.gram:t.grams}`],[1000,t.kg]];
+    const oz=price(),f=rate(),lv=LIVE[mt],on=lv.v>0,fresh=on&&Date.now()-lv.ok<4e4&&Date.now()-lv.at<6e5,u=t[cur];
     const link=(x,n)=>/^https:\/\//.test(x||'')?`<a href="${esc(x)}" target="_blank" rel="noopener">${n}</a>`:n;
-    return `<h1>${t.mt}</h1><div class="cur" role="group" aria-label="${t.cur}">${['kwd','usd'].map(c=>`<button data-cur="${c}" aria-pressed="${c===cur}">${t[c]}</button>`).join('')}</div>
-<section class="gold"><h2>${t.kilo}</h2><p class="big"><bdi>${num(g*1000,0)}</bdi> <small>${u}</small>${on&&LIVE.dir?` <small class="${LIVE.dir>0?'up':'down'}" aria-hidden="true">${LIVE.dir>0?'▲':'▼'}</small>`:''}</p><p class="when">${fresh?'<i class="dot"></i>':''}${!on&&typeof M.gold.chg==='number'?`<bdi>${M.gold.chg>0?'+':''}${num(M.gold.chg,2)}%</bdi> · `:''}${t.asof} ${new Date(on?LIVE.at:M.at).toLocaleString(loc(),{day:'numeric',month:'long',hour:'numeric',minute:'2-digit',...(on&&{second:'2-digit'})})}</p>${BARS}</section><p class="fine">${fresh?t.liveNow:t.late}</p>
-<h2>${t.bykarat} (${u})</h2><table class="mk"><thead><tr><th>${t.w}</th>${KS.map(k=>`<th>${k}</th>`).join('')}</tr></thead><tbody>${w.map(([n,l])=>`<tr><td>${l}</td>${KS.map(k=>`<td><bdi>${num(g*n*k/24,n===1?(d===3?2:2):n<1000?1:0)}</bdi></td>`).join('')}</tr>`).join('')}</tbody></table><p class="fine">${t.calc}</p>
-<h2>${t.others}</h2><table class="mk"><thead><tr><th></th><th>${t.price}</th><th>${t.chg}</th></tr></thead><tbody>${(LIVE.s||M.silver?.usd_oz)>0?`<tr><td>${t.silver}</td><td><bdi>${num((LIVE.s||M.silver.usd_oz)/31.1034768*1000*f,0)}</bdi><small>${u}</small></td><td>${LIVE.s?'':chg(M.silver.chg)}</td></tr>`:''}${(M.items||[]).map(x=>`<tr><td>${link(x.url,esc(x[L==='ar'?'name_ar':'name_en']))}<small>${esc(x[L==='ar'?'note_ar':'note_en'])}</small></td><td><bdi>${esc(x.value)}</bdi></td><td>${chg(x.chg)}</td></tr>`).join('')}</tbody></table>
-<p class="fine">${t.sources}: ${[...(on?[{name:'gold-api.com',url:'https://gold-api.com'},{name:'xaus.com',url:'https://xaus.com'}]:[]),...(M.sources||[])].map(x=>link(x.url,`<bdi>${esc(x.name)}</bdi>`)).join(' · ')}</p>`},
+    const seg=`<div class="segm" role="group">${['g','s','p'].map(k=>`<button data-mt="${k}" aria-pressed="${k===mt}">${t.metals[k]}</button>`).join('')}</div>`;
+    const others=M?.items?.length?`<h2>${t.others}</h2><table class="mk"><thead><tr><th></th><th>${t.price}</th><th>${t.chg}</th></tr></thead><tbody>${M.items.map(x=>`<tr><td>${link(x.url,esc(x[L==='ar'?'name_ar':'name_en']))}<small>${esc(x[L==='ar'?'note_ar':'note_en'])}</small></td><td><bdi>${esc(x.value)}</bdi></td><td>${chg(x.chg)}</td></tr>`).join('')}</tbody></table>`:'';
+    if(!(oz>0&&f>0))return `<div class="mk0"><div class="page">${seg}<p class="empty">${t.nomk}</p>${others}</div></div>`;
+    const g=oz/OZ*f,pu=PUR[mt],w=[[1,`1 ${t.gram}`],[10,`10 ${t.grams}`],[100,`100 ${L==='ar'?t.gram:t.grams}`],[1000,t.kg]],lab=x=>mt==='g'?(L==='ar'?`${t.k} ${x}`:`${x}k`):x;
+    return `<div class="mk0"><div class="page">${seg}
+<section class="now"><h2>${mt==='g'?t.k1:t.k2}</h2><div class="cur" role="group" aria-label="${t.cur}">${['kwd','usd'].map(c=>`<button data-cur="${c}" aria-pressed="${c===cur}">${t[c]}</button>`).join('')}</div><p class="big"><bdi>${num(g*1000,0)}</bdi> <small>${u}</small>${lv.dir?` <small class="${lv.dir>0?'up':'down'}" aria-hidden="true">${lv.dir>0?'▲':'▼'}</small>`:''}</p>
+<p class="when">${t.oz}: <b><bdi>$${num(oz,2)}</bdi></b></p><p class="when">${fresh?'<i class="dot"></i>':''}${t.asof} ${new Date(on?lv.at:M.at).toLocaleString(loc(),{day:'numeric',month:'long',hour:'numeric',minute:'2-digit',...(on&&{second:'2-digit'})})}</p>${fresh?'':`<p class="when">${t.late}</p>`}</section>
+<div class="kar">${pu.map(([n,q])=>`<div><span>${lab(n)}</span><b><bdi>${num(g*q,dig(g*q))}</bdi></b></div>`).join('')}</div>
+<section class="cht"><div class="hd"><span id="tip">${t.tapc}, ${u}</span><span>${t.nxt} <b id="cd">10</b> ${t.sec}</span></div>${chart(t)}<div class="rng" role="group">${['h','d','m','y'].map(k=>`<button data-rg="${k}" aria-pressed="${k===rg}">${t.rg[k]}</button>`).join('')}</div></section>
+<h2>${t.bykarat} (${u})</h2><table class="mk"><thead><tr><th>${t.w}</th>${pu.map(([n])=>`<th>${lab(n)}</th>`).join('')}</tr></thead><tbody>${w.map(([n,l])=>`<tr><td>${l}</td>${pu.map(([,q])=>`<td><bdi>${num(g*n*q,n===1?2:n<1000?1:0)}</bdi></td>`).join('')}</tr>`).join('')}</tbody></table><p class="fine">${t.calc} ${t.fut}</p>${others}
+<p class="fine">${t.sources}: ${[{name:'gold-api.com',url:'https://gold-api.com'},{name:'xaus.com',url:'https://xaus.com'},...(M?.sources||[])].map(x=>link(x.url,`<bdi>${esc(x.name)}</bdi>`)).join(' · ')}</p></div></div>`},
   home(t){const has=Object.keys(SEC).filter(k=>S.some(s=>s.cat===k));if(sec&&!has.includes(sec))sec='';
     const list=S.filter(s=>!sec||s.cat===sec);
     return `<div class="secs">${[['',t.all],...has.map(k=>[k,SEC[k][L==='ar'?1:0]])].map(([k,n])=>`<button data-sec="${k}" aria-pressed="${k===sec}">${n}</button>`).join('')}</div>${list.length?`<div class="tiles">${list.map(tile).join('')}</div>`:`<p class="page empty">${t.none}</p>`}`},
@@ -269,7 +312,7 @@ const draw=(top=0)=>{
   $('tabs').innerHTML=['home','markets','search','saved','settings'].map(k=>`<button data-tab="${k}"${k===tab?' aria-current="page"':''}>${ic(k)}${t[k]}</button>`).join('');
   view.style.fontSize=[15,16,19][size]+'px';
   if(story!==null&&!S.some(s=>s.id===story))story=null;
-  const bad=state!=='ok'&&tab!=='settings'&&!(tab==='markets'&&M),wide=!bad&&(story!==null||tab==='home'),html=bad?`<p class="empty" role="status">${t[state]}</p>`:pages[story===null?tab:'story'](t);
+  const bad=state!=='ok'&&tab!=='settings'&&!(tab==='markets'&&M),wide=!bad&&(story!==null||tab==='home'||tab==='markets'),html=bad?`<p class="empty" role="status">${t[state]}</p>`:pages[story===null?tab:'story'](t);
   view.innerHTML=wide?html:`<div class="page">${html}</div>`;
   if($('q'))$('q').value=q;
   view.scrollTop=top;
@@ -283,6 +326,8 @@ $('app').addEventListener('click',e=>{
   else if(d.tab){tab=d.tab;story=null;draw();if(tab==='markets')tick();document.querySelector(`[data-tab=${tab}]`).focus()}
   else if('sec' in d){sec=d.sec;draw();const n=document.querySelector(`[data-sec="${sec}"]`);n.focus();n.scrollIntoView({block:'nearest',inline:'center'})}
   else if(d.story){if(story===null)pos=view.scrollTop;story=d.story;draw();view.focus()}
+  else if(d.mt){mt=d.mt;draw(view.scrollTop);document.querySelector(`[data-mt=${mt}]`).focus();tick()}
+  else if(d.rg){rg=d.rg;draw(view.scrollTop);document.querySelector(`[data-rg=${rg}]`).focus();loadHist()}
   else if(d.cur){cur=d.cur;keep('cur',cur);draw(view.scrollTop);document.querySelector(`[data-cur=${cur}]`).focus()}
   else if('back' in d){const was=story;story=null;draw(pos);document.querySelector(`[data-story="${CSS.escape(was)}"]`)?.focus({preventScroll:true})}
   else if(d.save){const u=d.save,on=!saved.includes(u);saved=on?[...saved,u]:saved.filter(x=>x!==u);keep('saved',saved);prefs?.set({saved}).catch(()=>{});b.setAttribute('aria-pressed',on);if(tab==='saved'&&story===null){draw(view.scrollTop);view.focus()}}
@@ -300,21 +345,24 @@ const news=async()=>{
     stamp=n.at;M=n.markets||M;put(n.stories||[]);again()
   }catch{if(state==='load'){state='err';again()}}
 };
-// Live gold and silver: asked every 10 seconds while the markets page is open. Services: gold-api.com, then xaus.com
-const LIVE={g:0,s:0,at:0,ok:0,dir:0,fx:0,fxAt:0};
+// Live metals: asked every 10 seconds while the markets page is open. Services: gold-api.com, then xaus.com
 const get=async u=>{const c=new AbortController(),k=setTimeout(()=>c.abort(),8000);try{const x=await fetch(u,{signal:c.signal,cache:'no-store'});if(!x.ok)throw 0;return await x.json()}finally{clearTimeout(k)}};
 const sane=(v,ref)=>typeof v==='number'&&v>0&&(!(ref>0)||Math.abs(v/ref-1)<.25);
-const setGold=(g,at)=>{if(!sane(g,LIVE.g||M?.gold?.usd_oz))throw 0;if(LIVE.g&&g!==LIVE.g)LIVE.dir=g>LIVE.g?1:-1;LIVE.g=g;LIVE.at=at;LIVE.ok=Date.now()};
+const setP=(k,v,at)=>{const o=LIVE[k];if(!sane(v,o.v||kept(k)?.usd_oz))throw 0;if(o.v&&v!==o.v)o.dir=v>o.v?1:-1;o.v=v;o.at=at;o.ok=Date.now();o.log=[...(o.log||[]),[Math.floor(at/1e3),v]].slice(-400)};
 let busy=false;
 const tick=async()=>{
-  if(tab!=='markets'||document.hidden||busy||!M)return;busy=true;
+  LIVE.next=Date.now()+1e4;
+  if(tab!=='markets'||document.hidden||busy)return;busy=true;const k=mt;loadHist();
   try{
-    if(Date.now()-LIVE.fxAt>36e5){LIVE.fxAt=Date.now();get('https://xaus.com/api/v1/spot').then(x=>{const k=x.fx_rates?.KWD;if(sane(k,M.usd_kwd))LIVE.fx=k}).catch(()=>{})}
-    try{const [a,b]=await Promise.all([get('https://api.gold-api.com/price/XAU'),get('https://api.gold-api.com/price/XAG').catch(()=>null)]);setGold(a.price,Date.parse(a.updatedAt)||Date.now());if(b&&sane(b.price,LIVE.s||M.silver?.usd_oz))LIVE.s=b.price}
-    catch{const x=await get('https://xaus.com/api/v1/spot');setGold(x.spot_usd_oz,Date.parse(x.data_state?.as_of||x.updated_at)||Date.now());if(sane(x.silver_usd_oz,LIVE.s||M.silver?.usd_oz))LIVE.s=x.silver_usd_oz}
+    if(Date.now()-LIVE.fxAt>36e5){LIVE.fxAt=Date.now();get('https://xaus.com/api/v1/spot').then(x=>{const q=x.fx_rates?.KWD;if(sane(q,M?.usd_kwd||.31)){LIVE.fx=q;again()}}).catch(()=>{LIVE.fxAt=Date.now()-35e5})}
+    try{const a=await get('https://api.gold-api.com/price/'+SYM[k]);setP(k,a.price,Date.parse(a.updatedAt)||Date.now())}
+    catch{if(k==='p')throw 0;const x=await get('https://xaus.com/api/v1/spot');setP(k,k==='g'?x.spot_usd_oz:x.silver_usd_oz,Date.parse(x.data_state?.as_of||x.updated_at)||Date.now())}
   }catch{}
-  busy=false;if(tab==='markets'&&story===null)draw(view.scrollTop);
+  busy=false;if(tab==='markets'&&story===null)draw(view.scrollTop);if(k!==mt)tick();
 };
+setInterval(()=>{const c=$('cd');if(c)c.textContent=String(Math.max(0,Math.ceil((LIVE.next-Date.now())/1e3))).padStart(2,'0')},500);
+const tip=e=>{const c=e.target.closest?.('#cv');if(!c||!chart.at)return;const q=c.getBoundingClientRect(),a=chart.at((e.clientX-q.left)*chart.w/q.width);$('hv').innerHTML=`<path d="M${a.x} 8V204" stroke="#fff" stroke-width="1" opacity=".6"/><circle cx="${a.x}" cy="${a.y}" r="6" fill="#fff"/>`;$('tip').innerHTML=`<b><bdi>${a.n}</bdi></b> ${a.s}`};
+view.addEventListener('pointermove',tip);view.addEventListener('pointerdown',tip);
 setInterval(tick,10000);
 setInterval(()=>{if(!document.hidden)news()},3e5);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(Date.now()-got>6e4)news();tick()}});
