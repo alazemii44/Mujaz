@@ -1,6 +1,32 @@
 {
- "at": "2026-12-31T22:18:20+03:00",
+ "at": "2027-01-01T00:13:27+03:00",
  "stories": [
+  {
+   "id": "20270101-kuwait-final-cancellation-online",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 3,
+   "title_en": "Kuwait moves final work and travel cancellation requests online",
+   "title_ar": "الكويت تنقل طلبات الإلغاء النهائي للعمل والسفر إلى نظام إلكتروني",
+   "sum_en": "From 1 January, final employment and final travel cancellation requests go through a new electronic system, the Public Authority for Manpower says. It replaces the route through the labour complaints system.",
+   "sum_ar": "اعتبارا من 1 يناير تقدم طلبات الإلغاء النهائي للعمل والإلغاء النهائي للسفر عبر نظام إلكتروني جديد، بحسب الهيئة العامة للقوى العاملة، بدلا من نظام الشكاوى العمالية.",
+   "points_en": [
+    "Employers are notified electronically as soon as a worker files a final travel cancellation request.",
+    "Approval takes seven days in certain cases, such as when the employer's file is suspended over unpaid wages.",
+    "The authority says a request does not mean the worker has given up any rights or received all dues."
+   ],
+   "points_ar": [
+    "يصل إشعار إلكتروني إلى صاحب العمل فور تقديم العامل طلب الإلغاء النهائي للسفر.",
+    "تقلص مدة الموافقة إلى سبعة أيام في حالات معينة، منها إيقاف ملف صاحب العمل بسبب أجور غير مدفوعة.",
+    "تؤكد الهيئة أن تقديم الطلب لا يعني تنازل العامل عن حقوقه أو تسلمه جميع مستحقاته."
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/kuwait-shifts-final-travel-cancellation-requests-to-online-system-from-january-1/"
+    }
+   ]
+  },
   {
    "cap_ar": "أسير أُفرج عنهم",
    "cap_en": "prisoners released",
@@ -132,6 +158,40 @@
    "title_ar": "قفزة في أسعار النفط بعد تقرير عن دراسة ترامب ضربات جديدة على إيران",
    "title_en": "Oil jumps on report that Trump is weighing new strikes on Iran",
    "id": "oil"
+  },
+  {
+   "id": "20261230-kuwait-exam-results",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 4,
+   "title_en": "Kuwait opens inquiry into fault that delayed school results",
+   "title_ar": "الكويت تشكل لجنة تحقيق في الخلل الذي أخر نتائج الطلبة",
+   "sum_en": "The education minister has formed a committee to investigate the technical fault in issuing first-term results. The ministry says students' original marks are not affected.",
+   "sum_ar": "شكل وزير التربية لجنة تحقيق إدارية في الخلل الفني الذي رافق إصدار نتائج الفصل الأول، وتؤكد الوزارة أن الدرجات الأصلية للطلبة لم تتأثر.",
+   "points_en": [
+    "The committee has two weeks from the start of its work to submit a final report.",
+    "It will also determine any disciplinary responsibility.",
+    "Results are being checked before students and parents can see them again; no date was given."
+   ],
+   "points_ar": [
+    "أمام اللجنة أسبوعان من بدء عملها لتقديم تقريرها النهائي.",
+    "ستحدد اللجنة أيضا المسؤوليات التأديبية إن وجدت.",
+    "يجري تدقيق النتائج قبل إتاحتها مجددا للطلبة وأولياء الأمور، ولم يعلن موعد لذلك."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391557"
+    },
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56467/kuwait/other-news/glitch-delays-exam-results/"
+    },
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/kuwait-temporarily-withholds-first-semester-results-for-grades-4-5-and-all-middle-school-grades/"
+    }
+   ]
   },
   {
    "cap_ar": "الحد الأدنى لمدة الحظر",
@@ -286,6 +346,32 @@
    "title_ar": "عاصفة تغمر بلدات في كاليفورنيا وتضع لوس أنجلوس في حالة تأهب قصوى",
    "title_en": "California storm floods towns and puts Los Angeles on high alert",
    "id": "20261231-california-storm"
+  },
+  {
+   "id": "20261231-kuwait-heirs-companies",
+   "cat": "business",
+   "date": "2026-12-31",
+   "rank": 6,
+   "title_en": "Kuwait gives heirs of industrial plots six more months to set up companies",
+   "title_ar": "الكويت تمدد مهلة تأسيس شركات ورثة القسائم الصناعية ستة أشهر",
+   "sum_en": "The Public Authority for Industry has extended the deadline for heirs of service, craft and commercial industrial plot holders to set up a company. They now have until 30 June 2027.",
+   "sum_ar": "مددت الهيئة العامة للصناعة المهلة الممنوحة لورثة أصحاب القسائم الصناعية الخدمية والحرفية والتجارية لتأسيس شركة خاصة بهم حتى 30 يونيو 2027.",
+   "points_en": [
+    "The extra period runs from 1 January to 30 June 2027.",
+    "It is meant to give heirs time to complete legal and administrative requirements.",
+    "In June the authority asked plot holders, including heirs, to update their data."
+   ],
+   "points_ar": [
+    "تمتد المهلة الإضافية من 1 يناير إلى 30 يونيو 2027.",
+    "تهدف إلى منح الورثة وقتا لاستكمال المتطلبات القانونية والإدارية.",
+    "كانت الهيئة قد طلبت في يونيو من أصحاب القسائم، ومنهم الورثة، تحديث بياناتهم."
+   ],
+   "sources": [
+    {
+     "name": "Al-Rai",
+     "url": "https://alraimedia.com/article/10887580/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%AA%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D8%AB%D8%A9-6-%D8%A3%D8%B4%D9%87%D8%B1"
+    }
+   ]
   },
   {
    "cap_ar": "الرسوم اعتبارا من 1 يناير",
@@ -590,36 +676,6 @@
    "title_ar": "إصابات إيبولا في الكونغو الديمقراطية تتجاوز 14 ألفا",
    "title_en": "Ebola cases in DR Congo pass 14,000",
    "id": "20261230-ebola-congo"
-  },
-  {
-   "cat": "gulf",
-   "date": "2026-12-30",
-   "points_ar": [
-    "يقع الخلل في النظام الإلكتروني الخاص بإصدار النتائج.",
-    "تعمل فرق فنية على إصلاحه ومراجعة النتائج.",
-    "ستعود النتائج بعد أن تتأكد الوزارة من دقتها."
-   ],
-   "points_en": [
-    "The fault is in the electronic system that issues results.",
-    "Technical teams are fixing it and reviewing the results.",
-    "Results will return once the ministry has confirmed they are accurate."
-   ],
-   "rank": 2,
-   "sources": [
-    {
-     "name": "Kuwait Times",
-     "url": "https://kuwaittimes.com/article/56467/kuwait/other-news/glitch-delays-exam-results/"
-    },
-    {
-     "name": "Times Kuwait",
-     "url": "https://timeskuwait.com/kuwait-temporarily-withholds-first-semester-results-for-grades-4-5-and-all-middle-school-grades/"
-    }
-   ],
-   "sum_ar": "أوقفت وزارة التربية مؤقتا عرض نتائج الفصل الأول للصفين الرابع والخامس وجميع صفوف المرحلة المتوسطة، وتؤكد أن درجات الطلبة لم تتغير.",
-   "sum_en": "The Education Ministry paused first-term results for grades 4 and 5 and all intermediate classes. It says students' marks have not changed.",
-   "title_ar": "الكويت تحجب نتائج بعض الصفوف مؤقتا بسبب خلل تقني",
-   "title_en": "Kuwait holds back some school results after a technical fault",
-   "id": "20261230-kuwait-exam-results"
   },
   {
    "cat": "gulf",
