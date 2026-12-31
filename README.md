@@ -7,4 +7,4 @@ News in brief, in Arabic and English, with links to every source, and a live gol
 
 Story summaries are written by AI from the linked reports. Check the originals before relying on them. Prices are information, not financial advice.
 
-Credits: flags from [flag-icons](https://github.com/lipis/flag-icons) (MIT), map from [Natural Earth](https://www.naturalearthdata.com), live metal prices from [gold-api.com](https://gold-api.com) and [xaus.com](https://xaus.com).
+Credits: Earth pictures from NASA, clouds and picture files via [three-globe](https://github.com/vasturiano/three-globe) (MIT), flags from [flag-icons](https://github.com/lipis/flag-icons) (MIT), map from [Natural Earth](https://www.naturalearthdata.com), live metal prices from [gold-api.com](https://gold-api.com) and [xaus.com](https://xaus.com).

@@ -28,28 +28,22 @@ button,.btn{font:600 16px/1.3 "IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,s
 <main id="app">
 
 <style>
-#welcome{position:absolute;inset:0;z-index:9;background:#0b2a31;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
-#wall{position:absolute;inset:-12% -22% 22%;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;transform:rotate(-9deg)}
-#wall div{display:grid;gap:12px;align-content:start;animation:up 46s linear infinite;will-change:transform}
-#wall div:nth-child(2){animation-name:dn;animation-duration:54s}
-#wall div:nth-child(3){animation-duration:62s}
-#wall svg{display:block;width:100%;aspect-ratio:1;border-radius:18px}
-@keyframes up{to{transform:translateY(calc(-50% - 6px))}}
-@keyframes dn{from{transform:translateY(calc(-50% - 6px))}}
-#welcome::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0b2a31 38%,#0b2a31e6 50%,#0b2a3100 74%)}
+#welcome{position:absolute;inset:0;z-index:9;background:#02060c;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+#globe{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.4s}
+#globe.on{opacity:1}
+#welcome::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#02060c 26%,#02060ccc 42%,#02060c00 62%)}
 #wel{position:relative;z-index:1;width:100%;max-width:520px;margin:0 auto;padding:0 24px calc(28px + env(safe-area-inset-bottom,0px));text-align:center}
 #wel h1{font-size:clamp(84px,26vw,128px);line-height:1.25;font-weight:700}
 #wel h1+p{font-size:20px;font-weight:600;line-height:1.5}
 #wel h1+p+p{font-size:16px;opacity:.85;margin:2px 0 26px}
 #wel nav{display:grid;gap:12px}
 #wel button{min-height:60px;border-radius:18px;font-size:20px;font-weight:700}
-#go-ar{background:#ff6b4a;color:#1d0700}#go-en{background:#fff;color:#0b2a31}
+#go-ar{background:#fff;color:#02060c}#go-en{background:#ffffff1f;color:#fff;border:1px solid #ffffff66}
 #wel button:active{transform:scale(.98)}
 #welcome :focus-visible{outline-color:#ffd34d}
-@media(min-width:720px){#wall{inset:-20% -6% 0;grid-template-columns:repeat(3,1fr);gap:20px}}
 </style>
 <section id="welcome" hidden>
-<div id="wall" aria-hidden="true"></div>
+<canvas id="globe" aria-hidden="true"></canvas>
 <div id="wel"><h1 lang="ar">موجز</h1>
 <p lang="ar" dir="rtl">أخبار العالم بإيجاز، وسعر الذهب مباشرة</p>
 <p>World news in brief, and live gold prices</p>
@@ -233,8 +227,58 @@ const SCENES=[
 ['chip','','#00e5ff','#7c4dff','#12063a','<path d="M130 10v240M165 10v240M200 10v240M235 10v240M270 10v240M80 60h240M80 95h240M80 130h240M80 165h240M80 200h240" stroke="#ffe600" stroke-width="9"/><rect x="104" y="34" width="192" height="192" rx="22" fill="#12063a"/><rect x="146" y="76" width="108" height="108" rx="14" fill="#ff3d9a"/><path d="M174 160l26-60 26 60M184 142h32" fill="none" stroke="#fff" stroke-width="11"/>'],
 ['atom','','#ff006e','#ffbe0b','#3d0026','<g fill="none" stroke="#fff" stroke-width="13"><ellipse cx="200" cy="130" rx="160" ry="54"/><ellipse cx="200" cy="130" rx="116" ry="48" transform="rotate(60 200 130)"/><ellipse cx="200" cy="130" rx="116" ry="48" transform="rotate(120 200 130)"/></g><circle cx="200" cy="130" r="30" fill="#3a86ff"/><circle cx="350" cy="112" r="14" fill="#3d0026"/><circle cx="142" cy="32" r="14" fill="#3d0026"/>']
 ].map(([n,p,a,b,d,x])=>({n,re:p&&new RegExp('\\b(?:'+p+')','i'),a,b,d,x}));
-const WALL=[['towers','goal','oil','film','hack'],['dove','party','astro','car','money'],['plane','phone','heart','hoop','sun']];
-$('wall').innerHTML=WALL.map(c=>`<div>${[...c,...c].map(n=>{const x=SCENES.find(q=>q.n===n);return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" style="background:linear-gradient(${x.a},${x.b})">${x.x}</svg>`}).join('')}</div>`).join('');
+// Welcome page: Earth from NASA satellite pictures (day, night lights, clouds), drawn on the graphics chip
+const globe=()=>{
+  const c=$('globe');if(globe.on||!c)return;globe.on=1;
+  const gl=c.getContext('webgl',{alpha:true,antialias:false,powerPreference:'low-power'});if(!gl)return;
+  const sh=(k,x)=>{const o=gl.createShader(k);gl.shaderSource(o,x);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o};
+  const pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;
+uniform vec2 res,ctr;uniform float rad,lon,lat,ct;uniform sampler2D day,night,cloud;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+void main(){
+  vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y),p=(f-ctr)/rad;p.y=-p.y;float r=length(p);
+  vec3 sun=normalize(vec3(-.86,.4,-.34)),col;
+  vec2 q=floor(f/(res.x/200.));float st=h(q);col=vec3(.8,.88,1.)*step(.9965,st)*(.25+.75*h(q+7.))*smoothstep(.55,.0,length(fract(f/(res.x/200.))-.5));
+  float side=clamp(dot(normalize(vec3(p,.0001)),sun)*.5+.5,0.,1.);
+  float e=2./rad,o=max(r-1.,0.);col+=vec3(.2,.48,1.)*exp(-o*17.)*(.12+.95*smoothstep(.25,.95,side));
+  {
+    vec2 c2=p*min(1.,.9985/max(r,.0001));vec3 n=vec3(c2,sqrt(1.-dot(c2,c2)));float cy=cos(lat),sy=sin(lat);
+    vec3 m=vec3(n.x,n.y*cy+n.z*sy,-n.y*sy+n.z*cy);
+    float la=asin(clamp(m.y,-1.,1.)),lo=atan(m.x,m.z)+lon;
+    vec2 uv=vec2(lo/6.2831853+.5,.5-la/3.14159265);
+    float d=dot(n,sun),li=smoothstep(-.06,.3,d);
+    float cl=texture2D(cloud,vec2(uv.x+ct,uv.y)).r;
+    vec3 D=texture2D(day,uv).rgb;D=mix(D*1.25,vec3(1.),cl*.85);
+    vec3 N=texture2D(night,uv).rgb;float g=smoothstep(.1,.55,N.r);
+    vec3 dark=N*vec3(.4,.5,.74)+vec3(1.,.76,.42)*g*2.7*(1.-cl*.35)+vec3(.05,.07,.11)*cl;
+    vec3 k=mix(dark,D*(.12+1.05*max(d,0.)),li);
+    k+=vec3(1.,.5,.25)*exp(-pow((d-.02)/.07,2.))*.035;
+    float rim=pow(1.-n.z,2.6);k+=vec3(.22,.5,1.)*rim*(.22+1.25*smoothstep(-.35,.5,d));
+    col=mix(k,col,smoothstep(1.-e,1.,r));
+  }
+  gl_FragColor=vec4(col,1.);
+}`));
+  gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  const u=n=>gl.getUniformLocation(pr,n),U={res:u('res'),ctr:u('ctr'),rad:u('rad'),lon:u('lon'),lat:u('lat'),ct:u('ct')},max=gl.getParameter(gl.MAX_TEXTURE_SIZE),an=gl.getExtension('EXT_texture_filter_anisotropic');
+  const tex=(n,i)=>new Promise((ok,no)=>{const m=new Image();m.onload=()=>{let q=m;if(m.width>max){q=document.createElement('canvas');q.width=max;q.height=max/2;q.getContext('2d').drawImage(m,0,0,max,max/2)}
+    gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,q);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);if(an)gl.texParameterf(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,4);gl.uniform1i(u(n),i);ok()};m.onerror=no;m.src='earth-'+({day:'day',night:'night',cloud:'clouds'})[n]+'.jpg'});
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let last=0;
+  const frame=t=>{
+    if($('welcome').hidden){globe.go=0;return}
+    if(t-last>30||!last){last=t;
+      const k=Math.min(devicePixelRatio||1,2),w=Math.round(c.clientWidth*k),h=Math.round(c.clientHeight*k);if(!w){requestAnimationFrame(frame);return}if(c.width!==w||c.height!==h){c.width=w;c.height=h;gl.viewport(0,0,w,h)}
+      const R=Math.min(w*.8,h*.4),s=still?0:t/1e3;
+      gl.uniform2f(U.res,w,h);gl.uniform2f(U.ctr,w*.5,h*.4);gl.uniform1f(U.rad,R);gl.uniform1f(U.lon,(46+16*Math.sin(s/14))*Math.PI/180);gl.uniform1f(U.lat,24*Math.PI/180);gl.uniform1f(U.ct,s*.0004);
+      gl.drawArrays(gl.TRIANGLES,0,3);c.classList.add('on')}
+    if(!still)requestAnimationFrame(frame)};
+  globe.start=()=>{if(!globe.go){globe.go=1;last=0;requestAnimationFrame(frame)}};
+  Promise.all([tex('day',0),tex('night',1),tex('cloud',2)]).then(globe.start).catch(()=>{});
+};
+const hi=()=>{try{globe();globe.start?.()}catch{}};
 const BASE={world:'world',gulf:'towers',region:'dunes',business:'money',tech:'chip',science:'atom',sport:'goal',health:'heart',climate:'storm',culture:'film',games:'pad',life:'plane'};
 const scene=d=>SCENES.find(c=>c.re&&c.re.test(d.title_en))||SCENES.find(c=>c.re&&c.re.test(d.sum_en||''))||SCENES.find(c=>c.n===BASE[d.cat]);
 const art=s=>`<svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true" style="background:linear-gradient(${s.sc.a},${s.sc.b} 62%)">${s.sc.x}</svg>`;
@@ -332,9 +376,9 @@ ${seg}
     return `<section class="hero" style="--d:${s.sc.d}">${art(s)}<div class="bar"><button class="back" data-back>${ic('back')}${t.back}</button>${mark(s)}</div><div class="cap"><p class="tag">${flag(s.geo)}<span>${a[0]}${s.geo?` · ${esc(s.geo[L])}`:''} · ${day(s.date)}</span></p><h1>${esc(a[2])}</h1></div></section><div class="page"><article class="full"><p class="sum">${esc(a[3])}</p>${a[1]?`<p class="key"><strong><bdi>${esc(a[1])}</bdi></strong><span>${esc(a[5])}</span></p>`:''}${a[4].length?`<h2>${t.points}</h2><ul>${a[4].map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${s.geo?`<h2>${t.where}</h2>${map([s],s,70)}`:''}<h2>${t.full}</h2>${s.src.map(x=>`<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener"><bdi>${esc(x.name)}</bdi><span>${t.open}</span></a>`).join('')}<p class="fine">${t.ai}</p></article><h2 class="more">${t.more}</h2>${rows(more)}</div>`}
 };
 const draw=(top=0)=>{
-  if(!L){$('welcome').hidden=false;return}
+  if(!L){$('welcome').hidden=false;hi();return}
   const t=T[L];
-  $('welcome').hidden=!hello;$('feed').hidden=hello;if(hello)return;
+  $('welcome').hidden=!hello;$('feed').hidden=hello;if(hello){hi();return}
   document.documentElement.lang=L;$('feed').dir=L==='ar'?'rtl':'ltr';
   document.body.classList.toggle('night',night);
   $('brand').textContent=t.name;$('lang').textContent=t.other;$('share').hidden=!navigator.share;$('share').innerHTML=ic('share');$('share').ariaLabel=t.share;
@@ -369,7 +413,7 @@ view.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;$('res'
 const again=()=>{if(document.activeElement===$('q')&&$('res'))$('res').innerHTML=results();else draw(view.scrollTop)};
 const put=a=>{state='ok';S=a.map(d=>shape(d.id,d)).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||a.rank-b.rank)};
 let got=0;
-const VER='1231-164552';
+const VER='1231-164944';
 const fresh1=async()=>{try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^[\w-]{1,40}$/.test(v)&&v!==VER&&new URLSearchParams(location.search).get('v')!==v&&document.activeElement?.tagName!=='INPUT')location.replace(location.pathname+'?v='+v)}catch{}};
 const news=async()=>{
   try{
