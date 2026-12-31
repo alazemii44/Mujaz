@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T16:40:50+03:00",
+ "at": "2026-12-31T18:13:16+03:00",
  "stories": [
   {
    "cap_ar": "أسير أُفرج عنهم",
@@ -172,6 +172,62 @@
    "id": "20261231-us-china-cars"
   },
   {
+   "id": "20261231-kuwait-warm-winter",
+   "cat": "climate",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "Kuwait likely to have a warmer winter than usual, forecaster says",
+   "title_ar": "خبير أرصاد: شتاء الكويت مرشح لأن يكون أدفأ من المعتاد",
+   "sum_en": "A meteorologist quoted by Times Kuwait expects above-average temperatures in Kuwait from January to March 2027. The forecast cites the World Meteorological Organization's seasonal outlook and a strong El Niño.",
+   "sum_ar": "توقع خبير أرصاد، نقلت عنه «تايمز كويت»، أن تتجاوز درجات الحرارة في الكويت معدلاتها المعتادة بين يناير ومارس 2027، مستندًا إلى التوقعات الموسمية للمنظمة العالمية للأرصاد الجوية وإلى ظاهرة «إل نينيو» قوية.",
+   "points_en": [
+    "El Niño is expected to peak in January 2027, then slowly weaken",
+    "Long spells of intense cold may be fewer, but cold snaps are still possible",
+    "Seasonal outlooks show broad likelihoods, not daily weather"
+   ],
+   "points_ar": [
+    "يُتوقع أن تبلغ «إل نينيو» ذروتها في يناير 2027 ثم تضعف تدريجيًا",
+    "قد تقل فترات البرد الشديد الطويلة، لكن موجات البرد تبقى واردة",
+    "التوقعات الموسمية تبيّن احتمالات عامة لا حالة الطقس اليومية"
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/kuwait-set-for-warmer-winter-as-el-nino-influences-january-march-2027-outlook/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-kuwait-mubarakiya-inspection",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "Kuwait inspectors issue 21 violation reports at Souq Al-Mubarakiya",
+   "title_ar": "تحرير 21 محضر مخالفة في سوق المباركية بالكويت",
+   "sum_en": "A Commerce Ministry inspection of Souq Al-Mubarakiya ended with 21 violation reports, Times Kuwait reports. Problems included meat sold with a false origin.",
+   "sum_ar": "أسفرت حملة تفتيش لوزارة التجارة في سوق المباركية عن تحرير 21 محضر مخالفة، بحسب «تايمز كويت». وشملت المخالفات بيع لحوم مع بيانات غير صحيحة عن مصدرها.",
+   "points_en": [
+    "The Capital Inspection Department carried out the campaign",
+    "Some products had no country of origin on the label",
+    "Legal measures are being taken against violators"
+   ],
+   "points_ar": [
+    "نفذت الحملة إدارة تفتيش العاصمة",
+    "بعض المنتجات لم تحمل بيان بلد المنشأ",
+    "تُتخذ الإجراءات القانونية بحق المخالفين"
+   ],
+   "fig_en": "21",
+   "fig_ar": "21",
+   "cap_en": "violation reports",
+   "cap_ar": "محضر مخالفة",
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/ministry-of-commerce-records-21-violations-during-inspection-of-souq-al-mubarakiya/"
+    }
+   ]
+  },
+  {
    "cat": "climate",
    "date": "2026-12-31",
    "points_ar": [
@@ -200,6 +256,32 @@
    "title_ar": "عاصفة تغمر بلدات في كاليفورنيا وتضع لوس أنجلوس في حالة تأهب قصوى",
    "title_en": "California storm floods towns and puts Los Angeles on high alert",
    "id": "20261231-california-storm"
+  },
+  {
+   "id": "20261231-kuwait-grades-10-11-exams",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 6,
+   "title_en": "Kuwait students in Grades 10 and 11 finish first-semester exams",
+   "title_ar": "طلبة الصفين العاشر والحادي عشر في الكويت ينهون اختبارات الفصل الأول",
+   "sum_en": "Grade 10 and 11 students in Kuwait were due to sit their last first-semester exams on Thursday, 31 December, according to KUNA.",
+   "sum_ar": "يختتم طلبة الصفين العاشر والحادي عشر في الكويت اختبارات الفصل الدراسي الأول يوم الخميس 31 ديسمبر، بحسب وكالة الأنباء الكويتية (كونا).",
+   "points_en": [
+    "The exams belong to the 2026-2027 school year",
+    "The second semester comes next",
+    "The report gives no date for the results"
+   ],
+   "points_ar": [
+    "الاختبارات تخص العام الدراسي 2026-2027",
+    "المرحلة التالية هي الفصل الدراسي الثاني",
+    "لم يذكر الخبر موعدًا لإعلان النتائج"
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times / KUNA",
+     "url": "https://kuwaittimes.com/article/56482/kuwait/first-semester-exams-conclude-for-grades-10-and-11/"
+    }
+   ]
   },
   {
    "cap_ar": "الرسوم اعتبارا من 1 يناير",
@@ -234,6 +316,32 @@
    "title_ar": "قفزة في سعر النحاس بعد فرض أمريكا رسوما بنسبة 15% على الواردات المكررة",
    "title_en": "Copper price jumps as US sets 15% tariff on refined imports",
    "id": "20261231-copper-tariff"
+  },
+  {
+   "id": "20261231-kuwait-mina-abdullah-campaign",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 7,
+   "title_en": "Kuwait clears encroachments on state land in Mina Abdullah",
+   "title_ar": "الكويت تزيل تعديات على أملاك الدولة في ميناء عبدالله",
+   "sum_en": "The Public Authority for Industry told KUNA it removed a number of encroachments from its sites in Mina Abdullah on Thursday.",
+   "sum_ar": "أعلنت الهيئة العامة للصناعة، في تصريح لوكالة «كونا»، إزالة عدد من التعديات في مواقع تابعة لها بمنطقة ميناء عبدالله يوم الخميس.",
+   "points_en": [
+    "The Interior Ministry and Kuwait Municipality took part",
+    "The authority says field campaigns will continue",
+    "It says violators will face legal measures"
+   ],
+   "points_ar": [
+    "شاركت في الحملة وزارة الداخلية وبلدية الكويت",
+    "تؤكد الهيئة استمرار حملاتها الميدانية",
+    "تقول الهيئة إن إجراءات قانونية ستُتخذ بحق المخالفين"
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/pai-launches-campaign-to-remove-illegal-encroachments-on-state-property-in-mina-abdullah/"
+    }
+   ]
   },
   {
    "cat": "region",
