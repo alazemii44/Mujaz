@@ -1,0 +1,446 @@
+{
+ "at": "2026-12-31T12:51:49+00:00",
+ "stories": [
+  {
+   "cat": "world",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "Cuba disputes US case for strike on Havana as Trump notifies Congress",
+   "sum_en": "President Díaz-Canel says the drones shown by Washington never threatened the United States. Trump has formally told Congress about the strikes.",
+   "points_en": [
+    "Washington used pictures of drones to justify the strike.",
+    "Cuba's president rejected that account on Wednesday.",
+    "The White House notice to Congress describes precision strikes."
+   ],
+   "title_ar": "كوبا ترفض المبررات الأمريكية لضرب هافانا وترامب يخطر الكونغرس",
+   "sum_ar": "يقول الرئيس دياز كانيل إن المسيّرات التي عرضتها واشنطن لم تهدد الولايات المتحدة قط. وأخطر ترامب الكونغرس رسميا بالضربات.",
+   "points_ar": [
+    "استخدمت واشنطن صور مسيّرات لتبرير الضربة.",
+    "رفض الرئيس الكوبي هذه الرواية يوم الأربعاء.",
+    "يصف إخطار البيت الأبيض للكونغرس الضربات بأنها دقيقة."
+   ],
+   "sources": [
+    {
+     "name": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+    },
+    {
+     "name": "WORLD Radio",
+     "url": "https://wng.org/podcasts/thursday-morning-news-december-31-2026-1798653993"
+    }
+   ],
+   "id": "cuba"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-30",
+   "rank": 5,
+   "title_en": "Astronomers find the most chemically untouched galaxy yet",
+   "sum_en": "UMP-DLA-1 is made almost entirely of hydrogen and helium, the main elements left by the Big Bang.",
+   "points_en": [
+    "It is seen as it was about 1.1 billion years after the Big Bang.",
+    "Carbon is about 11,000 times scarcer there than in our Solar System.",
+    "The team used the Gemini South telescope in Chile."
+   ],
+   "title_ar": "اكتشاف أنقى مجرة كيميائيا حتى الآن",
+   "sum_ar": "تتكون UMP-DLA-1 بالكامل تقريبا من الهيدروجين والهيليوم، وهما العنصران الرئيسيان اللذان خلفهما الانفجار العظيم.",
+   "points_ar": [
+    "تُرى المجرة كما كانت بعد نحو 1.1 مليار سنة من الانفجار العظيم.",
+    "الكربون فيها أندر بنحو 11 ألف مرة منه في نظامنا الشمسي.",
+    "استخدم الفريق تلسكوب جيميني الجنوبي في تشيلي."
+   ],
+   "sources": [
+    {
+     "name": "SciTechDaily",
+     "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/"
+    }
+   ],
+   "fig_en": "11,000×",
+   "cap_en": "less carbon than our Solar System",
+   "fig_ar": "11,000×",
+   "cap_ar": "كربون أقل من نظامنا الشمسي",
+   "id": "galaxy"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-30",
+   "rank": 3,
+   "title_en": "FBI reported to be investigating theft of Google's Gemini code",
+   "sum_en": "A hacker copied code from two Gemini 4 models over Christmas. Google has not said whether the trained models were also taken.",
+   "points_en": [
+    "Google says it is working with law enforcement.",
+    "The FBI investigation was reported by the Financial Times. The bureau would not confirm it.",
+    "No suspect has been named publicly."
+   ],
+   "title_ar": "تقرير: مكتب التحقيقات الفيدرالي يحقق في سرقة شيفرة جيميناي من غوغل",
+   "sum_ar": "نسخ مخترق شيفرة نموذجين من جيميناي 4 خلال عيد الميلاد. ولم توضح غوغل ما إذا كانت النماذج المدربة نفسها قد سُرقت.",
+   "points_ar": [
+    "تقول غوغل إنها تعمل مع جهات إنفاذ القانون.",
+    "أوردت فايننشال تايمز خبر التحقيق، ولم يؤكده المكتب.",
+    "لم يُعلن عن أي مشتبه به."
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    },
+    {
+     "name": "Decrypt, via Yahoo",
+     "url": "https://tech.yahoo.com/ai/gemini/articles/fbi-investigates-hack-stole-code-203457973.html"
+    }
+   ],
+   "id": "gemini"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-29",
+   "rank": 2,
+   "title_en": "Space station cooling system repaired after three spacewalks",
+   "sum_en": "Anil Menon and Joshua Kutryk finished replacing a failed pump on Tuesday. NASA says the new one is working.",
+   "points_en": [
+    "The old pump failed on 21 December.",
+    "The final spacewalk lasted 6 hours and 27 minutes.",
+    "It served one of the station's two cooling systems."
+   ],
+   "title_ar": "إصلاح نظام التبريد في محطة الفضاء بعد ثلاث مهام سير",
+   "sum_ar": "أنهى أنيل مينون وجوشوا كوتريك استبدال مضخة معطلة يوم الثلاثاء، وتقول ناسا إن المضخة الجديدة تعمل.",
+   "points_ar": [
+    "تعطلت المضخة القديمة في 21 ديسمبر.",
+    "استغرقت مهمة السير الأخيرة 6 ساعات و27 دقيقة.",
+    "كانت المضخة تخدم أحد نظامي التبريد في المحطة."
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/nasa-international-space-station-repair-completed-after-long/story?id=139242289"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+    }
+   ],
+   "fig_en": "6h 27m",
+   "cap_en": "length of the last spacewalk",
+   "fig_ar": "6 س 27 د",
+   "cap_ar": "مدة مهمة السير الأخيرة",
+   "id": "iss"
+  },
+  {
+   "cat": "gulf",
+   "date": "2026-12-29",
+   "rank": 1,
+   "title_en": "Kuwait's Cabinet condemns drone attacks launched from Iraq",
+   "sum_en": "The Cabinet said armed groups in Iraqi territory were behind last Thursday's attacks and affirmed Kuwait's right to defend itself.",
+   "points_en": [
+    "The statement followed the Cabinet's meeting on Tuesday.",
+    "It called the attacks a violation of Kuwait's sovereignty and of international law.",
+    "It cited the right to self-defence under Article 51 of the UN Charter."
+   ],
+   "title_ar": "مجلس الوزراء الكويتي يدين هجمات بمسيّرات انطلقت من العراق",
+   "sum_ar": "قال المجلس إن جماعات مسلحة في الأراضي العراقية تقف وراء هجمات الخميس الماضي، وأكد حق الكويت في الدفاع عن نفسها.",
+   "points_ar": [
+    "جاء البيان بعد اجتماع المجلس يوم الثلاثاء.",
+    "وصف الهجمات بأنها انتهاك لسيادة الكويت وللقانون الدولي.",
+    "استند إلى حق الدفاع عن النفس وفق المادة 51 من ميثاق الأمم المتحدة."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56418/kuwait/other-news/cabinet-condemns-drone-attacks-asserts-kuwaits-right-to-self-defense/"
+    }
+   ],
+   "id": "kwcabinet"
+  },
+  {
+   "cat": "business",
+   "date": "2026-12-31",
+   "rank": 2,
+   "title_en": "Oil jumps on report that Trump is weighing new strikes on Iran",
+   "sum_en": "Brent crude rose more than 5% on Thursday. The New York Times reported that no final decision has been made.",
+   "points_en": [
+    "Brent traded at about $89 a barrel on Thursday morning.",
+    "It is heading for its biggest yearly gain since 2021.",
+    "Prices had fallen on Wednesday after US crude stocks rose unexpectedly."
+   ],
+   "title_ar": "قفزة في أسعار النفط بعد تقرير عن دراسة ترامب ضربات جديدة على إيران",
+   "sum_ar": "ارتفع خام برنت أكثر من 5% يوم الخميس. وذكرت نيويورك تايمز أنه لم يُتخذ قرار نهائي بعد.",
+   "points_ar": [
+    "جرى تداول برنت عند نحو 89 دولارا للبرميل صباح الخميس.",
+    "يتجه الخام نحو أكبر مكسب سنوي منذ عام 2021.",
+    "كانت الأسعار قد تراجعت يوم الأربعاء بعد ارتفاع غير متوقع في مخزونات الخام الأمريكية."
+   ],
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+    }
+   ],
+   "fig_en": "+5.9%",
+   "cap_en": "Brent crude, Thursday morning",
+   "fig_ar": "+5.9%",
+   "cap_ar": "خام برنت صباح الخميس",
+   "id": "oil"
+  },
+  {
+   "cat": "gulf",
+   "date": "2026-12-30",
+   "rank": 1,
+   "title_en": "Some Civil ID authority services pause until 3 January",
+   "sum_en": "Kuwait's Public Authority for Civil Information is suspending some online services for maintenance from 31 December.",
+   "points_en": [
+    "The pause runs from 31 December to 3 January.",
+    "It affects some electronic services, not all of them.",
+    "The authority says the work is for maintenance and system updates."
+   ],
+   "title_ar": "توقف بعض خدمات المعلومات المدنية حتى 3 يناير",
+   "sum_ar": "تعلق الهيئة العامة للمعلومات المدنية بعض خدماتها الإلكترونية للصيانة اعتبارا من 31 ديسمبر.",
+   "points_ar": [
+    "يستمر التوقف من 31 ديسمبر إلى 3 يناير.",
+    "يشمل بعض الخدمات الإلكترونية وليس جميعها.",
+    "السبب أعمال صيانة وتحديث للأنظمة."
+   ],
+   "sources": [
+    {
+     "name": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/kuwait-paci-suspends-some-services-for-maintenance-from-december-31-to-january-3/"
+    }
+   ],
+   "id": "paci"
+  },
+  {
+   "cat": "region",
+   "date": "2026-12-31",
+   "rank": 4,
+   "title_en": "Turkey asks US to lift sanctions after sending away Russian missiles",
+   "sum_en": "Ankara says its S-400 air defence systems have left the country, and wants a path back to buying F-35 jets.",
+   "points_en": [
+    "The transfer began on 24 December, according to the defence ministry.",
+    "Turkey has not named the destination, citing security.",
+    "The dispute led to US sanctions and Turkey's removal from the F-35 programme."
+   ],
+   "title_ar": "تركيا تطالب واشنطن برفع العقوبات بعد إخراج الصواريخ الروسية",
+   "sum_ar": "تقول أنقرة إن منظومات إس-400 غادرت البلاد، وتريد العودة إلى مسار شراء مقاتلات إف-35.",
+   "points_ar": [
+    "بدأ النقل في 24 ديسمبر بحسب وزارة الدفاع التركية.",
+    "لم تكشف تركيا عن الوجهة لأسباب أمنية.",
+    "أدى الخلاف إلى عقوبات أمريكية وإخراج تركيا من برنامج إف-35."
+   ],
+   "sources": [
+    {
+     "name": "Reuters, via US News",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-31/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems"
+    },
+    {
+     "name": "ProtoThema",
+     "url": "https://en.protothema.gr/2026/12/31/ankara-continues-to-keep-s-400s-under-wraps-we-will-not-yet-announce-where-we-have-sent-them/"
+    }
+   ],
+   "id": "s400"
+  },
+  {
+   "cat": "gulf",
+   "date": "2026-12-30",
+   "rank": 2,
+   "title_en": "Sahel app adds requests to collect licences and vehicle papers",
+   "sum_en": "Citizens and expats can now ask online to collect driving licences and vehicle registration, then choose where and when.",
+   "points_en": [
+    "The Interior Ministry launched the service on the Sahel app.",
+    "Requests are sent without visiting a service centre first.",
+    "Documents are collected at a chosen Citizen Service Centre."
+   ],
+   "title_ar": "تطبيق سهل يضيف طلب استلام الرخص ودفاتر المركبات",
+   "sum_ar": "يمكن للمواطنين والمقيمين طلب استلام رخص القيادة ودفاتر المركبات إلكترونيا، ثم اختيار المكان والوقت.",
+   "points_ar": [
+    "أطلقت وزارة الداخلية الخدمة عبر تطبيق سهل.",
+    "يُقدم الطلب دون زيارة مركز الخدمة أولا.",
+    "تُستلم الوثائق من مركز خدمة المواطن الذي يختاره المستخدم."
+   ],
+   "sources": [
+    {
+     "name": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/new-sahel-service-lets-you-request-vehicle-registration-and-driving-licence-online/"
+    }
+   ],
+   "id": "sahel"
+  },
+  {
+   "cat": "world",
+   "date": "2026-12-31",
+   "rank": 1,
+   "title_en": "Russia and Ukraine begin New Year ceasefire after largest prisoner swap of the war",
+   "sum_en": "A 48-hour truce has started after each side released 700 prisoners over two days. Strikes continued until hours before it began.",
+   "points_en": [
+    "Each country freed 700 prisoners on Wednesday and Thursday.",
+    "Russian strikes before the truce disrupted water and power in parts of Ukraine.",
+    "Both sides accused each other of breaking last week's Christmas truce. A third is planned for 6 to 8 January."
+   ],
+   "title_ar": "روسيا وأوكرانيا تبدآن هدنة رأس السنة بعد أكبر تبادل للأسرى في الحرب",
+   "sum_ar": "بدأت هدنة مدتها 48 ساعة بعد أن أفرج كل طرف عن 700 أسير خلال يومين، فيما استمرت الضربات حتى ساعات قليلة قبل بدئها.",
+   "points_ar": [
+    "أفرج كل بلد عن 700 أسير يومي الأربعاء والخميس.",
+    "أدت ضربات روسية قبل الهدنة إلى تعطل المياه والكهرباء في أجزاء من أوكرانيا.",
+    "تبادل الطرفان الاتهامات بخرق هدنة عيد الميلاد الأسبوع الماضي، ومن المقرر أن تبدأ هدنة ثالثة من 6 إلى 8 يناير."
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "name": "AP, via WRAL",
+     "url": "https://www.wral.com/news/ap/bd174-russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+    }
+   ],
+   "fig_en": "1,400",
+   "cap_en": "prisoners released",
+   "fig_ar": "1,400",
+   "cap_ar": "أسير أُفرج عنهم",
+   "id": "truce"
+  },
+  {
+   "cat": "region",
+   "date": "2026-12-31",
+   "rank": 3,
+   "title_en": "UN peacekeepers end their mission in Lebanon after 48 years",
+   "sum_en": "UNIFIL's mandate expired on Thursday. Its withdrawal is expected to take up to a year.",
+   "points_en": [
+    "The force has been in southern Lebanon since 1978.",
+    "The Security Council reaffirmed the end date in a December vote, with 13 in favour and two abstentions.",
+    "The mission can still carry out limited tasks while it withdraws."
+   ],
+   "title_ar": "قوات اليونيفيل تنهي مهمتها في لبنان بعد 48 عاما",
+   "sum_ar": "انتهى تفويض اليونيفيل يوم الخميس، ومن المتوقع أن يستغرق انسحابها مدة تصل إلى عام.",
+   "points_ar": [
+    "تنتشر القوة في جنوب لبنان منذ عام 1978.",
+    "أكد مجلس الأمن موعد الانتهاء في تصويت خلال ديسمبر بتأييد 13 عضوا وامتناع اثنين.",
+    "يمكن للبعثة مواصلة مهام محدودة خلال الانسحاب."
+   ],
+   "sources": [
+    {
+     "name": "United Nations",
+     "url": "https://press.un.org/en/2026/sc16549.doc.htm"
+    },
+    {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/world/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process-un-chief-calls-for-full-implementation-of-resolution-170120261231074646/"
+    }
+   ],
+   "fig_en": "48 years",
+   "cap_en": "in southern Lebanon",
+   "fig_ar": "48 عاما",
+   "cap_ar": "في جنوب لبنان",
+   "id": "unifil"
+  },
+  {
+   "cat": "sport",
+   "date": "2026-12-30",
+   "rank": 4,
+   "title_en": "Liverpool score five to overturn two-goal deficit at Aston Villa",
+   "sum_en": "Liverpool beat ten-man Villa 5-2 and ended their 13-match unbeaten league run.",
+   "points_en": [
+    "Villa led 2-0 through Pau Torres and John McGinn.",
+    "Tyrone Mings was sent off before half-time.",
+    "Nyoni, Mac Allister, Chiesa, Koumas and Wirtz scored for Liverpool."
+   ],
+   "title_ar": "ليفربول يقلب تأخره بهدفين ويسجل خمسة في مرمى أستون فيلا",
+   "sum_ar": "فاز ليفربول 5-2 على فيلا المنقوص عدديا، وأنهى سلسلة من 13 مباراة دون هزيمة في الدوري.",
+   "points_ar": [
+    "تقدم فيلا 2-0 عبر باو توريس وجون ماكغين.",
+    "طُرد تايرون مينغز قبل نهاية الشوط الأول.",
+    "سجل لليفربول نيوني وماك أليستر وكييزا وكوماس وفيرتز."
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879194"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614"
+    }
+   ],
+   "fig_en": "5-2",
+   "cap_en": "final score",
+   "fig_ar": "5-2",
+   "cap_ar": "النتيجة النهائية",
+   "id": "villa"
+  }
+ ],
+ "markets": {
+  "at": "2026-12-31T11:00:00Z",
+  "gold": {
+   "usd_oz": 3549.95,
+   "chg": 0.81
+  },
+  "silver": {
+   "usd_oz": 42.04,
+   "chg": 4
+  },
+  "usd_kwd": 0.313,
+  "items": [
+   {
+    "name_en": "Brent oil",
+    "name_ar": "نفط برنت",
+    "value": "$89.31",
+    "chg": 5.9,
+    "note_en": "per barrel, 31 Dec",
+    "note_ar": "للبرميل، 31 ديسمبر",
+    "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   },
+   {
+    "name_en": "Boursa Kuwait",
+    "name_ar": "بورصة الكويت",
+    "value": "8,608.18",
+    "chg": 0.03,
+    "note_en": "All-Share, 30 Dec close",
+    "note_ar": "السوق العام، إغلاق 30 ديسمبر",
+    "url": "https://edgeconsultancykw.com/europe-market-wrap-30-december-2026/"
+   },
+   {
+    "name_en": "S&P 500",
+    "name_ar": "إس آند بي 500",
+    "value": "7,331.44",
+    "chg": -0.84,
+    "note_en": "US, 30 Dec close",
+    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
+   },
+   {
+    "name_en": "Nasdaq",
+    "name_ar": "ناسداك",
+    "value": "24,729.82",
+    "chg": -0.83,
+    "note_en": "US, 30 Dec close",
+    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
+   },
+   {
+    "name_en": "Dow Jones",
+    "name_ar": "داو جونز",
+    "value": "49,962.51",
+    "chg": -0.98,
+    "note_en": "US, 30 Dec close",
+    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
+   },
+   {
+    "name": "Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/business/gold-silver-rate-today-prices-recover-on-last-trading-day-of-2026-check-latest-gold-silver-rates-on-december-31-articleshow-mcgbw17"
+   },
+   {
+    "name": "Revolut",
+    "url": "https://www.revolut.com/currency-converter/convert-usd-to-kwd-exchange-rate/"
+   }
+  ]
+ }
+}
