@@ -8,7 +8,7 @@
 <meta property="og:title" content="Mujaz موجز"><meta property="og:description" content="أخبار العالم بإيجاز، وسعر الذهب مباشرة">
 <meta name="theme-color" content="#0b2a31">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mujaz"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="app-icon-180.png"><link rel="icon" href="app-icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
 <style>
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -445,7 +445,7 @@ view.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;$('res'
 const again=()=>{if(document.activeElement===$('q')&&$('res'))$('res').innerHTML=results();else draw(view.scrollTop)};
 const put=a=>{state='ok';S=a.map(d=>shape(d.id,d)).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date)||a.rank-b.rank)};
 let got=0;
-const VER='1231-165213';
+const VER='1231-165525';
 const fresh1=async()=>{try{const v=(await(await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^[\w-]{1,40}$/.test(v)&&v!==VER&&new URLSearchParams(location.search).get('v')!==v&&document.activeElement?.tagName!=='INPUT')location.replace(location.pathname+'?v='+v)}catch{}};
 const news=async()=>{
   try{
