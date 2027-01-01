@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T06:13:20+03:00",
+ "at": "2027-01-01T08:13:04+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -54,6 +54,32 @@
    ]
   },
   {
+   "id": "20270101-kuwait-siren-test",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 3,
+   "title_en": "Kuwait to test warning sirens nationwide on Monday at 10 am",
+   "title_ar": "الكويت تختبر صفارات الإنذار في أنحاء البلاد صباح الاثنين",
+   "sum_en": "The Interior Ministry says sirens will sound across Kuwait at 10 am on Monday 4 January. It is only a test.",
+   "sum_ar": "أعلنت وزارة الداخلية أن صفارات الإنذار ستُشغَّل في جميع أنحاء الكويت عند العاشرة من صباح الاثنين 4 يناير، وذلك على سبيل التجربة فقط.",
+   "points_en": [
+    "An intermittent tone means danger is approaching",
+    "A wailing tone means danger is happening now",
+    "A continuous tone means the danger has passed"
+   ],
+   "points_ar": [
+    "النغمة المتقطعة تعني اقتراب الخطر",
+    "النغمة المتموجة تعني وقوع الخطر",
+    "النغمة المستمرة تعني زوال الخطر"
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56530/kuwait/kuwait-to-test-warning-sirens-nationwide-on-monday/"
+    }
+   ]
+  },
+  {
    "id": "20270101-kuwait-university-aptitude-tests",
    "cat": "gulf",
    "date": "2027-01-01",
@@ -102,6 +128,32 @@
     {
      "name": "Al-Anba",
      "url": "https://www.alanba.com.kw/1391675/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-weather",
+   "cat": "climate",
+   "date": "2027-01-01",
+   "rank": 5,
+   "title_en": "Kuwait weather stays cold, with a chance of rain on Monday",
+   "title_ar": "طقس الكويت يبقى باردًا مع احتمال هطول أمطار يوم الاثنين",
+   "sum_en": "The Meteorological Department expects cold to rather cold days through Tuesday, with scattered rain possible on Monday. It said no weather warnings were in effect on Friday.",
+   "sum_ar": "تتوقع إدارة الأرصاد الجوية طقسًا يتراوح بين البارد والمائل للبرودة حتى الثلاثاء، مع احتمال أمطار متفرقة يوم الاثنين. وأفادت بعدم وجود تحذيرات جوية سارية يوم الجمعة.",
+   "points_en": [
+    "Northwesterly winds of 15 to 45 km/h on Friday",
+    "Saturday: high of 18°C and low of 8°C",
+    "Monday: cloudy and humid at times, high of 16°C"
+   ],
+   "points_ar": [
+    "رياح شمالية غربية بين 15 و45 كم/ساعة يوم الجمعة",
+    "السبت: العظمى 18 درجة مئوية والصغرى 8 درجات",
+    "الاثنين: غائم ورطب أحيانًا والعظمى 16 درجة"
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56527/kuwait/new-years-day-rather-cold-with-winds-up-to-45-kmh/"
     }
    ]
   },
@@ -320,6 +372,32 @@
     {
      "name": "Times Kuwait",
      "url": "https://timeskuwait.com/kuwait-temporarily-withholds-first-semester-results-for-grades-4-5-and-all-middle-school-grades/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-kuwait-bank-fraud-rules",
+   "cat": "business",
+   "date": "2026-12-31",
+   "rank": 4,
+   "title_en": "Central Bank of Kuwait sets new anti-fraud rules for banks",
+   "title_ar": "بنك الكويت المركزي يضع قواعد جديدة للبنوك لمكافحة الاحتيال",
+   "sum_en": "The Central Bank of Kuwait has issued a framework that requires banks to detect, prevent and follow up fraud. It says the aim is to protect customers from electronic financial fraud.",
+   "sum_ar": "أصدر بنك الكويت المركزي إطارًا يُلزم البنوك بكشف عمليات الاحتيال ومنعها ومتابعتها، موضحًا أن الهدف حماية العملاء من الاحتيال المالي الإلكتروني.",
+   "points_en": [
+    "Banks must improve their fraud detection systems",
+    "They must make staff and customers more aware of fraud risks",
+    "The requirements follow a set timetable"
+   ],
+   "points_ar": [
+    "على البنوك تطوير أنظمة كشف الاحتيال لديها",
+    "عليها توعية الموظفين والعملاء بمخاطر الاحتيال",
+    "تُنفَّذ المتطلبات وفق جدول زمني محدد"
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56533/kuwait/central-bank-issues-anti-fraud-framework-for-banks/"
     }
    ]
   },
