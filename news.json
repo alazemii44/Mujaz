@@ -1,6 +1,66 @@
 {
- "at": "2027-01-01T18:13:38+03:00",
+ "at": "2027-01-01T19:15:45+03:00",
  "stories": [
+  {
+   "id": "20270101-ukraine-truce-violations",
+   "cat": "world",
+   "date": "2027-01-01",
+   "rank": 1,
+   "title_en": "Ukraine says Russian attacks killed six during New Year ceasefire",
+   "title_ar": "أوكرانيا: هجمات روسية قتلت ستة أشخاص خلال هدنة رأس السنة",
+   "sum_en": "Ukraine's General Staff says six civilians have been killed and 15 wounded since the truce began. Russia says it is keeping to the ceasefire and accuses Ukraine of breaking it.",
+   "sum_ar": "تقول هيئة الأركان الأوكرانية إن ستة مدنيين قتلوا وأصيب 15 منذ بدء الهدنة. وتؤكد روسيا التزامها بوقف إطلاق النار وتتهم أوكرانيا بخرقه.",
+   "points_en": [
+    "The United States brokered the truce, which is due to last until midnight Moscow time on 2 January.",
+    "Ukraine counted 5,726 violations by Friday morning, most of them drone strikes.",
+    "Another truce is planned for 6 to 8 January, for Orthodox Christmas."
+   ],
+   "points_ar": [
+    "توسطت الولايات المتحدة في الهدنة، ومن المقرر أن تستمر حتى منتصف ليل 2 يناير بتوقيت موسكو.",
+    "أحصت أوكرانيا 5726 خرقا حتى صباح الجمعة، معظمها ضربات بطائرات مسيرة.",
+    "من المقرر سريان هدنة أخرى من 6 إلى 8 يناير بمناسبة عيد الميلاد الأرثوذكسي."
+   ],
+   "sources": [
+    {
+     "name": "CBS News / AP",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+    },
+    {
+     "name": "Reuters via US News",
+     "url": "https://www.usnews.com/news/world/articles/2027-01-01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
+    }
+   ]
+  },
+  {
+   "id": "20270101-gaza-strikes",
+   "cat": "region",
+   "date": "2027-01-01",
+   "rank": 2,
+   "title_en": "Israeli strikes kill at least 14 in Gaza, health officials say",
+   "title_ar": "مسؤولون صحيون: 14 قتيلا على الأقل في غارات إسرائيلية على غزة",
+   "sum_en": "Hospital staff told AP that the dead included seven members of one family in Gaza City. Israel's military says two of the strikes targeted Hamas militants.",
+   "sum_ar": "قال عاملون في مستشفيات لوكالة أسوشيتد برس إن بين القتلى سبعة من عائلة واحدة في مدينة غزة. ويقول الجيش الإسرائيلي إن ضربتين استهدفتا مسلحين من حماس.",
+   "points_en": [
+    "The strikes hit Gaza City, Deir al-Balah, Nuseirat and Jabaliya early on Friday.",
+    "The Israeli military said it was still checking the results and looking into the other strikes.",
+    "Gaza's Health Ministry counts at least 1,820 deaths since the October 2025 ceasefire, AP reports."
+   ],
+   "points_ar": [
+    "وقعت الضربات فجر الجمعة في مدينة غزة ودير البلح والنصيرات وجباليا.",
+    "قال الجيش الإسرائيلي إنه لا يزال يتحقق من النتائج وينظر في الضربات الأخرى.",
+    "تحصي وزارة الصحة في غزة 1820 قتيلا على الأقل منذ وقف إطلاق النار في أكتوبر 2025، بحسب أسوشيتد برس."
+   ],
+   "sources": [
+    {
+     "name": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    },
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-january-1st-110015913.html"
+    }
+   ]
+  },
   {
    "id": "20270101-kuwait-final-cancellation-online",
    "cat": "gulf",
@@ -110,6 +170,40 @@
    ]
   },
   {
+   "id": "20270101-kashmir-avalanche",
+   "cat": "world",
+   "date": "2027-01-01",
+   "rank": 3,
+   "title_en": "India rescuers search for survivors after deadly Kashmir avalanche",
+   "title_ar": "فرق الإنقاذ في الهند تبحث عن ناجين بعد انهيار ثلجي في كشمير",
+   "sum_en": "Indian authorities say at least 65 people are feared dead after snow buried a remote village in the Gurez Valley. Deep snow and freezing weather are slowing the search.",
+   "sum_ar": "تخشى السلطات الهندية مقتل 65 شخصا على الأقل بعد أن طمر الثلج قرية نائية في وادي غوريز. وتبطئ الثلوج الكثيفة والبرد القارس عمليات البحث.",
+   "points_en": [
+    "Residents say the avalanche struck on Sunday, but word reached officials only on Thursday.",
+    "Army rescue teams had to walk in because the roads were cut off.",
+    "The air force flew 81 people out of vulnerable areas on Friday, an army official said. Reports differ on the death toll."
+   ],
+   "points_ar": [
+    "يقول السكان إن الانهيار وقع يوم الأحد، لكن الخبر لم يصل إلى المسؤولين إلا يوم الخميس.",
+    "اضطرت فرق الإنقاذ التابعة للجيش إلى السير على الأقدام بسبب انقطاع الطرق.",
+    "نقل سلاح الجو 81 شخصا من مناطق معرضة للخطر يوم الجمعة، بحسب مسؤول في الجيش. وتتباين التقارير بشأن عدد القتلى."
+   ],
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2027/01/01/asia/avalanche-kashmir-search-survivors-intl"
+    },
+    {
+     "name": "Reuters via US News",
+     "url": "https://www.usnews.com/news/world/articles/2027-01-01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche"
+    }
+   ]
+  },
+  {
    "id": "20270101-kuwait-university-aptitude-tests",
    "cat": "gulf",
    "date": "2027-01-01",
@@ -132,6 +226,66 @@
     {
      "name": "Al-Anba",
      "url": "https://www.alanba.com.kw/1391602/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-china-car-ban-response",
+   "cat": "business",
+   "date": "2027-01-01",
+   "rank": 4,
+   "title_en": "China promises to respond to US ban on Chinese cars",
+   "title_ar": "الصين تتعهد بالرد على الحظر الأمريكي للسيارات الصينية",
+   "sum_en": "China's commerce ministry says it firmly opposes the new US law and will take countermeasures. It has not said what they will be.",
+   "sum_ar": "تقول وزارة التجارة الصينية إنها تعارض بشدة القانون الأمريكي الجديد وستتخذ إجراءات مضادة، من دون أن تحدد طبيعتها.",
+   "points_en": [
+    "President Trump signed the law on Wednesday. It keeps Chinese cars out until at least 2042.",
+    "The US Commerce Department can extend the ban without an end date.",
+    "US lawmakers say the law protects jobs and national security; Beijing calls it protectionism."
+   ],
+   "points_ar": [
+    "وقع الرئيس ترامب القانون يوم الأربعاء، وهو يمنع السيارات الصينية حتى عام 2042 على الأقل.",
+    "يمكن لوزارة التجارة الأمريكية تمديد الحظر إلى أجل غير مسمى.",
+    "يقول مشرعون أمريكيون إن القانون يحمي الوظائف والأمن القومي، وتصفه بكين بأنه حمائي."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via US News",
+     "url": "https://www.usnews.com/news/top-news/articles/2027-01-01/china-vows-countermeasures-over-us-law-banning-chinese-cars"
+    },
+    {
+     "name": "Electric Vehicles",
+     "url": "https://eletric-vehicles.com/general/china-vows-countermeasures-over-u-s-car-ban-weeks-after-summoning-gm/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-uk-tobacco-ban",
+   "cat": "health",
+   "date": "2027-01-01",
+   "rank": 4,
+   "title_en": "UK bans tobacco sales for life to anyone born from 2009",
+   "title_ar": "بريطانيا تحظر بيع التبغ مدى الحياة لمواليد 2009 وما بعدها",
+   "sum_en": "Shops in the United Kingdom can no longer sell tobacco to anyone born on or after 1 January 2009, whatever their age in future. Britain is the first country in Europe to do this.",
+   "sum_ar": "لم يعد بإمكان المتاجر في المملكة المتحدة بيع التبغ لمن ولدوا في 1 يناير 2009 أو بعده، مهما بلغت أعمارهم لاحقا. وهي أول دولة أوروبية تطبق ذلك.",
+   "points_en": [
+    "The law took effect on Friday in England, Scotland, Wales and Northern Ireland.",
+    "The legal buying age will in effect rise by one year every year.",
+    "It covers cigarettes, cigars, rolling tobacco and shisha."
+   ],
+   "points_ar": [
+    "دخل القانون حيز التنفيذ يوم الجمعة في إنجلترا واسكتلندا وويلز وأيرلندا الشمالية.",
+    "سيرتفع السن القانوني للشراء فعليا سنة واحدة كل عام.",
+    "يشمل السجائر والسيجار وتبغ اللف والشيشة."
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect"
+    },
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-january-1st-110015913.html"
     }
    ]
   },
@@ -270,6 +424,40 @@
    ]
   },
   {
+   "id": "20270101-new-york-ai-law",
+   "cat": "tech",
+   "date": "2027-01-01",
+   "rank": 6,
+   "title_en": "New York starts artificial intelligence safety law for big developers",
+   "title_ar": "نيويورك تبدأ تطبيق قانون سلامة الذكاء الاصطناعي على كبار المطورين",
+   "sum_en": "Developers of the most powerful AI models must now report serious safety incidents to the state, usually within 72 hours. The law is called the RAISE Act.",
+   "sum_ar": "أصبح على مطوري أقوى نماذج الذكاء الاصطناعي إبلاغ الولاية بحوادث السلامة الخطيرة، خلال 72 ساعة عادة. ويعرف القانون باسم «رايز».",
+   "points_en": [
+    "Companies must also publish transparency reports when they release new or changed models.",
+    "The largest firms have to publish safety plans and review their risks every quarter.",
+    "Incidents that put lives in immediate danger must be reported sooner."
+   ],
+   "points_ar": [
+    "على الشركات أيضا نشر تقارير شفافية عند إطلاق نماذج جديدة أو معدلة.",
+    "يلزم القانون أكبر الشركات بنشر خطط السلامة ومراجعة المخاطر كل ثلاثة أشهر.",
+    "يجب الإبلاغ بصورة أسرع عن الحوادث التي تهدد الأرواح بشكل مباشر."
+   ],
+   "sources": [
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/333230/20270101/new-york-ai-safety-law-takes-effect-incident-reports-exempt-records-requests.htm"
+    },
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-january-1st-110015045.html"
+    }
+   ],
+   "fig_en": "72h",
+   "fig_ar": "72 ساعة",
+   "cap_en": "usual time limit to report",
+   "cap_ar": "المهلة المعتادة للإبلاغ"
+  },
+  {
    "id": "20270101-kuwait-kabd-campaign",
    "cat": "gulf",
    "date": "2027-01-01",
@@ -294,6 +482,40 @@
      "url": "https://timeskuwait.com/security-operations-in-kabd-and-hawally-result-in-125-enforcement-actions-drugs-and-intoxicants-seized/"
     }
    ]
+  },
+  {
+   "id": "20270101-millwall-wolves",
+   "cat": "sport",
+   "date": "2027-01-01",
+   "rank": 7,
+   "title_en": "Millwall beat Wolves 2-0 in New Year football",
+   "title_ar": "ميلوول يهزم وولفرهامبتون 2-0 في افتتاح مباريات العام الجديد",
+   "sum_en": "Mathis Servais scored both goals in the first half of the English Championship match in London. It was Millwall's third win in a row.",
+   "sum_ar": "سجل ماتيس سيرفيه هدفي المباراة في الشوط الأول ضمن دوري البطولة الإنجليزية في لندن. وهذا ثالث فوز متتال لميلوول.",
+   "points_en": [
+    "Servais scored after 15 minutes, then added a penalty eight minutes later.",
+    "The result took Millwall within three points of the play-off places.",
+    "Wolves, who started the day third, have not won in five matches."
+   ],
+   "points_ar": [
+    "سجل سيرفيه الهدف الأول في الدقيقة 15، ثم أضاف الثاني من ركلة جزاء بعد ثماني دقائق.",
+    "قلص الفوز الفارق بين ميلوول ومراكز الملحق إلى ثلاث نقاط.",
+    "لم يفز وولفرهامبتون، الذي بدأ اليوم ثالثا، في خمس مباريات."
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13628853/millwall-2-0-wolverhampton-wanderers-mathis-servais-double-steers-lions-to-victory"
+    },
+    {
+     "name": "beIN Sports",
+     "url": "https://www.beinsports.com/en-us/soccer/championship/articles/millwall-2-0-wolves-servais-brace-secures-winning-start-to-2027-2027-01-01"
+    }
+   ],
+   "fig_en": "2-0",
+   "fig_ar": "2-0",
+   "cap_en": "full time",
+   "cap_ar": "النتيجة النهائية"
   },
   {
    "id": "20270101-kuwait-hashish-seizure",
@@ -322,38 +544,38 @@
    ]
   },
   {
-   "cap_ar": "أسير أُفرج عنهم",
-   "cap_en": "prisoners released",
-   "cat": "world",
-   "date": "2026-12-31",
-   "fig_ar": "1,400",
-   "fig_en": "1,400",
-   "points_ar": [
-    "أفرج كل بلد عن 700 أسير يومي الأربعاء والخميس.",
-    "أدت ضربات روسية قبل الهدنة إلى تعطل المياه والكهرباء في أجزاء من أوكرانيا.",
-    "تبادل الطرفان الاتهامات بخرق هدنة عيد الميلاد الأسبوع الماضي، ومن المقرر أن تبدأ هدنة ثالثة من 6 إلى 8 يناير."
-   ],
+   "id": "20270101-hong-kong-fireworks",
+   "cat": "life",
+   "date": "2027-01-01",
+   "rank": 8,
+   "title_en": "Hong Kong welcomes 2027 with its largest New Year fireworks",
+   "title_ar": "هونغ كونغ تستقبل 2027 بأكبر عرض ألعاب نارية في تاريخها",
+   "sum_en": "More than 50,000 fireworks lit up Victoria Harbour for 15 minutes. Sydney also held its biggest show yet, despite the rain.",
+   "sum_ar": "أضاءت أكثر من 50 ألف قذيفة ألعاب نارية ميناء فيكتوريا لمدة 15 دقيقة. وأقامت سيدني أيضا أكبر عروضها حتى الآن رغم المطر.",
    "points_en": [
-    "Each country freed 700 prisoners on Wednesday and Thursday.",
-    "Russian strikes before the truce disrupted water and power in parts of Ukraine.",
-    "Both sides accused each other of breaking last week's Christmas truce. A third is planned for 6 to 8 January."
+    "The Hong Kong show stretched along 1.3 kilometres of the harbour.",
+    "Sydney used more than nine tonnes of fireworks in a 12-minute display.",
+    "Security in Sydney was tighter than usual."
    ],
-   "rank": 1,
+   "points_ar": [
+    "امتد عرض هونغ كونغ على مسافة 1.3 كيلومتر من الميناء.",
+    "استخدمت سيدني أكثر من تسعة أطنان من الألعاب النارية في عرض استمر 12 دقيقة.",
+    "شددت الإجراءات الأمنية في سيدني أكثر من المعتاد."
+   ],
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+     "name": "Hong Kong Tourism Board",
+     "url": "https://www.globenewswire.com/news-release/2027/01/01/3428968/0/en/hktb-s-bochk-hong-kong-new-year-countdown-2027-fireworks-display-lights-up-the-night-sky.html"
     },
     {
-     "name": "AP, via WRAL",
-     "url": "https://www.wral.com/news/ap/bd174-russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show"
     }
    ],
-   "sum_ar": "بدأت هدنة مدتها 48 ساعة بعد أن أفرج كل طرف عن 700 أسير خلال يومين، فيما استمرت الضربات حتى ساعات قليلة قبل بدئها.",
-   "sum_en": "A 48-hour truce has started after each side released 700 prisoners over two days. Strikes continued until hours before it began.",
-   "title_ar": "روسيا وأوكرانيا تبدآن هدنة رأس السنة بعد أكبر تبادل للأسرى في الحرب",
-   "title_en": "Russia and Ukraine begin New Year ceasefire after largest prisoner swap of the war",
-   "id": "truce"
+   "fig_en": "50,000+",
+   "fig_ar": "+50,000",
+   "cap_en": "fireworks",
+   "cap_ar": "قذيفة ألعاب نارية"
   },
   {
    "cat": "region",
@@ -688,6 +910,44 @@
      "url": "https://kuwaittimes.com/article/56534/world/public-works-bribery-case-sends-two-to-criminal-court/"
     }
    ]
+  },
+  {
+   "id": "20261231-us-stocks-year-end",
+   "cat": "business",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "US stocks end 2026 with a fall but gain 6% over the year",
+   "title_ar": "الأسهم الأمريكية تنهي 2026 بتراجع لكنها تكسب 6% خلال العام",
+   "sum_en": "The S&P 500 lost 0.9% on Thursday, its fourth fall in a row. Oil jumped 7.1% the same day on reports that Washington may strike Iran again.",
+   "sum_ar": "خسر مؤشر إس آند بي 500 نحو 0.9% يوم الخميس في رابع تراجع متتال. وقفز النفط 7.1% في اليوم نفسه وسط تقارير عن احتمال توجيه واشنطن ضربات جديدة لإيران.",
+   "points_en": [
+    "The S&P 500 finished at 7,265.61, the Dow at 49,520.78 and the Nasdaq at 24,493.17.",
+    "Brent oil settled at $90.33 a barrel, about 48% higher than a year earlier.",
+    "US markets were closed on Friday for New Year."
+   ],
+   "points_ar": [
+    "أغلق إس آند بي 500 عند 7265.61 نقطة، وداو جونز عند 49520.78، وناسداك عند 24493.17.",
+    "استقر خام برنت عند 90.33 دولار للبرميل، بارتفاع نحو 48% عن العام السابق.",
+    "أغلقت الأسواق الأمريكية يوم الجمعة بمناسبة رأس السنة."
+   ],
+   "sources": [
+    {
+     "name": "AP via WTOP",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"
+    },
+    {
+     "name": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    },
+    {
+     "name": "The Edge Consultancy",
+     "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/"
+    }
+   ],
+   "fig_en": "+6.1%",
+   "fig_ar": "+6.1%",
+   "cap_en": "S&P 500 in 2026",
+   "cap_ar": "إس آند بي 500 في 2026"
   },
   {
    "cat": "climate",
@@ -1561,20 +1821,20 @@
   }
  ],
  "markets": {
-  "at": "2026-12-31T11:00:00Z",
+  "at": "2027-01-01T11:23:00Z",
   "gold": {
-   "chg": 0.81,
-   "usd_oz": 3549.95
+   "chg": 1.43,
+   "usd_oz": 3575.4
   },
   "items": [
    {
-    "chg": 5.9,
+    "chg": 7.1,
     "name_ar": "نفط برنت",
     "name_en": "Brent oil",
-    "note_ar": "للبرميل، 31 ديسمبر",
-    "note_en": "per barrel, 31 Dec",
-    "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    "value": "$89.31"
+    "note_ar": "للبرميل، إغلاق 31 ديسمبر",
+    "note_en": "per barrel, 31 Dec close",
+    "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/",
+    "value": "$90.33"
    },
    {
     "chg": 0.2,
@@ -1586,45 +1846,45 @@
     "value": "8,625.13"
    },
    {
-    "chg": -0.84,
+    "chg": -0.9,
     "name_ar": "إس آند بي 500",
     "name_en": "S&P 500",
-    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
-    "note_en": "US, 30 Dec close",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026",
-    "value": "7,331.44"
+    "note_ar": "أمريكا، إغلاق 31 ديسمبر",
+    "note_en": "US, 31 Dec close",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+    "value": "7,265.61"
    },
    {
-    "chg": -0.83,
+    "chg": -0.96,
     "name_ar": "ناسداك",
     "name_en": "Nasdaq",
-    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
-    "note_en": "US, 30 Dec close",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026",
-    "value": "24,729.82"
+    "note_ar": "أمريكا، إغلاق 31 ديسمبر",
+    "note_en": "US, 31 Dec close",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+    "value": "24,493.17"
    },
    {
-    "chg": -0.98,
+    "chg": -0.88,
     "name_ar": "داو جونز",
     "name_en": "Dow Jones",
-    "note_ar": "أمريكا، إغلاق 30 ديسمبر",
-    "note_en": "US, 30 Dec close",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026",
-    "value": "49,962.51"
+    "note_ar": "أمريكا، إغلاق 31 ديسمبر",
+    "note_en": "US, 31 Dec close",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+    "value": "49,520.78"
    }
   ],
   "silver": {
-   "chg": 4,
-   "usd_oz": 42.04
+   "chg": 4.41,
+   "usd_oz": 42.15
   },
   "sources": [
    {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
+    "name": "Kitco gold",
+    "url": "https://www.kitco.com/charts/gold"
    },
    {
-    "name": "Asianet Newsable",
-    "url": "https://newsable.asianetnews.com/business/gold-silver-rate-today-prices-recover-on-last-trading-day-of-2026-check-latest-gold-silver-rates-on-december-31-articleshow-mcgbw17"
+    "name": "Kitco silver",
+    "url": "https://www.kitco.com/charts/silver"
    },
    {
     "name": "Central Bank of Kuwait",
