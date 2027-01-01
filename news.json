@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T10:14:25+03:00",
+ "at": "2027-01-01T12:19:02+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -180,6 +180,32 @@
     {
      "name": "Al-Anba",
      "url": "https://www.alanba.com.kw/1391605/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-rumaithiya-healthy-city",
+   "cat": "health",
+   "date": "2027-01-01",
+   "rank": 6,
+   "title_en": "Kuwait registers Rumaithiya in the Healthy Cities initiative",
+   "title_ar": "الكويت تسجل الرميثية رسمياً في مبادرة المدن الصحية",
+   "sum_en": "Kuwait's Ministry of Health says Rumaithiya is now officially registered in the Healthy Cities initiative, Al-Anba reports. It is a first step, not yet accreditation as a healthy city.",
+   "sum_ar": "أعلنت وزارة الصحة تسجيل منطقة الرميثية رسمياً في مبادرة المدن الصحية، بحسب صحيفة الأنباء. وهذه خطوة أولى تسبق اعتمادها مدينة صحية.",
+   "points_en": [
+    "The area also joins the regional network of healthy cities.",
+    "The initiative works towards World Health Organization standards on health, environment, social development and safety.",
+    "Next come committees, a strategic plan and a review of the area's needs."
+   ],
+   "points_ar": [
+    "تنضم المنطقة أيضاً إلى الشبكة الإقليمية للمدن الصحية.",
+    "تسعى المبادرة إلى استيفاء معايير منظمة الصحة العالمية في الصحة والبيئة والتنمية الاجتماعية والسلامة.",
+    "تشمل الخطوات المقبلة تشكيل اللجان ووضع خطة استراتيجية ودراسة احتياجات المنطقة."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391673/"
     }
    ]
   },
