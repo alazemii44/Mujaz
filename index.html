@@ -337,7 +337,7 @@ const photos=async()=>{
     const files=[...new Set(Object.values(hit).map(g=>'File:'+g.pageimage.replace(/_/g,' ')))],cr={};
     for(let j=0;j<files.length;j+=8){const c=await wiki('commons.wikimedia.org',{prop:'imageinfo',iiprop:'extmetadata|url',iiextmetadatafilter:'Artist|LicenseShortName',titles:files.slice(j,j+8).join('|')});(c.pages||[]).forEach(x=>{const m=x.imageinfo?.[0];if(m)cr[x.title]={by:txt(m.extmetadata?.Artist?.value),lic:txt(m.extmetadata?.LicenseShortName?.value),pg:m.descriptionurl}})}
     part.forEach(n=>{const g=hit[n],c=g&&cr['File:'+g.pageimage.replace(/_/g,' ')];PH[n]=c?.lic&&/^https:/.test(c.pg||'')?{t:now,u:g.thumbnail.source,s:g.thumbnail.source.replace(/\/\d+px-/,'/330px-'),...c}:{t:now}})}
-    const used=new Set([KWT,...every().map(s=>s.raw?.photo)]);Object.keys(PH).forEach(k=>{if(!used.has(k)&&now-PH[k].t>2592e6)delete PH[k]});keep('photos',PH);again()}catch{}};
+    const used=new Set([KWT,...every().map(s=>s.raw?.photo)]);Object.keys(PH).forEach(k=>{if(!used.has(k)&&now-PH[k].t>2592e6)delete PH[k]});keep('pics',PH);again()}catch{}};
 addEventListener('error',e=>{if(e.target?.classList?.contains('ph'))e.target.remove()},true);
 const art=s=>`<svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true" style="background:linear-gradient(${s.sc.a},${s.sc.b} 62%)">${s.sc.x}</svg>`;
 const where=d=>{for(const x of [d.title_en,d.sum_en]){let b=null,at=1e9;for(const g of GEO){const m=g.re.exec(x||'');if(m&&m.index<at){at=m.index;b=g}}if(b)return b}return null};
@@ -360,7 +360,7 @@ const shape=(id,d)=>{
   const side=(k,i)=>[SEC[d.cat][i],d['fig_'+k],d['title_'+k]||d.title_en,d['sum_'+k]||d.sum_en,d['points_'+k]||[],d['cap_'+k]];
   const pub=/^([01]\d|2[0-3]):[0-5]\d$/.test(d.time||'')?new Date(`${d.date}T${d.time}:00+03:00`):null,add=isNaN(Date.parse(d.added))?null:new Date(d.added);
   return {raw:d,pub,add,id,cat:d.cat,date:d.date,rank:d.rank??99,src,url:src[0].url,geo:where(d),sc:scene(d),en:side('en',0),ar:side('ar',1)}};
-const PH=load('photos',{});let phT=0;
+const PH=load('pics',{});let phT=0;
 let A=[],ARC=null,am='',KEEP=load('kept',[]),KS=[];
 const kept2=()=>{KS=KEEP.map(d=>shape(d.id,d)).filter(Boolean)};
 const every=()=>{const seen=new Set();return [...S,...A,...KS].filter(s=>!seen.has(s.id)&&seen.add(s.id))};
