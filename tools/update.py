@@ -51,6 +51,9 @@ def check(s):
     u = s.get("sources")
     if not (isinstance(u, list) and u and all(isinstance(x, dict) and x.get("name") and re.match(r"https://[^\s/]+/.+", str(x.get("url", ""))) for x in u)): bad.append("sources")
     else: bad += source_problems(s)
+    if "time" in s and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(s["time"])): bad.append("time must be HH:MM, Kuwait time, or left out")
+    elif "time" in s and isinstance(s.get("date"), str) and f'{s["date"]} {s["time"]}' > now.strftime("%Y-%m-%d %H:%M"): bad.append("time is in the future (use Kuwait time, UTC+3)")
+    if not (isinstance(s.get("photo"), str) and re.fullmatch(r"[^|<>\[\]{}#]{2,90}", s["photo"])): bad.append("photo (title of an English Wikipedia article about the place or thing in the story)")
     if re.search(r"<[a-z/!]", json.dumps(s), re.I): bad.append("markup")
     return bad
 
@@ -67,6 +70,7 @@ for i in ch.get("remove", []): old.pop(i, None)
 for s in ch.get("stories", []):
     bad = check(s)
     if bad: failed.append(f"{s.get('id')}: {', '.join(bad)}"); continue
+    s["added"] = old.get(s["id"], {}).get("added") or now.isoformat(timespec="seconds")
     if s["id"] in old: changed += old[s["id"]] != s
     else: added += 1
     old[s["id"]] = s
