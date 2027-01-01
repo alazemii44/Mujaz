@@ -324,19 +324,20 @@ void main(){
 const hi=()=>{try{globe();globe.start?.()}catch{}};
 const BASE={world:'world',gulf:'towers',region:'dunes',business:'money',tech:'chip',science:'atom',sport:'goal',health:'heart',climate:'storm',culture:'film',games:'pad',life:'plane'};
 const scene=d=>SCENES.find(c=>c.re&&c.re.test(d.title_en))||SCENES.find(c=>c.re&&c.re.test(d.sum_en||''))||SCENES.find(c=>c.n===BASE[d.cat]);
-const pic=(s,w)=>{const o=PH[s.raw?.photo];if(!o?.u)return '';return `<img class="ph" src="${esc(w>300?o.u:o.s)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`};
+const pho=s=>{const o=PH[s.raw?.photo];return o?.u?o:s.geo?.en==='Kuwait'&&PH[KWT]?.u?PH[KWT]:null},KWT='Kuwait Towers';
+const pic=(s,w)=>{const o=pho(s);if(!o?.u)return '';return `<img class="ph" src="${esc(w>300?o.u:o.s)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`};
 const wiki=async(h,q)=>{const x=await fetch(`https://${h}/w/api.php?${new URLSearchParams({format:'json',formatversion:'2',origin:'*',action:'query',...q})}`);if(!x.ok)throw 0;return (await x.json()).query||{}};
 const txt=h=>{const d=new DOMParser().parseFromString(String(h||''),'text/html');return (d.body.textContent||'').replace(/\s+/g,' ').trim().slice(0,70)};
 const photos=async()=>{
-  const now=Date.now(),need=[...new Set(every().map(s=>s.raw?.photo).filter(x=>typeof x==='string'&&x&&!x.includes('|')&&(!PH[x]||(!PH[x].u&&now-PH[x].t>6048e5))))].slice(0,150);
+  const now=Date.now(),need=[...new Set([KWT,...every().map(s=>s.raw?.photo)].filter(x=>typeof x==='string'&&x&&!x.includes('|')&&(!PH[x]||(!PH[x].u&&now-PH[x].t>6048e5))))].slice(0,150);
   if(!need.length||now-phT<2e4)return;phT=now;
   try{for(let i=0;i<need.length;i+=40){const part=need.slice(i,i+40),a=await wiki('en.wikipedia.org',{prop:'pageimages',piprop:'name|thumbnail',pithumbsize:'960',pilimit:'50',pilicense:'free',redirects:'1',titles:part.join('|')});
     const to={};[...(a.normalized||[]),...(a.redirects||[])].forEach(x=>to[x.from]=x.to);const by={};(a.pages||[]).forEach(x=>by[x.title]=x);
-    const hit={};part.forEach(n=>{let k=n;for(let j=0;j<4&&to[k];j++)k=to[k];const g=by[k];if(g?.pageimage&&/\.jpe?g$/i.test(g.pageimage)&&/^https:\/\/upload\.wikimedia\.org\//.test(g.thumbnail?.source||''))hit[n]=g});
+    const hit={};part.forEach(n=>{let k=n;for(let j=0;j<4&&to[k];j++)k=to[k];const g=by[k];if(g?.pageimage&&/\.jpe?g$/i.test(g.pageimage)&&!/(^|[^a-z])(map|maps|logo|flag|emblem|diagram|coat|seal_of|locator|chart|deployment|landsat|modis|screenshot|collage|montage)([^a-z]|$)/i.test(g.pageimage)&&/^https:\/\/upload\.wikimedia\.org\//.test(g.thumbnail?.source||''))hit[n]=g});
     const files=[...new Set(Object.values(hit).map(g=>'File:'+g.pageimage.replace(/_/g,' ')))],cr={};
-    if(files.length){const c=await wiki('commons.wikimedia.org',{prop:'imageinfo',iiprop:'extmetadata|url',iiextmetadatafilter:'Artist|LicenseShortName',titles:files.join('|')});(c.pages||[]).forEach(x=>{const m=x.imageinfo?.[0];if(m)cr[x.title]={by:txt(m.extmetadata?.Artist?.value),lic:txt(m.extmetadata?.LicenseShortName?.value),pg:m.descriptionurl}})}
+    for(let j=0;j<files.length;j+=8){const c=await wiki('commons.wikimedia.org',{prop:'imageinfo',iiprop:'extmetadata|url',iiextmetadatafilter:'Artist|LicenseShortName',titles:files.slice(j,j+8).join('|')});(c.pages||[]).forEach(x=>{const m=x.imageinfo?.[0];if(m)cr[x.title]={by:txt(m.extmetadata?.Artist?.value),lic:txt(m.extmetadata?.LicenseShortName?.value),pg:m.descriptionurl}})}
     part.forEach(n=>{const g=hit[n],c=g&&cr['File:'+g.pageimage.replace(/_/g,' ')];PH[n]=c?.lic&&/^https:/.test(c.pg||'')?{t:now,u:g.thumbnail.source,s:g.thumbnail.source.replace(/\/\d+px-/,'/330px-'),...c}:{t:now}})}
-    const used=new Set(every().map(s=>s.raw?.photo));Object.keys(PH).forEach(k=>{if(!used.has(k)&&now-PH[k].t>2592e6)delete PH[k]});keep('photos',PH);again()}catch{}};
+    const used=new Set([KWT,...every().map(s=>s.raw?.photo)]);Object.keys(PH).forEach(k=>{if(!used.has(k)&&now-PH[k].t>2592e6)delete PH[k]});keep('photos',PH);again()}catch{}};
 addEventListener('error',e=>{if(e.target?.classList?.contains('ph'))e.target.remove()},true);
 const art=s=>`<svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true" style="background:linear-gradient(${s.sc.a},${s.sc.b} 62%)">${s.sc.x}</svg>`;
 const where=d=>{for(const x of [d.title_en,d.sum_en]){let b=null,at=1e9;for(const g of GEO){const m=g.re.exec(x||'');if(m&&m.index<at){at=m.index;b=g}}if(b)return b}return null};
@@ -374,7 +375,7 @@ const mark=s=>`<button class="save" data-save="${esc(s.url)}" aria-pressed="${sa
 const meta=s=>`<div class="meta"><span><b>${s[L][0]}</b> · ${when(s)} · <bdi>${esc(s.src[0].name)}</bdi>${s.src.length>1?` <bdi>+${s.src.length-1}</bdi>`:''}</span>${mark(s)}</div>`;
 const title=s=>`<h2><button class="open" data-story="${esc(s.id)}">${esc(s[L][2])}</button></h2>`;
 const row=s=>`<article class="story row"><div class="in"><span class="th">${art(s)}${pic(s,96)}</span>${title(s)}</div>${meta(s)}</article>`;
-const tile=s=>`<article class="story tile${PH[s.raw.photo]?.u?' real':''}" style="--d:${s.sc.d}">${art(s)}${pic(s,960)}${s[L][1]?`<span class="hit"><bdi>${esc(s[L][1])}</bdi></span>`:''}<div class="tx"><p class="tag">${flag(s.geo)}${s.geo?esc(s.geo[L]):s[L][0]}</p>${title(s)}${meta(s)}</div></article>`;
+const tile=s=>`<article class="story tile${pho(s)?' real':''}" style="--d:${s.sc.d}">${art(s)}${pic(s,960)}${s[L][1]?`<span class="hit"><bdi>${esc(s[L][1])}</bdi></span>`:''}<div class="tx"><p class="tag">${flag(s.geo)}${s.geo?esc(s.geo[L]):s[L][0]}</p>${title(s)}${meta(s)}</div></article>`;
 const rows=a=>a.map(s=>row(s)).join('');
 const map=(a,cur,wide)=>{
   const W=Math.min(860,(view.clientWidth||390)-40),H=220,lo=a.map(s=>s.geo.lo),la=a.map(s=>-s.geo.la);
@@ -452,7 +453,7 @@ ${seg}
   settings:t=>`<h1>${t.settings}</h1>${seg('lang',t.lang,[['en','English'],['ar','العربية']],L)}${seg('night',t.look,[[false,t.light],[true,t.dark]],night)}${seg('size',t.size,t.sizes.map((n,i)=>[i,n]),size)}<section class="set"><h2>${t.wp}</h2><div class="seg"><button data-hi>${t.wo}</button></div></section><section class="set"><h2>${t.sources}</h2><p>${[...new Set(S.flatMap(s=>s.src.map(x=>x.name)))].map(n=>`<bdi>${esc(n)}</bdi>`).join(' · ')}</p><p class="empty">${t.srcp}</p></section>`,
   story(t){const s=every().find(s=>s.id===story),a=s[L];
     const more=[...S.filter(x=>x!==s&&x.cat===s.cat),...S.filter(x=>x.cat!==s.cat)].slice(0,3);
-    const o=PH[s.raw.photo],ti=x=>x.toLocaleString(loc(),{timeZone:'Asia/Kuwait',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'});
+    const o=pho(s),ti=x=>x.toLocaleString(loc(),{timeZone:'Asia/Kuwait',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',hour12:true});
     return `<section class="hero${o?.u?' real':''}" style="--d:${s.sc.d}">${art(s)}${pic(s,960)}<div class="bar"><button class="back" data-back>${ic('back')}${t.back}</button>${mark(s)}</div><div class="cap"><p class="tag">${flag(s.geo)}<span>${a[0]}${s.geo?` · ${esc(s.geo[L])}`:''} · ${when(s)}</span></p><h1>${esc(a[2])}</h1></div></section><div class="page"><article class="full"><p class="stamp">${[s.pub&&`${t.pubd} ${ti(s.pub)}`,s.add&&`${t.addl} ${ti(s.add)}`].filter(Boolean).join(' · ')}</p><p class="sum">${esc(a[3])}</p>${a[1]?`<p class="key"><strong><bdi>${esc(a[1])}</bdi></strong><span>${esc(a[5])}</span></p>`:''}${a[4].length?`<h2>${t.points}</h2><ul>${a[4].map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${s.geo?`<h2>${t.where}</h2>${map([s],s,70)}`:''}<h2>${t.full}</h2>${s.src.map(x=>`<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener"><bdi>${esc(x.name)}</bdi><span>${t.open}</span></a>`).join('')}<p class="fine">${t.ai}</p>${o?.u?`<p class="fine">${t.ph1} ${t.ph2}: <a href="${esc(o.pg)}" target="_blank" rel="noopener"><bdi>${esc([o.by,o.lic].filter(Boolean).join(', '))}</bdi>, Wikimedia Commons</a></p>`:''}</article><h2 class="more">${t.more}</h2>${rows(more)}</div>`}
 };
 const draw=(top=0)=>{
