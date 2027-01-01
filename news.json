@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T04:13:29+03:00",
+ "at": "2027-01-01T06:13:20+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -76,6 +76,58 @@
     {
      "name": "Al-Anba",
      "url": "https://www.alanba.com.kw/1391602/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-foreign-ministry-turkey-syria",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 5,
+   "title_en": "Kuwait offers Turkey condolences and condemns Israeli attacks in Syria",
+   "title_ar": "الكويت تعزي تركيا في ضحايا حادث حافلة وتدين هجمات إسرائيلية في سوريا",
+   "sum_en": "Kuwait's Foreign Ministry issued two statements: one in solidarity with Turkey after a deadly tourist bus crash, the other condemning Israeli attacks in southern Syria.",
+   "sum_ar": "أصدرت وزارة الخارجية الكويتية بيانين، أعربت في الأول عن تضامنها مع تركيا بعد حادث حافلة سياحية أودى بحياة عدد من الأشخاص، ودانت في الثاني هجمات إسرائيلية في جنوب سوريا.",
+   "points_en": [
+    "The ministry said the bus overturned in eastern Turkey, killing and injuring a number of people.",
+    "It said the attacks in rural Daraa and Quneitra injured civilians.",
+    "It urged the international community to act to stop the attacks and secure an Israeli withdrawal."
+   ],
+   "points_ar": [
+    "قالت الوزارة إن الحافلة انقلبت في شرق تركيا، ما أسفر عن وفيات وإصابات.",
+    "ذكرت أن الهجمات في ريفي درعا والقنيطرة أدت إلى إصابة مدنيين.",
+    "دعت المجتمع الدولي إلى التحرك لوقف الهجمات وضمان انسحاب القوات الإسرائيلية."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391675/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-mubarak-port-tour",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 6,
+   "title_en": "Kuwait's public works minister inspects Mubarak Al-Kabeer Port project",
+   "title_ar": "وزيرة الأشغال تتفقد مشروع ميناء مبارك الكبير",
+   "sum_en": "Kuwait's Minister of Public Works, Dr Noura Al-Mishan, toured the Mubarak Al-Kabeer Port project to review progress, Al-Anba reports.",
+   "sum_ar": "أجرت وزيرة الأشغال العامة الدكتورة نورة المشعان جولة في مشروع ميناء مبارك الكبير للاطلاع على سير العمل، بحسب صحيفة الأنباء.",
+   "points_en": [
+    "The tour covered buildings, laboratories and soil treatment sites.",
+    "The port is meant to support trade and logistics under Kuwait Vision 2035.",
+    "The report gives no completion date or progress figure."
+   ],
+   "points_ar": [
+    "شملت الجولة المباني والمختبرات ومواقع معالجة التربة.",
+    "يُراد للميناء أن يدعم التجارة والخدمات اللوجستية ضمن رؤية الكويت 2035.",
+    "لم يذكر الخبر موعداً للإنجاز أو نسبة للتقدم."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391605/"
     }
    ]
   },
@@ -508,6 +560,32 @@
     {
      "name": "Times Kuwait",
      "url": "https://timeskuwait.com/pai-launches-campaign-to-remove-illegal-encroachments-on-state-property-in-mina-abdullah/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-kuwait-military-committee",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 7,
+   "title_en": "Kuwait's Supreme Military Committee discusses joint readiness",
+   "title_ar": "اللجنة العسكرية العليا في الكويت تبحث تعزيز الجاهزية المشتركة",
+   "sum_en": "Kuwait's Supreme Military Committee met to discuss closer cooperation between military and security bodies, the General Staff said in a statement carried by Al-Anba.",
+   "sum_ar": "بحثت اللجنة العسكرية العليا في الكويت توثيق التعاون بين الجهات العسكرية والأمنية، وفق بيان لرئاسة الأركان العامة نقلته صحيفة الأنباء.",
+   "points_en": [
+    "The Chief of the General Staff chaired the meeting.",
+    "Leaders from the National Guard, Interior Ministry and Fire Force attended.",
+    "Talks covered coordination, roles and readiness for joint tasks."
+   ],
+   "points_ar": [
+    "ترأس الاجتماع رئيس الأركان العامة للجيش.",
+    "حضره قياديون من الحرس الوطني ووزارة الداخلية وقوة الإطفاء العام.",
+    "تناول الاجتماع التنسيق وتكامل الأدوار والجاهزية للمهام المشتركة."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391671/"
     }
    ]
   },
