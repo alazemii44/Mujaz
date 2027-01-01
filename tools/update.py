@@ -1,6 +1,6 @@
 """Merge checked stories into news.json. Usage: python3 tools/update.py changes.json
 changes.json: {"stories": [...], "remove": ["id", ...], "markets": {...}}; every key is optional."""
-import datetime, json, pathlib, re, sys
+import datetime, json, pathlib, re, subprocess, sys
 from urllib.parse import urlparse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CATS = "world gulf region business tech science sport health climate culture games life".split()
@@ -75,9 +75,22 @@ st = [s for s in old.values() if s["date"] >= cut]
 st.sort(key=lambda s: s["rank"]); st.sort(key=lambda s: s["date"], reverse=True)
 if len(st) < 5: sys.exit("REFUSED: fewer than 5 stories would remain")
 if ch.get("markets"):
-    if markets_ok(ch["markets"], data["markets"]): data["markets"] = ch["markets"]
+    weak = [i["name_en"] for i in ch["markets"].get("items", []) if i not in data["markets"]["items"] and not on(site(i.get("url", "")), TRUSTED)]
+    if weak: failed.append("markets: link not on the trusted list for " + ", ".join(weak) + ", old figures kept")
+    elif markets_ok(ch["markets"], data["markets"]): data["markets"] = ch["markets"]
     else: failed.append("markets: out of range or incomplete, old figures kept")
+keepers = {s["id"] for s in st[:200]}; gone = [s for s in old.values() if s["id"] not in keepers]
+if gone:  # old stories are kept in archive/YYYY-MM.json, not deleted
+    box = ROOT / "archive"; box.mkdir(exist_ok=True)
+    for m in sorted({s["date"][:7] for s in gone}):
+        f = box / (m + ".json"); have = {s["id"]: s for s in (json.loads(f.read_text("utf-8")) if f.exists() else [])}
+        have.update({s["id"]: s for s in gone if s["date"][:7] == m})
+        f.write_text(json.dumps(sorted(have.values(), key=lambda s: (s["date"], -s["rank"]), reverse=True), ensure_ascii=False, indent=1), "utf-8")
+    months = [{"month": f.stem, "count": len(json.loads(f.read_text("utf-8")))} for f in sorted(box.glob("????-??.json"), reverse=True)]
+    (box / "index.json").write_text(json.dumps(months), "utf-8")
+    subprocess.run(["git", "-C", str(ROOT), "add", "archive"], check=False)
 data["stories"] = st[:200]; data["at"] = now.isoformat(timespec="seconds")
 (ROOT / "news.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
 print(f"added {added}, updated {changed}, total {len(data['stories'])}")
+if gone: print(f"moved {len(gone)} old stories to archive/ (expected: commit the archive files together with news.json)")
 for f in failed: print("REJECTED", f)
