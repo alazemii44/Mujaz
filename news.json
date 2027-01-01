@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T08:13:04+03:00",
+ "at": "2027-01-01T10:14:25+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -210,6 +210,32 @@
    ]
   },
   {
+   "id": "20270101-kuwait-hashish-seizure",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 8,
+   "title_en": "Kuwait seizes about 20 kg of hashish, Interior Ministry says",
+   "title_ar": "وزارة الداخلية الكويتية تعلن ضبط نحو 20 كيلوغرامًا من الحشيش",
+   "sum_en": "Kuwait's Ministry of Interior says drug control officers arrested two suspects after monitoring their movements. The case has been referred to the competent authorities.",
+   "sum_ar": "قالت وزارة الداخلية إن رجال مكافحة المخدرات ضبطوا مشتبهًا بهما بعد رصد تحركاتهما، وأُحيلت القضية إلى الجهات المختصة.",
+   "points_en": [
+    "Investigators say the drugs were brought into the country hidden in a vehicle's spare tyre.",
+    "Officers also seized cocaine, 50 Lyrica capsules, two precision scales and cash.",
+    "The ministry says the drugs were allegedly meant for trafficking and personal use."
+   ],
+   "points_ar": [
+    "يقول المحققون إن المواد أُدخلت إلى البلاد مخبأة في الإطار الاحتياطي لمركبة.",
+    "ضُبط أيضًا كوكايين و50 كبسولة ليريكا وميزانان دقيقان ومبالغ نقدية.",
+    "تقول الوزارة إن المواد كانت، وفق الاشتباه، معدة للاتجار والتعاطي."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56531/kuwait/two-held-with-20-kg-of-hashish-as-moi-steps-up-crackdown/"
+    }
+   ]
+  },
+  {
    "cap_ar": "أسير أُفرج عنهم",
    "cap_en": "prisoners released",
    "cat": "world",
@@ -402,6 +428,32 @@
    ]
   },
   {
+   "id": "20261231-kuwait-family-court-law",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 4,
+   "title_en": "Kuwait to issue family court law in early January, minister says",
+   "title_ar": "وزير العدل: قانون محكمة الأسرة في الكويت يصدر مطلع يناير",
+   "sum_en": "Justice Minister Nasser Al-Sumait told Al-Anba that the new law is due at the start of January 2027. It adds a fine to make separated parents respect child visitation times.",
+   "sum_ar": "قال وزير العدل ناصر السميط لصحيفة «الأنباء» إن القانون الجديد مرتقب مطلع يناير 2027، ويستحدث غرامة تُلزم الوالدين المنفصلين بمواعيد رؤية الأطفال.",
+   "points_en": [
+    "The fine can apply to either the mother or the father if the child is not handed over at the set time and place.",
+    "New penal and personal status laws are expected later in 2027, not in January.",
+    "The wider plan aims to review about 400 laws, or 40% of those in force, by December 2027."
+   ],
+   "points_ar": [
+    "قد تُفرض الغرامة على الأم أو الأب عند عدم تسليم الطفل في الموعد والمكان المحددين.",
+    "من المتوقع صدور قانوني الجزاء والأحوال الشخصية لاحقًا خلال 2027، وليس في يناير.",
+    "تستهدف الخطة الأوسع مراجعة نحو 400 قانون، أي 40% من القوانين السارية، حتى ديسمبر 2027."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391525/"
+    }
+   ]
+  },
+  {
    "cap_ar": "الحد الأدنى لمدة الحظر",
    "cap_en": "minimum length of the ban",
    "cat": "business",
@@ -522,6 +574,32 @@
     {
      "name": "Kuwait Times / KUNA",
      "url": "https://kuwaittimes.com/article/56482/kuwait/first-semester-exams-conclude-for-grades-10-and-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-kuwait-public-works-bribery-case",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 5,
+   "title_en": "Kuwait prosecutors send two to trial in public works bribery case",
+   "title_ar": "النيابة العامة في الكويت تحيل متهمَين إلى المحكمة في قضية رشوة بالأشغال",
+   "sum_en": "Kuwait's Public Prosecution says two defendants face charges including bribery and money laundering in a case linked to the Ministry of Public Works, KUNA reports. The court has not yet ruled.",
+   "sum_ar": "أعلنت النيابة العامة، بحسب «كونا»، إحالة متهمَين إلى محكمة الجنايات بتهم منها الرشوة وغسل الأموال في قضية مرتبطة بوزارة الأشغال العامة. ولم يصدر حكم في القضية بعد.",
+   "points_en": [
+    "Prosecutors say KD 50,000 was demanded from a contractor in return for easing a contract.",
+    "Orders were issued to freeze assets.",
+    "A separate investigation will look at suspected misuse of public funds and manipulation of contracts."
+   ],
+   "points_ar": [
+    "تقول النيابة إن 50 ألف دينار طُلبت من شركة متعاقدة مقابل تسهيل أحد العقود.",
+    "صدرت أوامر بتجميد أصول.",
+    "يتناول تحقيق منفصل شبهات إساءة استخدام المال العام والتلاعب بالعقود."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times / KUNA",
+     "url": "https://kuwaittimes.com/article/56534/world/public-works-bribery-case-sends-two-to-criminal-court/"
     }
    ]
   },
