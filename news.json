@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T14:19:00+03:00",
+ "at": "2027-01-01T18:13:38+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -76,6 +76,36 @@
     {
      "name": "Kuwait Times",
      "url": "https://kuwaittimes.com/article/56530/kuwait/kuwait-to-test-warning-sirens-nationwide-on-monday/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-tobacco-rules",
+   "cat": "health",
+   "date": "2027-01-01",
+   "rank": 3,
+   "title_en": "Kuwait starts new tobacco and nicotine rules, with sales banned to under-21s",
+   "title_ar": "الكويت تبدأ تطبيق قواعد جديدة للتبغ والنيكوتين وتمنع البيع لمن هم دون 21 عاماً",
+   "sum_en": "A Ministry of Health decision regulating tobacco and nicotine products took effect in Kuwait on Friday, Al-Anba reports. It covers import, sale, advertising and use, including e-cigarettes.",
+   "sum_ar": "دخل قرار وزارة الصحة المنظم لمنتجات التبغ والنيكوتين حيز التنفيذ في الكويت يوم الجمعة، بحسب صحيفة الأنباء. ويشمل القرار الاستيراد والبيع والإعلان والاستخدام، بما في ذلك السجائر الإلكترونية.",
+   "points_en": [
+    "Sellers must check the buyer's age, by civil ID or another approved method, before any sale.",
+    "Sales are banned in grocery stores, from mobile vendors and through websites, apps and delivery services.",
+    "Unregistered nicotine pouches are banned, and e-cigarettes may not be used where smoking is prohibited."
+   ],
+   "points_ar": [
+    "على البائع التحقق من عمر المشتري بالبطاقة المدنية أو بوسيلة معتمدة أخرى قبل البيع.",
+    "يُحظر البيع في البقالات ولدى الباعة المتجولين وعبر المواقع والتطبيقات وخدمات التوصيل.",
+    "تُمنع أكياس النيكوتين غير المسجلة، ولا يجوز استخدام السجائر الإلكترونية حيث يُمنع التدخين."
+   ],
+   "fig_en": "21",
+   "fig_ar": "21",
+   "cap_en": "minimum age to buy tobacco or nicotine products",
+   "cap_ar": "الحد الأدنى لعمر شراء منتجات التبغ أو النيكوتين",
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391711"
     }
    ]
   },
