@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:18:44+03:00",
+ "at": "2027-01-01T22:13:50+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -251,6 +251,35 @@
    "photo": "Gurez",
    "time": "14:42",
    "added": "2027-01-01T19:16:04+03:00"
+  },
+  {
+   "id": "20270101-kuwait-hajj-registration-deadline",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "time": "20:34",
+   "rank": 3,
+   "title_en": "Kuwait Hajj registration on Sahel closes at noon on Tuesday",
+   "title_ar": "التسجيل للحج عبر تطبيق «سهل» في الكويت ينتهي ظهر الثلاثاء",
+   "sum_en": "Kuwait's Ministry of Islamic Affairs says registration for this year's Hajj closes at 12 noon on Tuesday, 5 January. Applications are made through the Sahel app.",
+   "sum_ar": "أعلنت وزارة الشؤون الإسلامية في الكويت أن باب التسجيل لحج هذا الموسم يُغلق عند الثانية عشرة ظهر الثلاثاء 5 يناير، وذلك عبر تطبيق «سهل».",
+   "points_en": [
+    "The deadline covers the Hajj season of 1448 AH.",
+    "The ministry's acting undersecretary, Sulaiman Al-Suwailem, urged those who have not registered to finish in time.",
+    "He told KUNA that the ministry is following a set timetable for each stage of the season."
+   ],
+   "points_ar": [
+    "يشمل الموعد موسم حج 1448 هـ.",
+    "دعا وكيل الوزارة بالتكليف سليمان السويلم من لم يسجل بعد إلى إتمام الإجراءات قبل انتهاء المهلة.",
+    "أوضح لـ«كونا» أن الوزارة تعمل وفق جدول زمني محدد لكل مرحلة من مراحل الموسم."
+   ],
+   "sources": [
+    {
+     "name": "Al-Rai / KUNA",
+     "url": "https://www.alraimedia.com/article/10887690/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A2%D8%AE%D8%B1-%D9%85%D9%88%D8%B9%D8%AF-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D9%81%D8%B1%D9%8A%D8%B6%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%87%D9%84-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84"
+    }
+   ],
+   "photo": "Kaaba",
+   "added": "2027-01-01T22:13:50+03:00"
   },
   {
    "id": "20270101-kuwait-university-aptitude-tests",
@@ -910,6 +939,34 @@
    ],
    "photo": "Gavel",
    "added": "2027-01-01T10:14:28+03:00"
+  },
+  {
+   "id": "20261231-kuwait-nazaha-ministry-referral",
+   "cat": "gulf",
+   "date": "2026-12-31",
+   "rank": 4,
+   "title_en": "Kuwait anti-corruption body refers ministry contracts case to prosecutors",
+   "title_ar": "«نزاهة» الكويتية تحيل إلى النيابة شبهات فساد في عقود إحدى الوزارات",
+   "sum_en": "Kuwait's Public Anti-Corruption Authority (Nazaha) says it has sent prosecutors a report on six incidents of suspected corruption at a service ministry, which it did not name. These are suspicions, not court findings.",
+   "sum_ar": "أعلنت الهيئة العامة لمكافحة الفساد «نزاهة» أنها أحالت إلى النيابة العامة بلاغاً بشأن ست وقائع يُشتبه في أنها فساد في وزارة خدمية لم تسمّها. وما زالت هذه شبهات لم يصدر فيها حكم قضائي.",
+   "points_en": [
+    "Nazaha says the incidents involve contracts and work worth tens of millions.",
+    "Its staff examined ministry records and took statements from more than 20 people.",
+    "The report will go to the permanent investigation committee for the trial of ministers."
+   ],
+   "points_ar": [
+    "تقول «نزاهة» إن الوقائع تتعلق بعقود وأعمال تبلغ قيمتها عشرات الملايين.",
+    "راجع موظفو الهيئة سجلات الوزارة واستمعوا إلى إفادات أكثر من 20 شخصاً.",
+    "سيُحال البلاغ إلى لجنة التحقيق الدائمة الخاصة بمحاكمة الوزراء."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times / KUNA",
+     "url": "https://kuwaittimes.com/article/56532/kuwait/nazaha-refers-suspected-ministry-corruption-to-public-prosecutor/"
+    }
+   ],
+   "photo": "Filing cabinet",
+   "added": "2027-01-01T22:13:50+03:00"
   },
   {
    "cap_ar": "الحد الأدنى لمدة الحظر",
