@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T22:13:50+03:00",
+ "at": "2027-01-01T22:51:55+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -33,6 +33,38 @@
    "photo": "Freedom Square (Kharkiv)",
    "time": "15:18",
    "added": "2027-01-01T19:16:04+03:00"
+  },
+  {
+   "id": "20261231-iran-ready",
+   "cat": "region",
+   "date": "2027-01-01",
+   "rank": 1,
+   "title_en": "Trump says “nothing imminent” on new strikes against Iran",
+   "title_ar": "ترامب: لا ضربات وشيكة على إيران",
+   "sum_en": "US President Donald Trump told reporters in Florida that no new attack on Iran was imminent, but accused the country of “misbehaving”. Iran's foreign minister said it is more prepared for war than ever.",
+   "sum_ar": "قال الرئيس الأمريكي دونالد ترامب لصحفيين في فلوريدا إنه لا يوجد هجوم وشيك على إيران، لكنه اتهمها بسوء التصرف. وقال وزير الخارجية الإيراني إن بلاده مستعدة للحرب أكثر من أي وقت مضى.",
+   "points_en": [
+    "Trump also said he would not tell reporters if he were planning strikes.",
+    "A US official told Axios that Trump is weighing strikes to bring Iran back to negotiations, but has not decided.",
+    "Iran's army spokesman said any attack would meet an immediate and unlimited response."
+   ],
+   "points_ar": [
+    "قال ترامب أيضًا إنه لن يخبر الصحفيين إن كان يخطط لتوجيه ضربات.",
+    "قال مسؤول أمريكي لموقع أكسيوس إن ترامب يدرس توجيه ضربات لإعادة إيران إلى المفاوضات، لكنه لم يتخذ قرارًا بعد.",
+    "قال المتحدث باسم الجيش الإيراني إن أي هجوم سيُقابل برد فوري وغير محدود."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    }
+   ],
+   "photo": "Mar-a-Lago",
+   "added": "2026-12-31T16:42:55+03:00"
   },
   {
    "id": "20270101-gaza-strikes",
@@ -707,38 +739,6 @@
    ],
    "photo": "Failaka Island",
    "added": "2027-01-01T20:18:08+03:00"
-  },
-  {
-   "cat": "region",
-   "date": "2026-12-31",
-   "points_ar": [
-    "قال عراقجي في مؤتمر صحفي إن القوات الإيرانية مستعدة لمواجهة أي هجوم.",
-    "قال مصدر أمني إيراني رفيع لشبكة سي إن إن إن أي ضربة أمريكية ستؤدي إلى حرب أوسع في المنطقة.",
-    "بدأت الحرب في فبراير بضربات أمريكية وإسرائيلية على إيران."
-   ],
-   "points_en": [
-    "Araghchi told a news conference that Iran's forces stand ready to face any attack.",
-    "A senior Iranian security source told CNN that a US strike would lead to a wider war in the region.",
-    "The war began in February with US and Israeli strikes on Iran."
-   ],
-   "rank": 2,
-   "sources": [
-    {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
-    },
-    {
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/world/articles/iran-locked-loaded-fm-warns-123322035.html"
-    }
-   ],
-   "sum_ar": "قال وزير الخارجية عباس عراقجي إن إيران مستعدة لجولة جديدة من الهجمات. وتفيد وسائل إعلام أمريكية بأن الرئيس ترامب يدرس ذلك ولم يحسم قراره.",
-   "sum_en": "Foreign Minister Abbas Araghchi said Iran is prepared for another round of attacks. US media report that President Trump is considering one but has not decided.",
-   "title_ar": "إيران تعلن جاهزية قواتها مع دراسة ترامب توجيه ضربات جديدة",
-   "title_en": "Iran says its forces are ready as Trump weighs new strikes",
-   "id": "20261231-iran-ready",
-   "photo": "Azadi Tower",
-   "added": "2026-12-31T16:42:55+03:00"
   },
   {
    "cat": "gulf",
