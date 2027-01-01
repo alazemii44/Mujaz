@@ -1,11 +1,37 @@
 """Merge checked stories into news.json. Usage: python3 tools/update.py changes.json
 changes.json: {"stories": [...], "remove": ["id", ...], "markets": {...}}; every key is optional."""
 import datetime, json, pathlib, re, sys
+from urllib.parse import urlparse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CATS = "world gulf region business tech science sport health climate culture games life".split()
 KW = datetime.timezone(datetime.timedelta(hours=3))
 now = datetime.datetime.now(KW); today = now.date()
 AR = re.compile(r"[\u0600-\u06FF]")
+
+# Only these outlets and official bodies may be used as sources. Naser asked for reliable sources only (1 Jan 2027).
+OFFICIAL = """kuna.net.kw gov.kw boursakuwait.com.kw spa.gov.sa un.org who.int wmo.int worldbank.org imf.org nasa.gov esa.int noaa.gov
+ europa.eu gov.uk gov opec.org iea.org fifa.com olympics.com""".split()
+TRUSTED = OFFICIAL + """reuters.com apnews.com afp.com bbc.com bbc.co.uk aljazeera.com aljazeera.net cnn.com cnbc.com npr.org pbs.org cbsnews.com
+ nbcnews.com abcnews.com abcnews.go.com usnews.com nytimes.com washingtonpost.com wsj.com bloomberg.com ft.com economist.com theguardian.com
+ independent.co.uk news.sky.com france24.com dw.com euronews.com rte.ie cbc.ca abc.net.au nhk.or.jp scmp.com straitstimes.com channelnewsasia.com
+ thenationalnews.com gulfnews.com arabnews.com aawsat.com alarabiya.net aa.com.tr finance.yahoo.com marketwatch.com kitco.com
+ kuwaittimes.com timeskuwait.com arabtimesonline.com alanba.com.kw alraimedia.com alqabas.com aljarida.com aljarida.com.kw
+ skysports.com espn.com espncricinfo.com beinsports.com uefa.com premierleague.com nba.com formula1.com
+ nature.com science.org sciencedaily.com space.com scientificamerican.com nationalgeographic.com earthsky.org
+ techcrunch.com theverge.com arstechnica.com wired.com variety.com hollywoodreporter.com billboard.com ign.com eurogamer.net gamespot.com
+ news.xbox.com blog.playstation.com nintendo.com""".split()
+
+def site(u):
+    return re.sub(r"^www\.", "", (urlparse(str(u)).hostname or "").lower())
+def on(h, names): return any(h == n or h.endswith("." + n) for n in names)
+def source_problems(s):
+    hosts = {site(x["url"]) for x in s["sources"]}
+    weak = sorted(h for h in hosts if not on(h, TRUSTED))
+    if weak: return ["source not on the trusted list in tools/update.py (use a trusted outlet or leave the story out): " + ", ".join(weak)]
+    kuwait = s.get("cat") == "gulf" or "kuwait" in str(s.get("title_en", "")).lower()
+    if s.get("cat") in ("world", "region", "business") and not kuwait and len({next(n for n in TRUSTED if on(h, [n])) for h in hosts}) < 2 and not any(on(h, OFFICIAL) for h in hosts):
+        return ["needs two different trusted outlets, or one official source"]
+    return []
 
 def check(s):
     bad = []
@@ -24,6 +50,7 @@ def check(s):
         if l == "ar" and not (AR.search(str(t)) and AR.search(str(m))): bad.append("Arabic text missing")
     u = s.get("sources")
     if not (isinstance(u, list) and u and all(isinstance(x, dict) and x.get("name") and re.match(r"https://[^\s/]+/.+", str(x.get("url", ""))) for x in u)): bad.append("sources")
+    else: bad += source_problems(s)
     if re.search(r"<[a-z/!]", json.dumps(s), re.I): bad.append("markup")
     return bad
 

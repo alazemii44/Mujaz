@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:49:19+03:00",
+ "at": "2027-01-01T19:53:18+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -84,6 +84,10 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+     "name": "AP via WENY",
+     "url": "https://www.weny.com/wires/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_8950dfbb-51e1-54e6-bc1d-98c33e097ae0.html"
     }
    ]
   },
@@ -267,12 +271,12 @@
    "points_en": [
     "President Trump signed the law on Wednesday. It keeps Chinese cars out until at least 2042.",
     "The US Commerce Department can extend the ban without an end date.",
-    "US lawmakers say the law protects jobs and national security; Beijing calls it protectionism."
+    "China says it will announce its measures in due course."
    ],
    "points_ar": [
     "وقع الرئيس ترامب القانون يوم الأربعاء، وهو يمنع السيارات الصينية حتى عام 2042 على الأقل.",
     "يمكن لوزارة التجارة الأمريكية تمديد الحظر إلى أجل غير مسمى.",
-    "يقول مشرعون أمريكيون إن القانون يحمي الوظائف والأمن القومي، وتصفه بكين بأنه حمائي."
+    "تقول الصين إنها ستعلن إجراءاتها في الوقت المناسب."
    ],
    "sources": [
     {
@@ -280,8 +284,8 @@
      "url": "https://www.usnews.com/news/top-news/articles/2027-01-01/china-vows-countermeasures-over-us-law-banning-chinese-cars"
     },
     {
-     "name": "Electric Vehicles",
-     "url": "https://eletric-vehicles.com/general/china-vows-countermeasures-over-u-s-car-ban-weeks-after-summoning-gm/"
+     "name": "CNN",
+     "url": "https://edition.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
     }
    ]
   },
@@ -456,32 +460,28 @@
    "rank": 6,
    "title_en": "New York starts artificial intelligence safety law for big developers",
    "title_ar": "نيويورك تبدأ تطبيق قانون سلامة الذكاء الاصطناعي على كبار المطورين",
-   "sum_en": "Developers of the most powerful AI models must now report serious safety incidents to the state, usually within 72 hours. The law is called the RAISE Act.",
-   "sum_ar": "أصبح على مطوري أقوى نماذج الذكاء الاصطناعي إبلاغ الولاية بحوادث السلامة الخطيرة، خلال 72 ساعة عادة. ويعرف القانون باسم «رايز».",
+   "sum_en": "Developers of the most powerful AI models must now report serious safety incidents to the state within 72 hours. The law is called the RAISE Act.",
+   "sum_ar": "أصبح على مطوري أقوى نماذج الذكاء الاصطناعي إبلاغ الولاية بحوادث السلامة الخطيرة خلال 72 ساعة. ويعرف القانون باسم «رايز».",
    "points_en": [
     "Companies must also publish transparency reports when they release new or changed models.",
-    "The largest firms have to publish safety plans and review their risks every quarter.",
-    "Incidents that put lives in immediate danger must be reported sooner."
+    "The largest companies have to write and publish full AI safety plans.",
+    "Governor Kathy Hochul announced on Friday that the law was in force."
    ],
    "points_ar": [
     "على الشركات أيضا نشر تقارير شفافية عند إطلاق نماذج جديدة أو معدلة.",
-    "يلزم القانون أكبر الشركات بنشر خطط السلامة ومراجعة المخاطر كل ثلاثة أشهر.",
-    "يجب الإبلاغ بصورة أسرع عن الحوادث التي تهدد الأرواح بشكل مباشر."
+    "يلزم القانون أكبر الشركات بوضع خطط شاملة للسلامة ونشرها.",
+    "أعلنت حاكمة الولاية كاثي هوكول يوم الجمعة سريان القانون."
    ],
    "sources": [
     {
-     "name": "Tech Times",
-     "url": "https://www.techtimes.com/articles/333230/20270101/new-york-ai-safety-law-takes-effect-incident-reports-exempt-records-requests.htm"
-    },
-    {
-     "name": "Reuters via Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-january-1st-110015045.html"
+     "name": "Reuters via US News",
+     "url": "https://money.usnews.com/investing/news/articles/2027-01-01/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours"
     }
    ],
    "fig_en": "72h",
    "fig_ar": "72 ساعة",
-   "cap_en": "usual time limit to report",
-   "cap_ar": "المهلة المعتادة للإبلاغ"
+   "cap_en": "time limit to report",
+   "cap_ar": "المهلة المحددة للإبلاغ"
   },
   {
    "id": "20270101-kuwait-kabd-campaign",
@@ -694,6 +694,10 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+    },
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575"
     }
    ]
   },
@@ -843,10 +847,6 @@
     {
      "name": "AP, via ABC News",
      "url": "https://abcnews.com/US/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280256"
-    },
-    {
-     "name": "The Nation Thailand",
-     "url": "https://www.nationthailand.com/news/world/40075282"
     }
    ],
    "sum_ar": "وقّع الرئيس ترامب القانون يوم الأربعاء، وهو يمنع استيراد السيارات الصينية وتصنيعها وبيعها في الولايات المتحدة لأسباب تتعلق بالأمن القومي.",
@@ -974,16 +974,16 @@
    "rank": 5,
    "title_en": "US stocks end 2026 with a fall but gain 6% over the year",
    "title_ar": "الأسهم الأمريكية تنهي 2026 بتراجع لكنها تكسب 6% خلال العام",
-   "sum_en": "The S&P 500 lost 0.9% on Thursday, its fourth fall in a row. Oil jumped 7.1% the same day on reports that Washington may strike Iran again.",
-   "sum_ar": "خسر مؤشر إس آند بي 500 نحو 0.9% يوم الخميس في رابع تراجع متتال. وقفز النفط 7.1% في اليوم نفسه وسط تقارير عن احتمال توجيه واشنطن ضربات جديدة لإيران.",
+   "sum_en": "The S&P 500 lost 0.9% on Thursday, its fourth fall in a row. Oil jumped 7% the same day on reports that Washington may strike Iran again.",
+   "sum_ar": "خسر مؤشر إس آند بي 500 نحو 0.9% يوم الخميس في رابع تراجع متتال. وقفز النفط 7% في اليوم نفسه وسط تقارير عن احتمال توجيه واشنطن ضربات جديدة لإيران.",
    "points_en": [
     "The S&P 500 finished at 7,265.61, the Dow at 49,520.78 and the Nasdaq at 24,493.17.",
-    "Brent oil settled at $90.33 a barrel, about 48% higher than a year earlier.",
+    "Brent oil was at $90.33 a barrel at the end of the day.",
     "US markets were closed on Friday for New Year."
    ],
    "points_ar": [
     "أغلق إس آند بي 500 عند 7265.61 نقطة، وداو جونز عند 49520.78، وناسداك عند 24493.17.",
-    "استقر خام برنت عند 90.33 دولار للبرميل، بارتفاع نحو 48% عن العام السابق.",
+    "بلغ خام برنت 90.33 دولار للبرميل في نهاية اليوم.",
     "أغلقت الأسواق الأمريكية يوم الجمعة بمناسبة رأس السنة."
    ],
    "sources": [
@@ -996,8 +996,8 @@
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
     },
     {
-     "name": "The Edge Consultancy",
-     "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     }
    ],
    "fig_en": "+6.1%",
@@ -1165,10 +1165,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
-    },
-    {
-     "name": "AFP, via Free Malaysia Today",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/hezbollah-supporters-block-beirut-roads-in-fresh-disarmament-protest"
     }
    ],
    "sum_ar": "أغلق محتجون طرقا في وسط بيروت يوم الخميس، بعد شهر من التحركات ضد خطط الحكومة لنزع سلاح الحزب.",
@@ -1229,10 +1225,6 @@
     {
      "name": "United Nations",
      "url": "https://press.un.org/en/2026/sc16549.doc.htm"
-    },
-    {
-     "name": "ANI",
-     "url": "https://www.aninews.in/news/world/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process-un-chief-calls-for-full-implementation-of-resolution-170120261231074646/"
     }
    ],
    "sum_ar": "انتهى تفويض اليونيفيل يوم الخميس، ومن المتوقع أن يستغرق انسحابها مدة تصل إلى عام.",
@@ -1259,10 +1251,6 @@
     {
      "name": "Reuters, via US News",
      "url": "https://www.usnews.com/news/world/articles/2026-12-31/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems"
-    },
-    {
-     "name": "ProtoThema",
-     "url": "https://en.protothema.gr/2026/12/31/ankara-continues-to-keep-s-400s-under-wraps-we-will-not-yet-announce-where-we-have-sent-them/"
     }
    ],
    "sum_ar": "تقول أنقرة إن منظومات إس-400 غادرت البلاد، وتريد العودة إلى مسار شراء مقاتلات إف-35.",
@@ -1270,36 +1258,6 @@
    "title_ar": "تركيا تطالب واشنطن برفع العقوبات بعد إخراج الصواريخ الروسية",
    "title_en": "Turkey asks US to lift sanctions after sending away Russian missiles",
    "id": "s400"
-  },
-  {
-   "cat": "world",
-   "date": "2026-12-31",
-   "points_ar": [
-    "استخدمت واشنطن صور مسيّرات لتبرير الضربة.",
-    "رفض الرئيس الكوبي هذه الرواية يوم الأربعاء.",
-    "يصف إخطار البيت الأبيض للكونغرس الضربات بأنها دقيقة."
-   ],
-   "points_en": [
-    "Washington used pictures of drones to justify the strike.",
-    "Cuba's president rejected that account on Wednesday.",
-    "The White House notice to Congress describes precision strikes."
-   ],
-   "rank": 11,
-   "sources": [
-    {
-     "name": "The Standard",
-     "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
-    },
-    {
-     "name": "WORLD Radio",
-     "url": "https://wng.org/podcasts/thursday-morning-news-december-31-2026-1798653993"
-    }
-   ],
-   "sum_ar": "يقول الرئيس دياز كانيل إن المسيّرات التي عرضتها واشنطن لم تهدد الولايات المتحدة قط. وأخطر ترامب الكونغرس رسميا بالضربات.",
-   "sum_en": "President Díaz-Canel says the drones shown by Washington never threatened the United States. Trump has formally told Congress about the strikes.",
-   "title_ar": "كوبا ترفض المبررات الأمريكية لضرب هافانا وترامب يخطر الكونغرس",
-   "title_en": "Cuba disputes US case for strike on Havana as Trump notifies Congress",
-   "id": "cuba"
   },
   {
    "cat": "life",
@@ -1330,66 +1288,6 @@
    "title_ar": "أوكلاند في نيوزيلندا تستقبل عام 2027 بالألعاب النارية",
    "title_en": "New Zealand's Auckland welcomes 2027 with fireworks",
    "id": "20261231-new-year-auckland"
-  },
-  {
-   "cap_ar": "مؤشر السوق العام، 31 ديسمبر",
-   "cap_en": "All-Share index, 31 December",
-   "cat": "gulf",
-   "date": "2026-12-31",
-   "fig_ar": "+0.20%",
-   "fig_en": "+0.20%",
-   "points_ar": [
-    "جرى تداول نحو 219 مليون سهم بقيمة تقارب 52.1 مليون دينار.",
-    "ارتفع مؤشر السوق الرئيسي 0.59%.",
-    "ارتفع مؤشر السوق الأول 0.12%."
-   ],
-   "points_en": [
-    "About 219 million shares changed hands, worth around KD 52.1 million.",
-    "The Main Market index rose 0.59%.",
-    "The Premier Market index rose 0.12%."
-   ],
-   "rank": 13,
-   "sources": [
-    {
-     "name": "Saudi Press Agency, via UrduPoint",
-     "url": "https://www.urdupoint.com/arabic/story/2323918.html"
-    },
-    {
-     "name": "Mubasher",
-     "url": "https://www.cairomubasher.com/294522"
-    }
-   ],
-   "sum_ar": "كسب مؤشر السوق العام 16.95 نقطة يوم الخميس ليغلق عند 8625.13 نقطة.",
-   "sum_en": "The All-Share index gained 16.95 points on Thursday to close at 8,625.13.",
-   "title_ar": "بورصة الكويت تختتم آخر جلسات 2026 على ارتفاع",
-   "title_en": "Boursa Kuwait ends its last session of 2026 higher",
-   "id": "20261231-boursa-kuwait"
-  },
-  {
-   "cat": "games",
-   "date": "2026-12-31",
-   "points_ar": [
-    "تضم القائمة House Flipper وNickelodeon All-Star Brawl 2.",
-    "تغادر ثلاث ألعاب من سلسلة Mana هي Legend وTrials وVisions.",
-    "تكتمل القائمة بلعبتي Brews & Bastards وArkheron."
-   ],
-   "points_en": [
-    "House Flipper and Nickelodeon All-Star Brawl 2 are on the list.",
-    "Three Mana role-playing games are leaving: Legend, Trials and Visions of Mana.",
-    "Brews & Bastards and Arkheron complete the eight."
-   ],
-   "rank": 14,
-   "sources": [
-    {
-     "name": "Game Rant",
-     "url": "https://gamerant.com/xbox-game-pass-losing-8-games-december-31/"
-    }
-   ],
-   "sum_ar": "يوافق 31 ديسمبر الموعد المحدد لخروج هذه الألعاب، في آخر تحديث لمكتبة الخدمة في 2026.",
-   "sum_en": "31 December is the scheduled last day for the titles, in the service's final catalogue change of 2026.",
-   "title_ar": "ثماني ألعاب تغادر خدمة إكس بوكس غيم باس بينها فاينل فانتسي",
-   "title_en": "Eight games due to leave Xbox Game Pass, including Final Fantasy",
-   "id": "20261231-game-pass"
   },
   {
    "cap_ar": "إصابة مؤكدة",
@@ -1551,10 +1449,6 @@
     {
      "name": "Times Kuwait",
      "url": "https://timeskuwait.com/kuwait-lifts-ebola-related-travel-restrictions-on-kenya/"
-    },
-    {
-     "name": "Mwakilishi",
-     "url": "https://mwakilishi.com/news/2026-12-30/kuwait-lifts-ebola-travel-restrictions-on-kenya"
     }
    ],
    "sum_ar": "يقول مسؤولون كينيون إن المسافرين يستطيعون السفر مباشرة إلى الكويت من جديد دون قضاء 21 يوما في بلد آخر أولا.",
@@ -1582,10 +1476,6 @@
    ],
    "rank": 7,
    "sources": [
-    {
-     "name": "3News",
-     "url": "https://3news.com/sports/football/premier-league-results-30-december-2026"
-    },
     {
      "name": "Sky Sports",
      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-30"
@@ -1893,10 +1783,6 @@
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-extends-tourist-visa-stay-to-90-days-eases-rules-for-gcc-residents-1.500796435"
-    },
-    {
-     "name": "Travel Daily News",
-     "url": "https://www.traveldailynews.com/destinations/saudi-tourist-visa-rules-90-days/"
     }
    ],
    "sum_ar": "أصبح بإمكان حاملي التأشيرة السياحية لدخول واحد البقاء ثلاثة أضعاف المدة السابقة، كما خُففت الشروط على المقيمين في دول الخليج.",
@@ -1914,12 +1800,12 @@
   },
   "items": [
    {
-    "chg": 7.1,
+    "chg": 7.0,
     "name_ar": "نفط برنت",
     "name_en": "Brent oil",
     "note_ar": "للبرميل، إغلاق 31 ديسمبر",
     "note_en": "per barrel, 31 Dec close",
-    "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
     "value": "$90.33"
    },
    {
