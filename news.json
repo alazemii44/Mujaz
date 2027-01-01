@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:16:37+03:00",
+ "at": "2027-01-01T19:49:19+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -58,6 +58,32 @@
     {
      "name": "Reuters via Yahoo",
      "url": "https://sg.news.yahoo.com/latest-news-bulletin-january-1st-110015913.html"
+    }
+   ]
+  },
+  {
+   "id": "20270101-tehran-regional-talks",
+   "cat": "region",
+   "date": "2027-01-01",
+   "rank": 2,
+   "title_en": "Iran says five regional foreign ministers will meet in Tehran on Sunday",
+   "title_ar": "إيران: وزراء خارجية خمس دول يجتمعون في طهران الأحد",
+   "sum_en": "Iran says the foreign ministers of Saudi Arabia, Qatar, Egypt, Turkey and Pakistan are due in Tehran on Sunday for talks on regional security. Separately, its naval forces say four oil tankers hit mines around the Strait of Hormuz.",
+   "sum_ar": "تقول إيران إن وزراء خارجية السعودية وقطر ومصر وتركيا وباكستان سيجتمعون في طهران يوم الأحد لبحث أمن المنطقة. ومن جهة أخرى، أعلنت قواتها البحرية أن أربع ناقلات نفط اصطدمت بألغام في محيط مضيق هرمز.",
+   "points_en": [
+    "Iran says the talks aim to continue efforts to strengthen regional security.",
+    "Iranian naval forces say three of the tankers were east of the strait and one was north of Oman's Ghanam Island.",
+    "The Al Jazeera report attributes the tanker account to Iran's naval forces and cites no independent confirmation."
+   ],
+   "points_ar": [
+    "تقول إيران إن المحادثات تهدف إلى مواصلة الجهود لتعزيز أمن المنطقة.",
+    "بحسب القوات البحرية الإيرانية، كانت ثلاث ناقلات شرق المضيق وواحدة شمال جزيرة الغنم العُمانية.",
+    "ينسب تقرير الجزيرة رواية الناقلات إلى القوات البحرية الإيرانية، ولا يورد تأكيدًا مستقلًا لها."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
     }
    ]
   },
@@ -642,6 +668,36 @@
    "id": "20261231-riyadh-missile"
   },
   {
+   "id": "20270101-us-canada-car-tariffs",
+   "cat": "business",
+   "date": "2026-12-31",
+   "rank": 3,
+   "title_en": "US raises tariffs on Canadian cars to 35%",
+   "title_ar": "الولايات المتحدة ترفع الرسوم على السيارات الكندية إلى 35%",
+   "sum_en": "The United States has announced that import duties on Canadian vehicles and car parts will rise from 25% to 35%. Canadian Prime Minister Mark Carney called the move entirely unjustified.",
+   "sum_ar": "أعلنت الولايات المتحدة رفع الرسوم الجمركية على السيارات الكندية وقطع غيارها من 25% إلى 35%. ووصف رئيس الوزراء الكندي مارك كارني القرار بأنه غير مبرر على الإطلاق.",
+   "points_en": [
+    "The increase takes effect within a week of its publication in the US Federal Register.",
+    "The White House says vehicles that qualify under the North American trade deal will pay only on the value of their non-US parts.",
+    "Carney says Canada is reviewing the tariffs and is ready to respond if they are applied."
+   ],
+   "points_ar": [
+    "يسري القرار خلال أسبوع من نشره في السجل الفيدرالي الأمريكي.",
+    "يقول البيت الأبيض إن السيارات المستوفية لشروط اتفاق التجارة في أمريكا الشمالية ستدفع الرسوم على قيمة الأجزاء غير الأمريكية فقط.",
+    "يقول كارني إن كندا تدرس الرسوم وإنها مستعدة للرد إذا طُبقت."
+   ],
+   "fig_en": "35%",
+   "fig_ar": "35%",
+   "cap_en": "new US tariff on Canadian cars, up from 25%",
+   "cap_ar": "الرسوم الأمريكية الجديدة على السيارات الكندية بعد أن كانت 25%",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+    }
+   ]
+  },
+  {
    "cap_ar": "خام برنت صباح الخميس",
    "cap_en": "Brent crude, Thursday morning",
    "cat": "business",
@@ -1120,6 +1176,36 @@
    "title_ar": "أنصار حزب الله يغلقون طرقا قرب مصرف لبنان المركزي",
    "title_en": "Hezbollah supporters block roads near Lebanon's central bank",
    "id": "20261231-beirut-protest"
+  },
+  {
+   "id": "20261231-starcloud-space-data-centres",
+   "cat": "tech",
+   "date": "2026-12-31",
+   "rank": 8,
+   "title_en": "US approves Starcloud plan for up to 88,000 data centre satellites",
+   "title_ar": "واشنطن توافق على خطة «ستاركلاود» لمراكز بيانات في الفضاء",
+   "sum_en": "The US communications regulator has approved a plan by the start-up Starcloud to place up to 88,000 satellites in low Earth orbit to work as data centres. The company expects to begin launching them in 2028.",
+   "sum_ar": "وافقت هيئة الاتصالات الفيدرالية الأمريكية على خطة شركة «ستاركلاود» الناشئة لنشر ما يصل إلى 88 ألف قمر صناعي في مدار أرضي منخفض لتعمل مراكزَ بيانات. ويُتوقع أن يبدأ نشرها في عام 2028.",
+   "points_en": [
+    "Starcloud, which is backed by Nvidia, says space data centres can help meet the electricity needs of artificial intelligence.",
+    "The American Astronomical Society warned that each satellite would last about five years, so some 17,600 would need replacing every year.",
+    "Scientists are also concerned about metal particles released when old satellites burn up in the atmosphere."
+   ],
+   "points_ar": [
+    "تقول «ستاركلاود»، المدعومة من «إنفيديا»، إن مراكز البيانات الفضائية تساعد في تلبية حاجة الذكاء الاصطناعي إلى الكهرباء.",
+    "نبهت الجمعية الفلكية الأمريكية إلى أن عمر القمر الواحد نحو خمس سنوات، ما يعني استبدال نحو 17,600 قمر كل عام.",
+    "يبدي علماء قلقهم أيضًا من جسيمات معدنية تنطلق عند احتراق الأقمار القديمة في الغلاف الجوي."
+   ],
+   "fig_en": "88,000",
+   "fig_ar": "88 ألفًا",
+   "cap_en": "maximum number of satellites approved",
+   "cap_ar": "الحد الأقصى لعدد الأقمار الموافق عليها",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+    }
+   ]
   },
   {
    "cap_ar": "في جنوب لبنان",
