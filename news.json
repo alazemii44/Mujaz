@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T00:13:27+03:00",
+ "at": "2027-01-01T04:13:29+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -24,6 +24,84 @@
     {
      "name": "Times Kuwait",
      "url": "https://timeskuwait.com/kuwait-shifts-final-travel-cancellation-requests-to-online-system-from-january-1/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-king-faisal-road",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 3,
+   "title_en": "Kuwait closes part of King Faisal Road towards the airport until Monday",
+   "title_ar": "إغلاق جزء من طريق الملك فيصل باتجاه المطار حتى فجر الاثنين",
+   "sum_en": "The Ministry of Public Works and the General Traffic Department have fully closed the airport-bound side between the Fifth and Sixth Ring Roads for maintenance. People driving to the airport should allow extra time.",
+   "sum_ar": "أغلقت وزارة الأشغال العامة والإدارة العامة للمرور الاتجاه المؤدي إلى المطار بالكامل بين الدائريين الخامس والسادس لأعمال الصيانة. ويُستحسن أن يخصص المتجهون إلى المطار وقتًا إضافيًا.",
+   "points_en": [
+    "The closure, opposite Khaitan, runs from Friday 1 January until dawn on Monday 4 January.",
+    "Traffic from Kuwait City is diverted to the Fifth Ring Road towards Jahra and Salmiya.",
+    "The Yarmouk and Khaitan exits, the Khaitan Club Street junction and the Abu Dhabi Street entrance and exit are also closed."
+   ],
+   "points_ar": [
+    "يمتد الإغلاق، في الجزء المقابل لخيطان، من الجمعة 1 يناير حتى فجر الاثنين 4 يناير.",
+    "تُحوَّل حركة السير القادمة من مدينة الكويت إلى الدائري الخامس باتجاه الجهراء والسالمية.",
+    "يشمل الإغلاق مخرجي اليرموك وخيطان، وإشارة شارع نادي خيطان، ومدخل شارع أبوظبي ومخرجه."
+   ],
+   "sources": [
+    {
+     "name": "Al-Rai",
+     "url": "https://www.alraimedia.com/article/10887659/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%83%D9%84%D9%8A-%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%8A%D8%B5%D9%84-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D8%AD%D8%AA%D9%89-%D9%81%D8%AC%D8%B1%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-university-aptitude-tests",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 4,
+   "title_en": "Kuwait University opens aptitude test registration on 10 January",
+   "title_ar": "جامعة الكويت تفتح التسجيل لاختبارات القدرات في 10 يناير",
+   "sum_en": "Grade 12 students and secondary school graduates can register online for the second-chance academic aptitude tests. The tests are on 6 February, 20 March and 3 April.",
+   "sum_ar": "يمكن لطلبة الصف الثاني عشر وخريجي الثانوية العامة التسجيل إلكترونيًا في الفرصة الثانية لاختبارات القدرات الأكاديمية، التي تُعقد في 6 فبراير و20 مارس و3 أبريل.",
+   "points_en": [
+    "Kuwaitis registering for the first time start on 10 January at 10 am; those who registered before start on 11 January at 9 am.",
+    "Registration for non-Kuwaiti students opens on 17 January at 9 am.",
+    "Each test costs 10 dinars, non-refundable. Registration closes at 1 pm on 27 January, 10 March and 24 March for the three dates in turn."
+   ],
+   "points_ar": [
+    "يبدأ تسجيل الكويتيين للمرة الأولى في 10 يناير الساعة 10 صباحًا، ومن سبق لهم التسجيل في 11 يناير الساعة 9 صباحًا.",
+    "يُفتح التسجيل للطلبة غير الكويتيين في 17 يناير الساعة 9 صباحًا.",
+    "رسوم كل اختبار 10 دنانير غير مستردة، ويُغلق التسجيل الساعة 1 ظهرًا في 27 يناير و10 مارس و24 مارس للمواعيد الثلاثة على التوالي."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391602/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-kabd-campaign",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 7,
+   "title_en": "Kuwait inspection campaign in Kabd records 86 labour violations",
+   "title_ar": "حملة تفتيش في كبد بالكويت تسجل 86 مخالفة عمالية",
+   "sum_en": "The Ministry of Interior says a joint campaign in Kabd and separate police work in Hawally led to 39 arrests in total. Most were over residency and labour rules.",
+   "sum_ar": "قالت وزارة الداخلية إن حملة مشتركة في كبد وعملًا أمنيًا منفصلًا في حولي أسفرا عن ضبط 39 شخصًا، معظمهم بسبب مخالفات الإقامة والعمل.",
+   "points_en": [
+    "Of those held, 31 were Article 20 residency holders accused of breaking labour law.",
+    "Six others were held over absconding reports or expired residency, and two in drug cases in Hawally.",
+    "The manpower authority, the agriculture and fisheries authority and the fire force took part in Kabd."
+   ],
+   "points_ar": [
+    "من بين المضبوطين 31 من حملة إقامة المادة 20 للاشتباه في مخالفتهم قانون العمل.",
+    "ضُبط ستة آخرون بسبب بلاغات تغيب أو انتهاء الإقامة، واثنان في قضايا مخدرات في حولي.",
+    "شاركت في حملة كبد هيئة القوى العاملة وهيئة الزراعة والثروة السمكية وقوة الإطفاء العام."
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/security-operations-in-kabd-and-hawally-result-in-125-enforcement-actions-drugs-and-intoxicants-seized/"
     }
    ]
   },
