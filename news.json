@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:53:18+03:00",
+ "at": "2027-01-01T20:18:08+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -650,6 +650,32 @@
    "cap_ar": "قذيفة ألعاب نارية",
    "photo": "A Symphony of Lights",
    "added": "2027-01-01T19:16:04+03:00"
+  },
+  {
+   "id": "20270101-kuwait-abu-al-hasaniya-cleanup",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "rank": 8,
+   "title_en": "Kuwait divers clear about two tons of waste from Abu Al-Hasaniya beach",
+   "title_ar": "غواصون كويتيون يزيلون نحو طنين من المخلفات من ساحل أبو الحصانية",
+   "sum_en": "The volunteer Kuwait Diving Team says it removed plastic and other marine waste from the coast, working with the Environment Police over several days.",
+   "sum_ar": "أعلن فريق الغوص الكويتي التطوعي إزالة مخلفات بلاستيكية وبحرية متنوعة من الساحل، في حملة استمرت عدة أيام بالتعاون مع شرطة البيئة.",
+   "points_en": [
+    "Team head Walid Al-Fadel gave the details to the state news agency KUNA.",
+    "The stretch of coast is about one kilometre long.",
+    "It lies in Mubarak Al-Kabeer Governorate, between Al-Masilah and Al-Fintas."
+   ],
+   "points_ar": [
+    "أدلى رئيس الفريق وليد الفاضل بالتفاصيل لوكالة الأنباء الكويتية (كونا).",
+    "يبلغ طول الساحل نحو كيلومتر واحد.",
+    "يقع الساحل في محافظة مبارك الكبير بين المسيلة والفنطاس."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://alanba.com.kw/1391610"
+    }
+   ]
   },
   {
    "cat": "region",
