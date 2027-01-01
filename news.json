@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T12:19:02+03:00",
+ "at": "2027-01-01T14:19:00+03:00",
  "stories": [
   {
    "id": "20270101-kuwait-final-cancellation-online",
@@ -154,6 +154,36 @@
     {
      "name": "Kuwait Times",
      "url": "https://kuwaittimes.com/article/56527/kuwait/new-years-day-rather-cold-with-winds-up-to-45-kmh/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-kuwait-oil-price",
+   "cat": "business",
+   "date": "2027-01-01",
+   "rank": 5,
+   "title_en": "Kuwait oil price rises to $72.66 a barrel",
+   "title_ar": "ارتفاع سعر برميل النفط الكويتي إلى 72.66 دولارًا",
+   "sum_en": "Kuwaiti crude gained $1.45 in Thursday's trading, according to the price announced by Kuwait Petroleum Corporation on Friday.",
+   "sum_ar": "زاد سعر النفط الكويتي 1.45 دولار في تداولات الخميس، وفق السعر الذي أعلنته مؤسسة البترول الكويتية يوم الجمعة.",
+   "points_en": [
+    "The barrel stood at $71.21 a day earlier.",
+    "The price had dropped by $3.27 in the previous session.",
+    "Brent crude futures also rose, reaching $90.33 a barrel, KUNA reported."
+   ],
+   "points_ar": [
+    "كان سعر البرميل 71.21 دولارًا في اليوم السابق.",
+    "كان السعر قد تراجع 3.27 دولار في الجلسة التي سبقتها.",
+    "ارتفعت أيضًا العقود الآجلة لخام برنت إلى 90.33 دولارًا للبرميل، بحسب وكالة كونا."
+   ],
+   "fig_en": "$72.66",
+   "fig_ar": "72.66 دولارًا",
+   "cap_en": "Kuwaiti crude, per barrel",
+   "cap_ar": "سعر برميل النفط الكويتي",
+   "sources": [
+    {
+     "name": "Al-Rai, citing KUNA",
+     "url": "https://www.alraimedia.com/article/10887675/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D8%B3%D8%B9%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-7266-%D8%AF%D9%88%D9%84%D8%A7%D8%B1"
     }
    ]
   },
