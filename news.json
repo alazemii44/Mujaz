@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T20:18:08+03:00",
+ "at": "2027-01-01T20:18:44+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -398,7 +398,7 @@
      "url": "https://kuwaittimes.com/article/56527/kuwait/new-years-day-rather-cold-with-winds-up-to-45-kmh/"
     }
    ],
-   "photo": "Failaka Island",
+   "photo": "Rain",
    "added": "2027-01-01T08:13:12+03:00"
   },
   {
@@ -675,7 +675,9 @@
      "name": "Al-Anba",
      "url": "https://alanba.com.kw/1391610"
     }
-   ]
+   ],
+   "photo": "Failaka Island",
+   "added": "2027-01-01T20:18:08+03:00"
   },
   {
    "cat": "region",
