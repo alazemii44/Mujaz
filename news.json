@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T12:13:24+03:00",
+ "at": "2027-01-02T14:13:25+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
@@ -124,6 +124,39 @@
    ],
    "photo": "Flight information display system",
    "added": "2027-01-02T10:14:14+03:00"
+  },
+  {
+   "id": "20270102-kuwait-university-exams-postponed",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "12:51",
+   "rank": 3,
+   "title_en": "Kuwait universities and PAAET postpone exams until further notice",
+   "title_ar": "جامعات الكويت و«التطبيقي» تؤجل الاختبارات حتى إشعار آخر",
+   "sum_en": "Kuwait University, Abdullah Al-Salem University and the applied education authority (PAAET) have put off exams because of the current situation. They say the aim is to keep students and staff safe.",
+   "sum_ar": "أجّلت جامعة الكويت وجامعة عبدالله السالم والهيئة العامة للتعليم التطبيقي والتدريب اختباراتها بسبب الظروف الراهنة، حرصاً على سلامة الطلبة والعاملين.",
+   "points_en": [
+    "Both universities have postponed all remaining final exams; at Kuwait University this includes Saturday's.",
+    "PAAET has postponed all second-round exams for students of its training institutes.",
+    "PAAET will announce new dates through its official channels and Microsoft Teams."
+   ],
+   "points_ar": [
+    "أجّلت الجامعتان جميع الاختبارات النهائية المتبقية، ويشمل ذلك اختبارات يوم السبت في جامعة الكويت.",
+    "أجّلت «التطبيقي» جميع اختبارات الدور الثاني لطلبة المعاهد.",
+    "ستعلن «التطبيقي» المواعيد الجديدة عبر قنواتها الرسمية وبرنامج «مايكروسوفت تيمز»."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56553/kuwait/kuwait-universitys-saturday-exams-included-new-dates-to-be-announced-officially/"
+    },
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391763"
+    }
+   ],
+   "photo": "Lecture hall",
+   "added": "2027-01-02T14:13:25+03:00"
   },
   {
    "id": "20270101-ukraine-truce-violations",
