@@ -1,27 +1,31 @@
 {
- "at": "2027-01-02T06:14:34+03:00",
+ "at": "2027-01-02T10:14:14+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
    "cat": "gulf",
    "date": "2027-01-02",
-   "time": "04:34",
+   "time": "06:16",
    "rank": 1,
-   "title_en": "Kuwait air defences respond to missile attacks, army says",
-   "title_ar": "الجيش الكويتي: الدفاعات الجوية تتصدى لهجمات صاروخية",
-   "sum_en": "The General Staff of the Kuwait Army said early on Saturday that air defences were responding to hostile missile attacks, which it blamed on Iran. It asked everyone to follow official safety instructions.",
-   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي فجر السبت أن الدفاعات الجوية تتعامل مع هجمات صاروخية معادية نسبتها إلى إيران، ودعت الجميع إلى اتباع تعليمات السلامة الرسمية.",
+   "title_en": "Kuwait air defences still responding to missile attacks, army says",
+   "title_ar": "الجيش الكويتي: الدفاعات الجوية تواصل التصدي لهجمات صاروخية",
+   "sum_en": "In an update at about 6:05 am on Saturday, the General Staff of the Kuwait Army said air defences were responding to hostile missile attacks, which it blamed on Iran. The public is urged to follow official safety instructions.",
+   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي، في تحديث نحو الساعة 6:05 من صباح السبت، أن الدفاعات الجوية تتصدى لهجمات صاروخية معادية نسبتها إلى إيران. ودُعي الجمهور إلى الالتزام بتعليمات السلامة الرسمية.",
    "points_en": [
     "The army said any explosions heard come from air defence systems intercepting the attacks.",
-    "Warning sirens sounded across the country, according to the state news agency KUNA.",
-    "The first reports did not mention damage or injuries, or say how many missiles were fired."
+    "Warning sirens sounded across the country earlier, according to the state news agency KUNA.",
+    "The reports did not mention damage or injuries, or say how many missiles were fired."
    ],
    "points_ar": [
     "قال الجيش إن أي أصوات انفجارات تُسمع ناتجة عن اعتراض منظومات الدفاع الجوي للهجمات.",
-    "دوّت صفارات الإنذار في أنحاء البلاد، بحسب وكالة الأنباء الكويتية (كونا).",
-    "لم تتطرق التقارير الأولى إلى أضرار أو إصابات، ولم تذكر عدد الصواريخ."
+    "دوّت صفارات الإنذار في أنحاء البلاد في وقت سابق، بحسب وكالة الأنباء الكويتية (كونا).",
+    "لم تتطرق التقارير إلى أضرار أو إصابات، ولم تذكر عدد الصواريخ."
    ],
    "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/kuwaits-air-defences-continue-to-intercept-hostile-missile-attacks/"
+    },
     {
      "name": "Kuwait Times",
      "url": "https://kuwaittimes.com/article/56538/kuwait/kuwait-air-defenses-intercept-hostile-missile-attacks/"
@@ -33,6 +37,64 @@
    ],
    "photo": "Kuwait Towers",
    "added": "2027-01-02T06:14:34+03:00"
+  },
+  {
+   "id": "20270102-kuwait-condemns-iran-attack",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "08:08",
+   "rank": 2,
+   "title_en": "Kuwait condemns Iranian attack and says it may respond in self-defence",
+   "title_ar": "الكويت تدين الهجوم الإيراني وتؤكد حقها في الدفاع عن النفس",
+   "sum_en": "Kuwait's Foreign Ministry condemned what it called renewed Iranian aggression against the country at dawn on Saturday. It demanded an immediate halt and called for a return to diplomacy.",
+   "sum_ar": "أدانت وزارة الخارجية الكويتية ما وصفته بتجدد العدوان الإيراني على البلاد فجر السبت، وطالبت بوقفه فورًا، ودعت إلى العودة إلى المسار الدبلوماسي.",
+   "points_en": [
+    "The ministry called the attack a violation of Kuwait's sovereignty and a breach of international law and the UN Charter.",
+    "It said Kuwait keeps its full right to protect its territory and vital facilities, citing Article 51 of the UN Charter on self-defence.",
+    "It also called for conditions that would allow friendly countries to resume mediation."
+   ],
+   "points_ar": [
+    "وصفت الوزارة الهجوم بأنه انتهاك لسيادة الكويت وخرق للقانون الدولي وميثاق الأمم المتحدة.",
+    "أكدت احتفاظ الكويت بحقها الكامل في حماية أراضيها ومنشآتها الحيوية، مستندة إلى المادة 51 من الميثاق بشأن الدفاع عن النفس.",
+    "دعت أيضًا إلى تهيئة الظروف لاستئناف الدول الصديقة جهود الوساطة."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56545/kuwait/kuwait-condemns-renewed-iranian-attack-reserves-right-to-respond/"
+    }
+   ],
+   "photo": "Liberation Tower (Kuwait)",
+   "added": "2027-01-02T10:14:14+03:00"
+  },
+  {
+   "id": "20270102-kuwait-jazeera-airways-delays",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "05:09",
+   "rank": 3,
+   "title_en": "Kuwait's Jazeera Airways warns of flight delays and cancellations",
+   "title_ar": "طيران الجزيرة الكويتية تحذر من تأخير رحلات وإلغائها",
+   "sum_en": "Jazeera Airways said on Saturday that flights across its network may be delayed, cancelled or rescheduled because of regional developments and airspace closures. Passengers should check their flight status before going to the airport.",
+   "sum_ar": "أعلنت شركة طيران الجزيرة السبت أن رحلاتها قد تتأخر أو تُلغى أو تتغير مواعيدها بسبب التطورات الإقليمية وإغلاق مجالات جوية. ودعت المسافرين إلى التأكد من حالة الرحلة قبل التوجه إلى المطار.",
+   "points_en": [
+    "Passengers can call 177 inside Kuwait or +965 22054944 from abroad.",
+    "The airline asks customers to follow its official announcements and check their booking notifications.",
+    "The report did not list specific cancelled flights or say which airspaces were closed."
+   ],
+   "points_ar": [
+    "يمكن للمسافرين الاتصال بالرقم 177 داخل الكويت، أو ‎+965 22054944 من الخارج.",
+    "تطلب الشركة من العملاء متابعة إعلاناتها الرسمية وإشعارات الحجز.",
+    "لم يحدد الخبر رحلات ملغاة بعينها، ولم يذكر المجالات الجوية المغلقة."
+   ],
+   "sources": [
+    {
+     "name": "Times Kuwait",
+     "url": "https://timeskuwait.com/jazeera-airways-warns-of-flight-delays-and-cancellations-amid-regional-airspace-closures/"
+    }
+   ],
+   "photo": "Flight information display system",
+   "added": "2027-01-02T10:14:14+03:00"
   },
   {
    "id": "20270101-ukraine-truce-violations",
