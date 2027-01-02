@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T16:18:34+03:00",
+ "at": "2027-01-02T16:56:50+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
@@ -979,6 +979,38 @@
    ],
    "photo": "Failaka Island",
    "added": "2027-01-01T20:18:08+03:00"
+  },
+  {
+   "id": "20270101-leeds-everton",
+   "cat": "sport",
+   "date": "2027-01-01",
+   "rank": 12,
+   "title_en": "Leeds beat Everton 3-1 in England's Premier League",
+   "title_ar": "ليدز يفوز على إيفرتون 3-1 في الدوري الإنجليزي الممتاز",
+   "sum_en": "Leeds United beat Everton 3-1 at home on New Year's Day in the English Premier League.",
+   "sum_ar": "فاز ليدز يونايتد على ضيفه إيفرتون 3-1 في الدوري الإنجليزي الممتاز لكرة القدم في أول أيام العام الجديد.",
+   "points_en": [
+    "The match finished Leeds United 3, Everton 1.",
+    "It was played on Friday, 1 January 2027.",
+    "Saturday's fixtures included Arsenal against Ipswich Town and Liverpool against Coventry City."
+   ],
+   "points_ar": [
+    "انتهت المباراة بثلاثة أهداف لليدز يونايتد مقابل هدف لإيفرتون.",
+    "أقيمت المباراة يوم الجمعة 1 يناير 2027.",
+    "شمل جدول مباريات السبت لقاء أرسنال مع إيبسويتش تاون وليفربول مع كوفنتري سيتي."
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879182"
+    }
+   ],
+   "photo": "Elland Road",
+   "added": "2027-01-02T16:56:50+03:00"
   },
   {
    "cat": "gulf",
