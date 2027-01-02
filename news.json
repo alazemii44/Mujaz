@@ -1,24 +1,24 @@
 {
- "at": "2027-01-02T10:14:14+03:00",
+ "at": "2027-01-02T12:13:24+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
    "cat": "gulf",
    "date": "2027-01-02",
-   "time": "06:16",
+   "time": "10:54",
    "rank": 1,
-   "title_en": "Kuwait air defences still responding to missile attacks, army says",
-   "title_ar": "الجيش الكويتي: الدفاعات الجوية تواصل التصدي لهجمات صاروخية",
-   "sum_en": "In an update at about 6:05 am on Saturday, the General Staff of the Kuwait Army said air defences were responding to hostile missile attacks, which it blamed on Iran. The public is urged to follow official safety instructions.",
-   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي، في تحديث نحو الساعة 6:05 من صباح السبت، أن الدفاعات الجوية تتصدى لهجمات صاروخية معادية نسبتها إلى إيران. ودُعي الجمهور إلى الالتزام بتعليمات السلامة الرسمية.",
+   "title_en": "Kuwait air defences respond to new missile attacks, army says",
+   "title_ar": "الجيش الكويتي: الدفاعات الجوية تتصدى لهجمات صاروخية جديدة",
+   "sum_en": "In a statement published at 10:54 am on Saturday, the General Staff of the Kuwait Army said air defences were responding to hostile missile attacks, which it blamed on Iran. It issued similar statements earlier in the morning.",
+   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي، في بيان نُشر الساعة 10:54 من صباح السبت، أن الدفاعات الجوية تتصدى لهجمات صاروخية معادية نسبتها إلى إيران. وكانت قد أصدرت بيانات مماثلة في وقت سابق من الصباح.",
    "points_en": [
     "The army said any explosions heard come from air defence systems intercepting the attacks.",
-    "Warning sirens sounded across the country earlier, according to the state news agency KUNA.",
+    "The public is asked to follow the safety instructions issued by the authorities.",
     "The reports did not mention damage or injuries, or say how many missiles were fired."
    ],
    "points_ar": [
     "قال الجيش إن أي أصوات انفجارات تُسمع ناتجة عن اعتراض منظومات الدفاع الجوي للهجمات.",
-    "دوّت صفارات الإنذار في أنحاء البلاد في وقت سابق، بحسب وكالة الأنباء الكويتية (كونا).",
+    "دُعي الجمهور إلى الالتزام بتعليمات السلامة الصادرة عن الجهات المختصة.",
     "لم تتطرق التقارير إلى أضرار أو إصابات، ولم تذكر عدد الصواريخ."
    ],
    "sources": [
@@ -32,7 +32,7 @@
     },
     {
      "name": "Al-Rai",
-     "url": "https://www.alraimedia.com/article/10887703/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D9%89-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A2%D8%AB%D9%85"
+     "url": "https://www.alraimedia.com/article/10887719/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D9%89-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9"
     }
    ],
    "photo": "Kuwait Towers",
@@ -66,6 +66,35 @@
    ],
    "photo": "Liberation Tower (Kuwait)",
    "added": "2027-01-02T10:14:14+03:00"
+  },
+  {
+   "id": "20270102-kuwait-airport-flight-measures",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "11:44",
+   "rank": 2,
+   "title_en": "Kuwait cancels, diverts and delays some flights over security situation",
+   "title_ar": "الكويت تلغي بعض الرحلات الجوية وتحوّل أخرى بسبب الوضع الأمني",
+   "sum_en": "Kuwait's civil aviation authority said on Saturday that some flights to and from Kuwait International Airport are being cancelled, diverted or delayed as a precaution. Passengers should not go to the airport before confirming their flight with the airline.",
+   "sum_ar": "أعلنت الهيئة العامة للطيران المدني السبت إلغاء بعض الرحلات من مطار الكويت الدولي وإليه، وتحويل بعضها وتأخير أخرى، في إجراء احترازي. ودعت المسافرين إلى عدم التوجه إلى المطار قبل تأكيد الرحلة مع شركة الطيران.",
+   "points_en": [
+    "The authority linked the measures to the regional security situation and to what it called Iranian aggression against Kuwait.",
+    "Passengers should contact their airline directly to check their booking and departure time.",
+    "The statement, given to the state news agency KUNA, did not list the flights affected."
+   ],
+   "points_ar": [
+    "ربطت الهيئة هذه الإجراءات بالوضع الأمني في المنطقة وبما وصفته بالعدوان الإيراني على الكويت.",
+    "على المسافرين التواصل مباشرة مع شركات الطيران للتأكد من الحجز وموعد المغادرة.",
+    "لم يحدد البيان، الذي أدلت به الهيئة لوكالة الأنباء الكويتية (كونا)، الرحلات المتأثرة."
+   ],
+   "sources": [
+    {
+     "name": "Al-Rai",
+     "url": "https://www.alraimedia.com/article/10887721/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D8%AE%D8%B1%D9%89-%D9%88%D8%AA%D8%A3%D8%AE%D9%8A%D8%B1-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D8%AC%D8%AF%D9%88%D9%84%D8%A9"
+    }
+   ],
+   "photo": "Kuwait International Airport",
+   "added": "2027-01-02T12:13:24+03:00"
   },
   {
    "id": "20270102-kuwait-jazeera-airways-delays",
