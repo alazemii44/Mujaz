@@ -1,6 +1,39 @@
 {
- "at": "2027-01-02T04:13:58+03:00",
+ "at": "2027-01-02T06:14:34+03:00",
  "stories": [
+  {
+   "id": "20270102-kuwait-missile-attacks",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "04:34",
+   "rank": 1,
+   "title_en": "Kuwait air defences respond to missile attacks, army says",
+   "title_ar": "الجيش الكويتي: الدفاعات الجوية تتصدى لهجمات صاروخية",
+   "sum_en": "The General Staff of the Kuwait Army said early on Saturday that air defences were responding to hostile missile attacks, which it blamed on Iran. It asked everyone to follow official safety instructions.",
+   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي فجر السبت أن الدفاعات الجوية تتعامل مع هجمات صاروخية معادية نسبتها إلى إيران، ودعت الجميع إلى اتباع تعليمات السلامة الرسمية.",
+   "points_en": [
+    "The army said any explosions heard come from air defence systems intercepting the attacks.",
+    "Warning sirens sounded across the country, according to the state news agency KUNA.",
+    "The first reports did not mention damage or injuries, or say how many missiles were fired."
+   ],
+   "points_ar": [
+    "قال الجيش إن أي أصوات انفجارات تُسمع ناتجة عن اعتراض منظومات الدفاع الجوي للهجمات.",
+    "دوّت صفارات الإنذار في أنحاء البلاد، بحسب وكالة الأنباء الكويتية (كونا).",
+    "لم تتطرق التقارير الأولى إلى أضرار أو إصابات، ولم تذكر عدد الصواريخ."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56538/kuwait/kuwait-air-defenses-intercept-hostile-missile-attacks/"
+    },
+    {
+     "name": "Al-Rai",
+     "url": "https://www.alraimedia.com/article/10887703/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D9%89-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A2%D8%AB%D9%85"
+    }
+   ],
+   "photo": "Kuwait Towers",
+   "added": "2027-01-02T06:14:34+03:00"
+  },
   {
    "id": "20270101-ukraine-truce-violations",
    "cat": "world",
