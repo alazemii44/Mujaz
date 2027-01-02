@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T22:51:55+03:00",
+ "at": "2027-01-02T04:13:58+03:00",
  "stories": [
   {
    "id": "20270101-ukraine-truce-violations",
@@ -405,6 +405,39 @@
    ],
    "photo": "Tobacco smoking",
    "added": "2027-01-01T19:16:04+03:00"
+  },
+  {
+   "id": "20270101-kuwait-pedestrian-crossing-fines",
+   "cat": "gulf",
+   "date": "2027-01-01",
+   "time": "00:18",
+   "rank": 4,
+   "title_en": "Kuwait patrols step up fines for crossing roads outside marked areas",
+   "title_ar": "الكويت تشدد مخالفة عابري الطرق من غير الأماكن المخصصة",
+   "sum_en": "Patrols and traffic police in Kuwait have been told to step up enforcement against people who cross roads outside designated areas, Arab Times reports, citing an unnamed source. The fine is KD 20.",
+   "sum_ar": "تلقت الدوريات وشرطة المرور في الكويت توجيهات بتشديد الرقابة على من يعبرون الطرق من غير الأماكن المخصصة، وفق ما نقلته صحيفة عرب تايمز عن مصدر لم تسمّه. وتبلغ الغرامة 20 ديناراً.",
+   "points_en": [
+    "If a case goes to court, the penalty is KD 45 to KD 75, the source says.",
+    "Pedestrians do not need a driving licence to be cited, because the violation is recorded under their civil ID number.",
+    "The source also warned against misusing parking spaces for people with disabilities, where the settlement fee is KD 150."
+   ],
+   "points_ar": [
+    "إذا أحيلت المخالفة إلى المحكمة، تتراوح الغرامة بين 45 و75 ديناراً بحسب المصدر.",
+    "لا يشترط أن يحمل المشاة رخصة قيادة لتحرير المخالفة، إذ تُسجَّل على الرقم المدني.",
+    "حذّر المصدر أيضاً من استغلال مواقف ذوي الإعاقة، ويبلغ مبلغ الصلح في مخالفتها 150 ديناراً."
+   ],
+   "fig_en": "KD 20",
+   "fig_ar": "20 ديناراً",
+   "cap_en": "fine for crossing outside designated areas",
+   "cap_ar": "غرامة العبور من غير الأماكن المخصصة",
+   "sources": [
+    {
+     "name": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/police-step-up-crackdown-on-reckless-pedestrians/"
+    }
+   ],
+   "photo": "Road traffic control",
+   "added": "2027-01-02T04:13:58+03:00"
   },
   {
    "id": "20270101-kuwait-foreign-ministry-turkey-syria",
