@@ -1,38 +1,30 @@
 {
- "at": "2027-01-02T14:13:25+03:00",
+ "at": "2027-01-02T16:18:34+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
    "cat": "gulf",
    "date": "2027-01-02",
-   "time": "10:54",
+   "time": "15:28",
    "rank": 1,
-   "title_en": "Kuwait air defences respond to new missile attacks, army says",
-   "title_ar": "الجيش الكويتي: الدفاعات الجوية تتصدى لهجمات صاروخية جديدة",
-   "sum_en": "In a statement published at 10:54 am on Saturday, the General Staff of the Kuwait Army said air defences were responding to hostile missile attacks, which it blamed on Iran. It issued similar statements earlier in the morning.",
-   "sum_ar": "أعلنت رئاسة الأركان العامة للجيش الكويتي، في بيان نُشر الساعة 10:54 من صباح السبت، أن الدفاعات الجوية تتصدى لهجمات صاروخية معادية نسبتها إلى إيران. وكانت قد أصدرت بيانات مماثلة في وقت سابق من الصباح.",
+   "title_en": "Kuwait says three people killed by shrapnel in Iranian missile and drone attack",
+   "title_ar": "الكويت: مقتل ثلاثة أشخاص بشظايا في هجوم إيراني بالصواريخ والمسيّرات",
+   "sum_en": "Kuwait's Ministry of Defence said three Egyptian nationals were killed by falling shrapnel and three other people were injured on Saturday. It said the armed forces had been intercepting Iranian ballistic missiles and drones since dawn.",
+   "sum_ar": "أعلنت وزارة الدفاع الكويتية مقتل ثلاثة مصريين جراء سقوط شظايا وإصابة ثلاثة أشخاص آخرين يوم السبت. وقالت إن القوات المسلحة تتعامل منذ الفجر مع صواريخ باليستية وطائرات مسيّرة إيرانية.",
    "points_en": [
-    "The army said any explosions heard come from air defence systems intercepting the attacks.",
-    "The public is asked to follow the safety instructions issued by the authorities.",
-    "The reports did not mention damage or injuries, or say how many missiles were fired."
+    "The ministry said the attack targeted vital and civilian facilities and residential areas, and caused material damage.",
+    "The injured are receiving medical care, according to the ministry's spokesperson.",
+    "The report, carried by the state news agency KUNA, did not name the places hit or say how many missiles and drones were fired."
    ],
    "points_ar": [
-    "قال الجيش إن أي أصوات انفجارات تُسمع ناتجة عن اعتراض منظومات الدفاع الجوي للهجمات.",
-    "دُعي الجمهور إلى الالتزام بتعليمات السلامة الصادرة عن الجهات المختصة.",
-    "لم تتطرق التقارير إلى أضرار أو إصابات، ولم تذكر عدد الصواريخ."
+    "قالت الوزارة إن الهجوم استهدف منشآت حيوية ومدنية ومناطق سكنية، وخلّف أضراراً مادية.",
+    "يتلقى المصابون الرعاية الطبية، وفق المتحدث باسم الوزارة.",
+    "لم يحدد الخبر، الذي نقلته وكالة الأنباء الكويتية (كونا)، المواقع المتضررة ولا عدد الصواريخ والمسيّرات."
    ],
    "sources": [
     {
-     "name": "Times Kuwait",
-     "url": "https://timeskuwait.com/kuwaits-air-defences-continue-to-intercept-hostile-missile-attacks/"
-    },
-    {
-     "name": "Kuwait Times",
-     "url": "https://kuwaittimes.com/article/56538/kuwait/kuwait-air-defenses-intercept-hostile-missile-attacks/"
-    },
-    {
-     "name": "Al-Rai",
-     "url": "https://www.alraimedia.com/article/10887719/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D9%89-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9"
+     "name": "Kuwait Times (KUNA)",
+     "url": "https://kuwaittimes.com/article/56558/kuwait/kuwait-intercepts-iranian-missiles-drones-3-egyptians-killed/"
     }
    ],
    "photo": "Kuwait Towers",
@@ -95,6 +87,64 @@
    ],
    "photo": "Kuwait International Airport",
    "added": "2027-01-02T12:13:24+03:00"
+  },
+  {
+   "id": "20270102-kuwait-school-exams-postponed",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "15:45",
+   "rank": 2,
+   "title_en": "Kuwait postpones school exams and moves some private schools online",
+   "title_ar": "الكويت تؤجل امتحانات مدرسية وتحوّل مدارس خاصة إلى التعليم عن بُعد",
+   "sum_en": "Kuwait's Ministry of Education has postponed second-round exams for the tracks system, due on 4, 5 and 6 January, until further notice. The private schools concerned will switch to distance learning on the same three days.",
+   "sum_ar": "أجّلت وزارة التربية الكويتية امتحانات الدور الثاني لنظام المسارات، المقررة أيام 4 و5 و6 يناير، حتى إشعار آخر. وستتحول المدارس الخاصة المعنية إلى التعليم عن بُعد في الأيام الثلاثة نفسها.",
+   "points_en": [
+    "Grade 12 religious education exams set for 4 and 6 January are also postponed.",
+    "Evening clubs are suspended until further notice.",
+    "The ministry will announce updates through its official channels; the report did not list the private schools concerned."
+   ],
+   "points_ar": [
+    "يشمل التأجيل أيضاً امتحانات الصف الثاني عشر في التعليم الديني المقررة يومي 4 و6 يناير.",
+    "عُلّق العمل في الأندية المسائية حتى إشعار آخر.",
+    "ستعلن الوزارة المستجدات عبر قنواتها الرسمية، ولم يحدد الخبر المدارس الخاصة المعنية."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56559/kuwait/education-ministry-postpones-exams-shifts-some-schools-online/"
+    }
+   ],
+   "photo": "Laptop",
+   "added": "2027-01-02T16:18:34+03:00"
+  },
+  {
+   "id": "20270102-kuwait-airways-flights",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "15:23",
+   "rank": 2,
+   "title_en": "Kuwait Airways cancels or reschedules most of Saturday's flights",
+   "title_ar": "الخطوط الجوية الكويتية تلغي معظم رحلات السبت أو تعيد جدولتها",
+   "sum_en": "Kuwait Airways told the state news agency KUNA that most of its Saturday flights have been cancelled or rescheduled. It said flights at Kuwait International Airport were temporarily suspended because of the possibility of missile attacks.",
+   "sum_ar": "أبلغت الخطوط الجوية الكويتية وكالة الأنباء الكويتية (كونا) بإلغاء معظم رحلاتها يوم السبت أو إعادة جدولتها. وعزت ذلك إلى تعليق الرحلات مؤقتاً في مطار الكويت الدولي بسبب احتمال وقوع هجمات صاروخية.",
+   "points_en": [
+    "Passengers will get updates by text message and email, using the details given when booking.",
+    "Customer service is on 171 in Kuwait, +965 2434 5555 from abroad, or WhatsApp +965 1802050.",
+    "The report did not say when flights will resume or list the flights affected."
+   ],
+   "points_ar": [
+    "تصل المستجدات إلى المسافرين عبر الرسائل النصية والبريد الإلكتروني المسجلين عند الحجز.",
+    "خدمة العملاء: 171 داخل الكويت، و‎+965 2434 5555 من الخارج، وواتساب ‎+965 1802050.",
+    "لم يذكر الخبر موعد استئناف الرحلات، ولم يحدد الرحلات المتأثرة."
+   ],
+   "sources": [
+    {
+     "name": "Kuwait Times (KUNA)",
+     "url": "https://kuwaittimes.com/article/56557/kuwait/kuwait-airways-reschedules-cancels-most-saturday-flights/"
+    }
+   ],
+   "photo": "Airport check-in",
+   "added": "2027-01-02T16:18:34+03:00"
   },
   {
    "id": "20270102-kuwait-jazeera-airways-delays",
