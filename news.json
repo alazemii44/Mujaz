@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T16:56:50+03:00",
+ "at": "2027-01-02T20:13:39+03:00",
  "stories": [
   {
    "id": "20270102-kuwait-missile-attacks",
@@ -145,6 +145,35 @@
    ],
    "photo": "Airport check-in",
    "added": "2027-01-02T16:18:34+03:00"
+  },
+  {
+   "id": "20270102-kuwait-stay-home-advice",
+   "cat": "gulf",
+   "date": "2027-01-02",
+   "time": "16:18",
+   "rank": 2,
+   "title_en": "Kuwait urges people to stay home unless going out is essential",
+   "title_ar": "الداخلية الكويتية تدعو إلى عدم الخروج من المنازل إلا للضرورة القصوى",
+   "sum_en": "Kuwait's Ministry of Interior asked citizens and residents on Saturday to avoid leaving home except when strictly necessary. It linked the advice to the current situation in the country and the region.",
+   "sum_ar": "دعت وزارة الداخلية الكويتية المواطنين والمقيمين يوم السبت إلى البقاء في منازلهم وعدم الخروج إلا عند الضرورة القصوى، في ظل الظروف الراهنة في البلاد والمنطقة.",
+   "points_en": [
+    "The ministry described the advice as a precaution to protect security and stability.",
+    "It asked everyone to take care, follow official instructions and cooperate with the authorities.",
+    "The report did not say how long the advice will last."
+   ],
+   "points_ar": [
+    "وصفت الوزارة هذه الدعوة بأنها خطوة احترازية للحفاظ على الأمن والاستقرار.",
+    "طلبت من الجميع توخي الحذر واتباع التعليمات الرسمية والتعاون مع الجهات المختصة.",
+    "لم يذكر الخبر المدة التي سيستمر فيها العمل بهذه الدعوة."
+   ],
+   "sources": [
+    {
+     "name": "Al-Anba",
+     "url": "https://www.alanba.com.kw/1391785"
+    }
+   ],
+   "photo": "Salmiya",
+   "added": "2027-01-02T20:13:39+03:00"
   },
   {
    "id": "20270102-kuwait-jazeera-airways-delays",
